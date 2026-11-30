@@ -164,15 +164,16 @@ const ALLArticles = ({ companyId }) => {
     return false;
   };
 
-  // 过滤文章：根据搜索关键词和公司 ID 过滤
+  // 过滤文章：根据搜索关键词过滤
   const filteredArticles = articles.filter(article => {
     // 按搜索关键词过滤
     const matchesSearch = searchQuery === '' || (article.content && article.content.toLowerCase().includes(searchQuery.toLowerCase()));
-    // 按公司 ID 精确过滤（如果传入companyId）
-    const matchesCompany = !companyId || (article.companyId === companyId);
+    // // 按公司 ID 精确过滤（如果传入companyId）
+    // const matchesCompany = !companyId || (article.companyId === companyId);
     // 按视图模式过滤：article 模式显示非QA文章，qa 模式显示 QA 问题和答案
     const matchesMode = viewMode === 'article' ? !isQAArticle(article) : (isQAArticle(article) || isAnsArticle(article));
-    return matchesSearch && matchesCompany && matchesMode;
+    // console.log("filteredArticles",article,matchesSearch , matchesCompany , matchesMode);
+    return matchesSearch  && matchesMode; // && matchesCompany
   });
 
   // 在 QA 视图模式下，将答案按问题 ID 分组
