@@ -1,31 +1,4 @@
 export const mockCompanies = [
-   {
-    "id": "833429",
-    "name": "康比特",
-    "logo": "",
-    "industry": "食品加工制造",
-    "scale": "100-499 人",
-    "city": "北京",
-    "address": "北京市昌平区何营路九号院(CPT健康产业园)2号楼",
-    "regAddress": "北京市昌平区科技园区利祥路5号",
-    "province": "北京",
-    "description": "北京康比特体育科技股份有限公司是业内领先的食品加工制造企业，凭借技术创新和卓越服务赢得了广泛的市场认可。",
-    "jobs": 57,
-    "rating": 3.2,
-    "founded": "1998 年",
-    "website": "www.chinacpt.com",
-    "stockCode": "833429",
-    "englishName": "Beijing Competitor Sports Science Technology Joint Stock Co.,Ltd.",
-    "tags": "融资融券, 预制菜, 体育产业, 京津冀一体化, 网红经济, 数字经济, 电子商务, 职业教育",
-    "parent": "",
-    "related": [
-      "宣亚国际",
-      "中体产业",
-      "粤传媒",
-      "致欧科技",
-      "凯淳股份"
-    ]
-  },
   {
     "id": "300579",
     "name": "数字认证",
@@ -51,6 +24,33 @@ export const mockCompanies = [
       "国投智能",
       "万达信息",
       "科蓝软件"
+    ]
+  },
+     {
+    "id": "920429",
+    "name": "康比特",
+    "logo": "",
+    "industry": "食品加工制造",
+    "scale": "100-499 人",
+    "city": "北京",
+    "address": "北京市昌平区何营路九号院(CPT健康产业园)2号楼",
+    "regAddress": "北京市昌平区科技园区利祥路5号",
+    "province": "北京",
+    "description": "北京康比特体育科技股份有限公司是业内领先的食品加工制造企业，凭借技术创新和卓越服务赢得了广泛的市场认可。",
+    "jobs": 57,
+    "rating": 3.2,
+    "founded": "1998 年",
+    "website": "www.chinacpt.com",
+    "stockCode": "920429",
+    "englishName": "Beijing Competitor Sports Science Technology Joint Stock Co.,Ltd.",
+    "tags": "融资融券, 预制菜, 体育产业, 京津冀一体化, 网红经济, 数字经济, 电子商务, 职业教育",
+    "parent": "",
+    "related": [
+      "宣亚国际",
+      "中体产业",
+      "粤传媒",
+      "致欧科技",
+      "凯淳股份"
     ]
   },
   {
@@ -81,7 +81,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "830879",
+    "id": "920879",
     "name": "基康仪器",
     "logo": "",
     "industry": "通用设备",
@@ -95,7 +95,7 @@ export const mockCompanies = [
     "rating": 3.7,
     "founded": "2017 年",
     "website": "www.geokang.com",
-    "stockCode": "830879",
+    "stockCode": "920879",
     "englishName": "China Geokon Instruments Co., Ltd.",
     "tags": "传感器, 智慧城市, 专精特新, 水利, 核电, 抽水蓄能, 机器视觉, 融资融券, 京津冀一体化, 风电, 物联网, 数字孪生, 数据要素, 光纤概念",
     "parent": "",
