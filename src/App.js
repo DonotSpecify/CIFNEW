@@ -8,10 +8,8 @@ import HappyFooter from './components/Articles/AppFooter';
 import ArticleDetail from './components/Articles/ArticleDetail';
 import { SearchProvider, useSearch } from './context/SearchContext';
 import { QaChapterProvider } from './context/QaChapterContext';
-import { loadAndStoreData } from "./services/loadCompInfo";
-import FlightSearchBar from './components/Home/FlightSearchBar';
+// import { loadAndStoreData } from "./services/loadCompInfo";
 import CompanySearchBar from './components/Home/CompanySearchBar';
-import DestinationSection from './components/Home/DestinationSection';
 import CompanyList from './components/Home/CompanyList';
 import CompanyDetail from './components/Home/CompanyDetail';
 import HomeTour from './components/Home/HomeTour';
@@ -32,37 +30,59 @@ import TestRouter from './components/Test/TestRouter';
 import CommonQAPage from './components/QA/CommonQAPage';
 
 
+/** 归一化：去掉首尾空白并转小写（中文无影响，英文城市/行业大小写兼容） */
+const normalizeText = (v) => String(v === undefined || v === null ? '' : v).trim().toLowerCase();
+
+/**
+ * 双向包含匹配：任意一方包含另一方即命中
+ * 深圳 ↔ 深圳市 ↔ 深圳市南山区
+ */
+const isLooseMatch = (value, keyword) => {
+  const field = normalizeText(value);
+  const query = normalizeText(keyword);
+  if (!query) return true;   // 未填写 → 不参与过滤
+  if (!field) return false;  // 公司侧为空 → 不匹配
+  return field.includes(query) || query.includes(field);
+};
+
+/** 关键词匹配：名称 / 描述 / 行业 任一字段双向包含关键词即通过 */
+const matchKeyword = (company, keyword) => {
+  const query = normalizeText(keyword);
+  if (!query) return true;
+  return [company.name, company.description, company.industry]
+    .some((field) => isLooseMatch(field, query));
+};
+
+/**
+ * 公司列表过滤：关键词 + 行业 + 地区 同时生效
+ *
+ * 地区/行业使用双向包含（深圳 ↔ 深圳市），避免下拉值「深圳」
+ * 匹配不到数据里的「深圳市」「深圳市南山区」。
+ *
+ * @param {Array} companies
+ * @param {{query?: string, industry?: string, city?: string}} [filters]
+ * @returns {Array}
+ */
+const filterCompanies = (companies, { query = '', industry = '', city = '' } = {}) => {
+  const list = Array.isArray(companies) ? companies : [];
+  return list.filter((company) => (
+    matchKeyword(company, query)
+    && isLooseMatch(company.industry, industry)
+    && isLooseMatch(company.city, city)
+  ));
+};
+
+
 // 内部组件，确保 useNavigate 在 Router 内部使用
 const AppRoutes = () => {
   const [companies, setCompanies] = useState(initialCompanies);
   const [selectedCompany, setSelectedCompany] = useState(null);
   const [listCurrentPage, setListCurrentPage] = useState(1);
   const { searchQuery, industry, city } = useSearch();
-  const filteredCompanies = companies.filter(company => {
-    const query = searchQuery.toLowerCase().trim();
-
-    // 关键词过滤（字段兜底空串：历史/外部写入的 OrbitDB 记录可能缺失这些字段）
-    const name = (company.name || '').toLowerCase();
-    const description = (company.description || '').toLowerCase();
-    const companyIndustry = (company.industry || '').toLowerCase();
-
-    if (query && !(name.includes(query) ||
-      description.includes(query) ||
-      companyIndustry.includes(query))) {
-      return false;
-    }
-
-    // 行业过滤
-    if (industry && !(company.industry || '').includes(industry)) {
-      return false;
-    }
-
-    // 地区过滤
-    if (city && company.city !== city) {
-      return false;
-    }
-
-    return true;
+  const filteredCompanies = filterCompanies(companies, {
+    query: searchQuery,
+    industry,
+    city,
   });
 
   // 点击公司卡片时不跳转路由，改为设置选中公司以显示覆盖层
@@ -90,7 +110,7 @@ const AppRoutes = () => {
   }, []);
 
   useEffect(() => {
-    loadAndStoreData(); // 加载爬取的上市公司json数据
+    // loadAndStoreData(); // 加载爬取的上市公司json数据
 
     // 自动同步 orbit-config.json 中所有月份 OrbitDB 数据到 IndexedDB
     // （月份来源：后端 /api/dbs 返回的 YYYY-MM 月度库名）
