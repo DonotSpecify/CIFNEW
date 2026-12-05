@@ -58,6 +58,7 @@ const matchKeyword = (company, keyword) => {
  *
  * 地区/行业使用双向包含（深圳 ↔ 深圳市），避免下拉值「深圳」
  * 匹配不到数据里的「深圳市」「深圳市南山区」。
+ * 地区还会同时匹配 province 字段：输入「河北」可命中该省所有市的公司。
  *
  * @param {Array} companies
  * @param {{query?: string, industry?: string, city?: string}} [filters]
@@ -68,7 +69,7 @@ const filterCompanies = (companies, { query = '', industry = '', city = '' } = {
   return list.filter((company) => (
     matchKeyword(company, query)
     && isLooseMatch(company.industry, industry)
-    && isLooseMatch(company.city, city)
+    && (isLooseMatch(company.city, city) || isLooseMatch(company.province, city))
   ));
 };
 
