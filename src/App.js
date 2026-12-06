@@ -73,18 +73,40 @@ const filterCompanies = (companies, { query = '', industry = '', city = '' } = {
   ));
 };
 
+/**
+ * 汇总公司列表里真实出现的行业，供首页搜索栏的「行业」下拉动态展示
+ * （写死选项会与数据对不上，例如数据里是「软件开发」而不是「互联网」）
+ * 排序：公司数量多的在前，同数量按名称排序，保证刷数据后顺序稳定
+ */
+const buildIndustryOptions = (companies) => {
+  const counter = new Map();
+  (Array.isArray(companies) ? companies : []).forEach((company) => {
+    const name = String(company && company.industry || '').trim();
+    if (!name) return;
+    counter.set(name, (counter.get(name) || 0) + 1);
+  });
+  return [...counter.entries()]
+    .sort((a, b) => (b[1] - a[1]) || a[0].localeCompare(b[0], 'zh-Hans-CN'))
+    .map(([name]) => name);
+};
+
 
 // 内部组件，确保 useNavigate 在 Router 内部使用
 const AppRoutes = () => {
   const [companies, setCompanies] = useState(initialCompanies);
   const [selectedCompany, setSelectedCompany] = useState(null);
   const [listCurrentPage, setListCurrentPage] = useState(1);
-  const { searchQuery, industry, city } = useSearch();
+  const { searchQuery, industry, city, setIndustryOptions } = useSearch();
   const filteredCompanies = filterCompanies(companies, {
     query: searchQuery,
     industry,
     city,
   });
+
+  // 行业下拉选项跟随公司列表变化（含 OrbitDB 载入 / 弹窗新增的公司）
+  useEffect(() => {
+    setIndustryOptions(buildIndustryOptions(companies));
+  }, [companies, setIndustryOptions]);
 
   // 点击公司卡片时不跳转路由，改为设置选中公司以显示覆盖层
   const handleCompanyClick = useCallback((company) => {

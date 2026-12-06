@@ -20,13 +20,19 @@ const BigSearch = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [showArchiveTooltip, setShowArchiveTooltip] = useState(false);
   const [searchInput, setSearchInput] = useState('');
-  const { setSearchQuery, setIndustry, setCity } = useSearch();
+  const { setSearchQuery, setIndustry, setCity, industryOptions } = useSearch();
 
   const [selectedIndustry, setSelectedIndustry] = useState('');
   const [selectedCity, setSelectedCity] = useState('');
   const [selectedCityInput, setSelectedCityInput] = useState('');
   const [showNews, setShowNews] = useState(false);
   const [cityIsInput, setCityIsInput] = useState(false);
+
+  // 行业下拉选项来自公司列表里真实出现的行业；若当前选中值已不在列表中（数据刷新），临时保留在首位
+  const industrySelectOptions = Array.isArray(industryOptions) ? industryOptions : [];
+  const industryOptionsWithSelected = selectedIndustry && !industrySelectOptions.includes(selectedIndustry)
+    ? [selectedIndustry, ...industrySelectOptions]
+    : industrySelectOptions;
 
   const handleSearch = () => {
     // 如果当前处于输入模式，同步输入内容到 selectedCity
@@ -166,10 +172,10 @@ const BigSearch = () => {
                 onChange={(e) => setSelectedIndustry(e.target.value)}
               >
                 <option value="">全部行业</option>
-                <option value="互联网">互联网</option>
-                <option value="金融">金融</option>
-                <option value="制造业">制造业</option>
-                <option value="医疗">医疗</option>
+                {/* 选项由 App.js 汇总公司数据后经 SearchContext 传入，避免写死行业与数据对不上 */}
+                {industryOptionsWithSelected.map((name) => (
+                  <option key={name} value={name}>{name}</option>
+                ))}
               </select>
             </div>
 
