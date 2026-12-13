@@ -2,6 +2,7 @@
   "name": "cifnew",
   "version": "0.1.0",
   "private": true,
+  "bin": "desktop/server.js",
   "dependencies": {
     "@chainsafe/libp2p-gossipsub": "^14.1.2",
     "@chainsafe/libp2p-noise": "^17.0.0",
@@ -31,6 +32,7 @@
     "express": "^5.2.1",
     "gun": "^0.2020.1240",
     "helia": "^6.1.4",
+    "intro.js": "^8.6.0",
     "js-md5": "^0.8.3",
     "kubo-rpc-client": "^5.0.2",
     "libp2p": "^3.3.4",
@@ -49,6 +51,8 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
+    "build:nosmap": "GENERATE_SOURCEMAP=false react-scripts build",
+    "serve:build": "node desktop/server.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "start:server": "node helia-server.mjs",
@@ -59,7 +63,10 @@
     "backend:win": "cd orbit-server && orbit-server.exe orbit-config.json",
     "dist:backend:win": "cd ./orbit-server && rm -rf dist-windows && mkdir -p dist-windows && cp orbit-server.exe orbit-config.json run-windows.bat dist-windows/ && cp -r orbitdb-data dist-windows/ 2>/dev/null; echo \"dist-windows/ 打包完成\"",
     "start:win": "run.bat",
-    "start:linux": "./run.sh"
+    "start:linux": "./run.sh",
+    "prepare:exe": "node scripts/prepare-exe.js",
+    "dist:exe": "npm run build:nosmap && npm run prepare:exe && pkg exe --targets node24-win-x64 --compress Zstd -o release/CIFNEW.exe",
+    "dist:exe:linux": "npm run prepare:exe && pkg exe --targets node24-linux-x64 --compress Zstd -o release-test/cifnew-linux"
   },
   "eslintConfig": {
     "extends": [
@@ -81,6 +88,7 @@
   },
   "devDependencies": {
     "@tailwindcss/typography": "^0.5.15",
+    "@yao-pkg/pkg": "^6.26.1",
     "tailwindcss": "^3.4.15"
   }
 }
