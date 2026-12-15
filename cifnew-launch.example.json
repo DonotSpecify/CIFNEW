@@ -1,0 +1,46 @@
+{
+  "_readme": "复制为 cifnew-launch.json 后按实际目录修改；不需要的 before/after 条目直接删掉。cwd 相对本配置文件所在目录。",
+  "before": [
+    {
+      "name": "kubo",
+      "command": "ipfs.exe",
+      "args": [
+        "daemon",
+        "--enable-pubsub-experiment"
+      ],
+      "waitForPort": 5001,
+      "waitTimeoutMs": 60000,
+      "required": false,
+      "reuseExisting": true,
+      "showOutput": false,
+      "stopOnExit": false
+    },
+    {
+      "name": "orbit-server",
+      "command": "orbit-server.exe",
+      "args": [
+        "orbit-config.json"
+      ],
+      "cwd": "orbit-server",
+      "waitForPort": 3456,
+      "waitTimeoutMs": 20000,
+      "required": true,
+      "reuseExisting": true,
+      "showOutput": true
+    }
+  ],
+  "after": [
+    {
+      "name": "kubo-shutdown",
+      "command": "ipfs.exe",
+      "args": [
+        "shutdown"
+      ],
+      "timeoutMs": 8000,
+      "ignoreExitCode": true,
+      "onlyIfStarted": "kubo"
+    }
+  ],
+  "stopBeforeOnExit": true,
+  "stopTimeoutMs": 5000
+}
