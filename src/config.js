@@ -6,7 +6,8 @@
 const config = {
   ipfs: {
     // 优先使用完整 URL（例如：'http://localhost:5001/api/v0'）
-    url: 'http://localhost:5001/api/v0',// process.env.REACT_APP_IPFS_URL || '',
+    // 部署为远程代理时可设置 REACT_APP_IPFS_URL=https://<domain>/api/v0
+    url: process.env.REACT_APP_IPFS_URL || 'http://localhost:5001/api/v0',
     
     // 若未配置 url，则使用以下参数拼接
     host: process.env.REACT_APP_IPFS_HOST || 'localhost',

@@ -491,7 +491,8 @@ const MarkdownEditor = ({ company }) => {
         <ImageUploader
           companyId={companyId || company?.id || ''}
           onUploadSuccess={(cid) => {
-            const imageMarkdown = `![图片](http://localhost:3456/api/image/${cid})`;
+            const backendUrl = (process.env.REACT_APP_HELIA_URL || 'http://localhost:3456').replace(/\/+$/, '');
+            const imageMarkdown = `![图片](${backendUrl}/api/image/${cid})`;
             setContent((prev) => (prev ? prev + '\n\n' + imageMarkdown : imageMarkdown));
             setShowImageUpload(false);
           }}
