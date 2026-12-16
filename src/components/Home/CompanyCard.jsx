@@ -5,9 +5,34 @@
  * @param {string[]} [related] - 已合并的关联组织（内置 related ∪ companyRelated 库）。
  *                               由 CompanyList 批量载入后传入；缺省时回退 company.related。
  */
+import { useEffect, useState } from 'react';
 import { normalizeList } from '../../services/companyRelatedService';
+import {
+  isCollectedCompany,
+  toggleCollectedCompany,
+  COLLECT_CHANGED_EVENT,
+} from '../../services/collectCompanyService';
 
 function CompanyCard({ company, onClick, related }) {
+  // 个人收藏状态：来自 localStorage；同页（自定义事件）与跨标签页（storage）同步
+  const [collected, setCollected] = useState(() => isCollectedCompany(company));
+
+  useEffect(() => {
+    const sync = () => setCollected(isCollectedCompany(company));
+    sync();
+    window.addEventListener(COLLECT_CHANGED_EVENT, sync);
+    window.addEventListener('storage', sync);
+    return () => {
+      window.removeEventListener(COLLECT_CHANGED_EVENT, sync);
+      window.removeEventListener('storage', sync);
+    };
+  }, [company]);
+
+  const handleToggleCollect = (e) => {
+    e.stopPropagation();
+    const { isCollected: next } = toggleCollectedCompany(company);
+    setCollected(next);
+  };
   // 根据名称长度动态计算字号
   const getFontSize = (name) => {
     const len = name?.length || 0;
@@ -52,7 +77,20 @@ function CompanyCard({ company, onClick, related }) {
             <h3 className="text-lg font-semibold text-gray-900 truncate group-hover:text-primary-600 transition-colors">
               {company.name}
             </h3>
-            <span className="flex items-center gap-1 text-sm text-gray-600 flex-shrink-0">
+            <span className="flex items-center gap-2 text-sm text-gray-600 flex-shrink-0">
+              <button
+                type="button"
+                onClick={handleToggleCollect}
+                aria-label={collected ? '取消收藏' : '收藏公司'}
+                title={collected ? '取消收藏' : '收藏公司'}
+                className={`flex items-center justify-center w-6 h-6 rounded-full transition-colors ${
+                  collected ? 'text-yellow-400 hover:text-yellow-500' : 'text-gray-300 hover:text-yellow-400'
+                }`}
+              >
+                <svg className="w-4 h-4" fill={collected ? 'currentColor' : 'none'} stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.196-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118L2.05 10.1c-.784-.57-.381-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+                </svg>
+              </button>
               <span className="font-mono text-primary-600">{company.stockCode}</span>
             </span>
           </div>

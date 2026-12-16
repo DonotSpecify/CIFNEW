@@ -18,11 +18,32 @@ import { fetchMockArticles } from '../data/mockArticles';
 import QACard from './QACard';
 import { useSensitiveWordFilter } from '../../services/sensitiveWordService';
 
+// ==================== 文本 / 标签展示工具 ====================
+// 标题最多显示 10 个字符；标签最多显示 4 个，每个标签最多 4 个字符
+const MAX_TITLE_CHARS = 10;
+const MAX_VISIBLE_TAGS = 4;
+const MAX_TAG_CHARS = 4;
+
+// 按字符数截断（用 Array.from 兼容中文 / emoji），超长时补省略号
+const truncateByChars = (text, maxLength) => {
+  const value = String(text ?? '');
+  const chars = Array.from(value);
+  return chars.length > maxLength ? `${chars.slice(0, maxLength).join('')}…` : value;
+};
+
+// 将 tagObject（"a+b" 字符串或数组）解析为标签数组，过滤空标签
+const getArticleTags = (tagObject) => {
+  if (!tagObject) return [];
+  const rawTags = Array.isArray(tagObject) ? tagObject : String(tagObject).split('+');
+  return rawTags.map((tag) => String(tag ?? '').trim()).filter(Boolean);
+};
+
 // ==================== 文章详情弹窗组件 ====================
 const ArticleDetailModal = ({ article, onClose }) => {
   const { filter } = useSensitiveWordFilter();
   const filteredTitle = filter(article.title);
   const filteredContent = filter(article.content);
+  const tagList = getArticleTags(article.tagObject);
 
   // 点击遮罩背景关闭弹窗
   const handleBackdropClick = (e) => {
@@ -51,7 +72,7 @@ const ArticleDetailModal = ({ article, onClose }) => {
         {/* 头部：标题 + 关闭按钮 */}
         <div className="flex items-start justify-between p-6 pb-4 border-b border-gray-200">
           <div className="flex-1 min-w-0 pr-4">
-            <h2 className="text-2xl font-bold text-gray-900 truncate">
+            <h2 className="text-2xl font-bold text-gray-900 truncate" title={`文档 ${filteredTitle}`}>
               文档 {filteredTitle}
             </h2>
           </div>
@@ -76,24 +97,24 @@ const ArticleDetailModal = ({ article, onClose }) => {
             </div>
             <div className="flex items-center">
               <FontAwesomeIcon icon={faBuilding} className="mr-2 text-blue-500" />
-              <span>{article.category.type || '未分类'}</span>
+              <span>{typeof article.category === 'string' ? (article.category || '未分类') : (article.category?.type || '未分类')}</span>
             </div>
-            <div className="flex items-center">
-              <FontAwesomeIcon icon={faPaperclip} className="mr-2 text-blue-500" />
-              <div className="flex flex-wrap gap-1">
-                {article.tagObject.indexOf("+") !== -1 ? (
-                  article.tagObject.split('+').map((tag, index) => (
-                    <span key={index} className="px-2 py-0.5 bg-blue-100 text-blue-600 text-xs rounded-md">
+            {tagList.length > 0 && (
+              <div className="flex items-start min-w-0">
+                <FontAwesomeIcon icon={faPaperclip} className="mr-2 mt-0.5 text-blue-500 flex-shrink-0" />
+                <div className="flex flex-wrap gap-1 min-w-0">
+                  {tagList.map((tag, index) => (
+                    <span
+                      key={index}
+                      title={tag}
+                      className="px-2 py-0.5 bg-blue-100 text-blue-600 text-xs rounded-md max-w-full break-all"
+                    >
                       {tag}
                     </span>
-                  ))
-                ) : (
-                  <span className="px-2 py-0.5 bg-blue-100 text-blue-600 text-xs rounded-md">
-                    {article.tagObject}
-                  </span>
-                )}
+                  ))}
+                </div>
               </div>
-            </div>
+            )}
           </div>
         </div>
 
@@ -276,52 +297,70 @@ const ALLArticles = ({ companyId }) => {
       {/* 普通文章列表 */}
       {viewMode === 'article' && (
         <div className="grid grid-cols-1 gap-6">
-          {filteredArticles.map((article) => (
-            !isQAArticle(article) && !isAnsArticle(article) && (
+          {filteredArticles.map((article) => {
+            if (isQAArticle(article) || isAnsArticle(article)) return null;
+
+            const fullTitle = article.title || article.id;
+            const tags = getArticleTags(article.tagObject);
+            const visibleTags = tags.slice(0, MAX_VISIBLE_TAGS);
+            const hiddenTagCount = tags.length - visibleTags.length;
+            const categoryLabel = typeof article.category === 'string'
+              ? (article.category || '未分类')
+              : (article.category?.type || '未分类');
+
+            return (
               <div
                 key={article.id}
                 onClick={() => handleArticleClick(article)}
                 className="block bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow cursor-pointer"
               >
-                <div className="p-6 relative">
-                  <h3 className="text-xl font-semibold mb-2 flex items-center">
-                    <FontAwesomeIcon icon={faBook} className="mr-2 text-blue-500" />
-                    文档 {article.title || article.id}
-                  </h3>
-                  {
-                    article.tagObject && article.tagObject.indexOf("+") !== -1 ? (
-                      <div className="absolute top-4 right-4 flex gap-2">
-                        {Object.entries(article.tagObject.split('+')).map(([key, value], index) => (
-                          <span key={index} className="px-2 py-1 bg-blue-100 text-blue-600 text-xs rounded-full">
-                            {value}
+                <div className="p-6">
+                  <div className="flex items-start justify-between gap-3 mb-2">
+                    <h3 className="text-xl font-semibold flex items-center min-w-0 flex-1">
+                      <FontAwesomeIcon icon={faBook} className="mr-2 text-blue-500 flex-shrink-0" />
+                      <span className="truncate" title={`文档 ${fullTitle}`}>
+                        文档 {truncateByChars(fullTitle, MAX_TITLE_CHARS)}
+                      </span>
+                    </h3>
+                    {tags.length > 0 && (
+                      <div className="flex flex-wrap gap-1 justify-end max-w-[50%] flex-shrink-0">
+                        {visibleTags.map((tag, index) => (
+                          <span
+                            key={index}
+                            title={tag}
+                            className="px-2 py-1 bg-blue-100 text-blue-600 text-xs rounded-full"
+                          >
+                            {truncateByChars(tag, MAX_TAG_CHARS)}
                           </span>
                         ))}
+                        {hiddenTagCount > 0 && (
+                          <span
+                            title={tags.slice(MAX_VISIBLE_TAGS).join('+')}
+                            className="px-2 py-1 bg-gray-100 text-gray-500 text-xs rounded-full"
+                          >
+                            +{hiddenTagCount}
+                          </span>
+                        )}
                       </div>
-                    ) : (
-                      <div className="absolute top-4 right-4 flex gap-2">
-                        <span className="px-2 py-1 bg-blue-100 text-blue-600 text-xs rounded-full">
-                              {article.tagObject}
-                        </span>
-                      </div>
-                    )
-                  }
-                  <div className="text-gray-600 mb-4 line-clamp-3">
+                    )}
+                  </div>
+                  <div className="text-gray-600 mb-4 line-clamp-3 break-words">
                     {article.content}
                   </div>
-                  <div className="flex justify-between items-center text-sm text-gray-500">
-                    <div className="flex items-center">
-                      <FontAwesomeIcon icon={faBuilding} className="mr-1" />
-                      <span>{article.category ? article.category.type : '未分类'}</span>
+                  <div className="flex justify-between items-center gap-3 text-sm text-gray-500">
+                    <div className="flex items-center min-w-0">
+                      <FontAwesomeIcon icon={faBuilding} className="mr-1 flex-shrink-0" />
+                      <span className="truncate" title={categoryLabel}>{categoryLabel}</span>
                     </div>
-                    <div className="flex items-center">
+                    <div className="flex items-center flex-shrink-0">
                       <FontAwesomeIcon icon={faClock} className="mr-1" />
                       <span>{new Date(article.timestamp).toLocaleDateString()}</span>
                     </div>
                   </div>
                 </div>
               </div>
-            )
-          ))}
+            );
+          })}
         </div>
       )}
 
