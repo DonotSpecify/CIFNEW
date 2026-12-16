@@ -426,7 +426,8 @@ const ipfsService = {
     console.log(`📝 正在保存文档到 IPFS: ${title || id}`);
 
     // 构建完整的文档数据对象（含元数据）
-    const docData = JSON.stringify({
+    const timestamp = Date.now();
+    const docObj = {
       id,
       title: title || '无标题',
       content,
@@ -436,9 +437,10 @@ const ipfsService = {
       companyId: companyId || '',
       author: author || 'anonymous',
       owner: owner || null,
-      timestamp: Date.now(),
+      timestamp,
       version: '1.0',
-    });
+    };
+    const docData = JSON.stringify(docObj);
 
     try {
       const result = await ipfsClient.upload(docData);
@@ -477,16 +479,18 @@ const ipfsService = {
       //   }
       // }
 
-      // 将 CID 保存到按月组织的 OrbitDB 数据库（数据库名: cifnew-db-month-{YYYY-MM}），以 cid 为 _id
-      // 此步骤为索引保存，失败应向上传播以便 UI 显示错误提示
+      // 将文档保存到按月组织的 OrbitDB 数据库（数据库名: cifnew-db-month-{YYYY-MM}），以 cid 为 _id
+      // content 直接内嵌完整文档 JSON，前端同步时无需再访问 IPFS 读取正文
+      // 此步骤失败应向上传播以便 UI 显示错误提示
       const month = new Date().toISOString().slice(0, 7);
       console.log("month-------------\n",month);
       await backendClient.dbMonthlyPut(month, {
         _id: result.cid,
-        title: title || '无标题',
-        companyId: companyId || '',
-        owner: owner || null,
-        timestamp: Date.now(),
+        title: docObj.title,
+        companyId: docObj.companyId,
+        owner: docObj.owner,
+        timestamp,
+        content: docData,
       });
       console.log(`📅 CID ${result.cid} 已保存到月份 ${month} 的 OrbitDB 数据库`);
 

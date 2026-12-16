@@ -6,7 +6,6 @@
  */
 import backendClient from './backendClient';
 import { saveIPFSContent, hasIPFSContent } from './indexedDBService';
-import { ipfsClient } from './ipfsDB';
 
 /**
  * 获取当前月份字符串（YYYY-MM 格式）
@@ -67,13 +66,29 @@ export async function syncOneMonth(month, force = false) {
           }
         }
 
-        // 从 IPFS 读取实际内容（CID 指向 IPFS 存储的文档正文）
-        let content;
+        // 文档正文直接内嵌在月度 OrbitDB 条目的 content 字段中
+        // （与上传 IPFS 的文档 JSON 完全一致），无需再访问 IPFS 读取
+        const inline = data.content;
+        let content = null;
+        if (typeof inline === 'string') {
+          content = inline;
+        } else if (inline && typeof inline === 'object') {
+          content = JSON.stringify(inline);
+        }
+
+        if (!content) {
+          console.warn(`⚠️ 月度条目缺少 content，跳过: ${cid}`);
+          skipped++;
+          continue;
+        }
+
+        // 确保 content 是合法 JSON，避免写坏 IndexedDB
         try {
-          content = await ipfsClient.read(cid);
-        } catch (readErr) {
-          console.warn(`⚠️ IPFS 读取失败 ${cid}，回退使用元数据:`, readErr.message);
-          content = typeof data === 'string' ? data : JSON.stringify(data);
+          JSON.parse(content);
+        } catch {
+          console.warn(`⚠️ 月度条目 content 不是合法 JSON，跳过: ${cid}`);
+          skipped++;
+          continue;
         }
 
         // 写入 IndexedDB
