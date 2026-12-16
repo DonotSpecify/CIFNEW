@@ -43,6 +43,30 @@
       "dir": "./orbitdb-data"
     },
     {
+      "name": "2027-01",
+      "dir": "./orbitdb-data"
+    },
+    {
+      "name": "2027-02",
+      "dir": "./orbitdb-data"
+    },
+    {
+      "name": "2027-03",
+      "dir": "./orbitdb-data"
+    },
+    {
+      "name": "2027-04",
+      "dir": "./orbitdb-data"
+    },
+    {
+      "name": "2027-05",
+      "dir": "./orbitdb-data"
+    },
+    {
+      "name": "2027-06",
+      "dir": "./orbitdb-data"
+    },
+    {
       "name": "CommonQA",
       "dir": "./orbitdb-data"
     },

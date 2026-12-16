@@ -26,7 +26,7 @@ export const mockCompanies = [
       "科蓝软件"
     ]
   },
-     {
+  {
     "id": "920429",
     "name": "康比特",
     "logo": "",
@@ -297,7 +297,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "837592",
+    "id": "920592",
     "name": "华信永道",
     "logo": "",
     "industry": "软件开发",
@@ -311,7 +311,7 @@ export const mockCompanies = [
     "rating": 4.6,
     "founded": "2008 年",
     "website": "www.yondervision.com.cn",
-    "stockCode": "837592",
+    "stockCode": "920592",
     "englishName": "Hi-Think Yondervision(Beijing)Tech.Co.,Ltd.",
     "tags": "蚂蚁金服概念, 信创, 融资融券, 互联网金融, AIGC概念, 鸿蒙概念, 人工智能, 智慧政务, 京津冀一体化, 智谱AI",
     "parent": "",
@@ -351,7 +351,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "871553",
+    "id": "920553",
     "name": "凯腾精工",
     "logo": "",
     "industry": "专用设备",
@@ -365,7 +365,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "2014 年",
     "website": "www.ktjg.com.cn",
-    "stockCode": "871553",
+    "stockCode": "920553",
     "englishName": "Beijing Kaiteng Jinggong Gravure Cylinder Co.,Ltd.",
     "tags": "工业母机, 高端装备, 融资融券",
     "parent": "",
@@ -858,7 +858,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835579",
+    "id": "920579",
     "name": "机科股份",
     "logo": "",
     "industry": "自动化设备",
@@ -872,7 +872,7 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "2006 年",
     "website": "www.mtd.com.cn",
-    "stockCode": "835579",
+    "stockCode": "920579",
     "englishName": "Machinery Technology Development Co.,Ltd.",
     "tags": "机器人概念, 机器视觉, 专精特新, 医疗废物处理, 固废处理, 新型工业化, 比亚迪概念, 工业互联网, 污水处理, 高端装备, 京津冀一体化, 节能环保, 智能医疗, 物联网, 垃圾分类, 无人驾驶, 新能源汽车, 高铁, 数字孪生, 智能物流, 工业母机, 一体化压铸, 央企国企改革, 融资融券, 国企改革, 车联网(车路协同), 第三代半导体, 烟草, 新股与次新股",
     "parent": "",
@@ -1693,7 +1693,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "430090",
+    "id": "920090",
     "name": "同辉信息",
     "logo": "",
     "industry": "计算机设备",
@@ -1707,7 +1707,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "2004 年",
     "website": "bjb.com.cn",
-    "stockCode": "430090",
+    "stockCode": "920090",
     "englishName": "Tonghuijiashi (Beijing) Information Technology Co.,Ltd.",
     "tags": "元宇宙, 虚拟现实, MR(混合现实), 职业教育, 融资融券, 数字经济, 京津冀一体化",
     "parent": "",
@@ -2578,7 +2578,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "872808",
+    "id": "920808",
     "name": "曙光数创",
     "logo": "",
     "industry": "计算机设备",
@@ -2592,7 +2592,7 @@ export const mockCompanies = [
     "rating": 3.4,
     "founded": "2013 年",
     "website": "dataenergy.sugon.com",
-    "stockCode": "872808",
+    "stockCode": "920808",
     "englishName": "Sugon Data Energy(Beijing) Co.,Ltd.",
     "tags": "数据中心, 专精特新, 碳中和, 国企改革, 液冷服务器, 融资融券, 东数西算(算力)",
     "parent": "",
@@ -3253,7 +3253,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835184",
+    "id": "920184",
     "name": "国源科技",
     "logo": "",
     "industry": "IT服务",
@@ -3267,7 +3267,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "1997 年",
     "website": "www.gykj.com.cn",
-    "stockCode": "835184",
+    "stockCode": "920184",
     "englishName": "Beijing Century Grandtech Corp.,Ltd.",
     "tags": "时空大数据, 数据要素, 乡村振兴, 鸿蒙概念, 融资融券, 数字乡村, 数字经济",
     "parent": "",
@@ -3739,7 +3739,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "837344",
+    "id": "920344",
     "name": "三元基因",
     "logo": "",
     "industry": "生物制品",
@@ -3753,7 +3753,7 @@ export const mockCompanies = [
     "rating": 4.6,
     "founded": "2020 年",
     "website": "www.triprime.com",
-    "stockCode": "837344",
+    "stockCode": "920344",
     "englishName": "Beijing Tri-Prime Gene Pharmaceutical Co., Ltd.",
     "tags": "融资融券, 细胞免疫治疗, 京津冀一体化, 创新药, 专精特新",
     "parent": "",
@@ -3843,7 +3843,9 @@ export const mockCompanies = [
       "光大证券",
       "国泰君安",
       "红塔证券"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-10-19 被中金公司吸收合并，存续代码601995；新代码无（换股吸收合并）"
   },
   {
     "id": "300383",
@@ -3954,7 +3956,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "839493",
+    "id": "920493",
     "name": "并行科技",
     "logo": "",
     "industry": "IT服务",
@@ -3968,7 +3970,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "2014 年",
     "website": "www.paratera.com",
-    "stockCode": "839493",
+    "stockCode": "920493",
     "englishName": "Beijing Paratera Tech Corp.,Ltd.",
     "tags": "融资融券, 华为概念, 华为鲲鹏, 数字经济, AIGC概念, 算力租赁, 长安汽车概念, 飞行汽车(eVTOL), 低空经济, 东数西算(算力), 高送转预期, 智谱AI, 在线教育",
     "parent": "",
@@ -4035,7 +4037,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836208",
+    "id": "920208",
     "name": "青矩技术",
     "logo": "",
     "industry": "其他社会服务",
@@ -4049,7 +4051,7 @@ export const mockCompanies = [
     "rating": 4.0,
     "founded": "2003 年",
     "website": "www.greetec.com",
-    "stockCode": "836208",
+    "stockCode": "920208",
     "englishName": "Greetec Co.,Ltd.",
     "tags": "小米概念, 军工, 雄安新区, 融资融券, 乡村振兴, 化债概念(AMC概念)",
     "parent": "",
@@ -4113,7 +4115,9 @@ export const mockCompanies = [
       "光大证券",
       "东方证券",
       "国泰君安"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-10-19 被中金公司吸收合并，存续代码601995；新代码无（换股吸收合并）"
   },
   {
     "id": "300036",
@@ -4575,7 +4579,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833575",
+    "id": "920575",
     "name": "康乐卫士",
     "logo": "",
     "industry": "生物制品",
@@ -4589,7 +4593,7 @@ export const mockCompanies = [
     "rating": 3.4,
     "founded": "2007 年",
     "website": "www.klws.com",
-    "stockCode": "833575",
+    "stockCode": "920575",
     "englishName": "Beijing Health Guard Biotechnology Inc.",
     "tags": "重组蛋白, HPV疫苗, 融资融券",
     "parent": "",
@@ -4812,7 +4816,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835179",
+    "id": "920179",
     "name": "凯德石英",
     "logo": "",
     "industry": "半导体",
@@ -4826,7 +4830,7 @@ export const mockCompanies = [
     "rating": 3.7,
     "founded": "2013 年",
     "website": "www.kaidequartz.com",
-    "stockCode": "835179",
+    "stockCode": "920179",
     "englishName": "Beijing Kaide Quartz Co.,Ltd.",
     "tags": "融资融券, 专精特新, 芯片概念, 光伏概念, 中芯国际概念",
     "parent": "",
@@ -5370,7 +5374,9 @@ export const mockCompanies = [
       "启明星辰",
       "超图软件",
       "东方国信"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-01-22 重大违法强制退市；新代码待核实"
   },
   {
     "id": "688277",
@@ -5691,7 +5697,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "430017",
+    "id": "920017",
     "name": "星昊医药",
     "logo": "",
     "industry": "化学制药",
@@ -5705,7 +5711,7 @@ export const mockCompanies = [
     "rating": 4.0,
     "founded": "2020 年",
     "website": "www.sunho.com.cn",
-    "stockCode": "430017",
+    "stockCode": "920017",
     "englishName": "Beijing Sunho Pharmaceutical Co., Ltd.",
     "tags": "融资融券, 流感",
     "parent": "",
@@ -7251,7 +7257,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833819",
+    "id": "920819",
     "name": "颖泰生物",
     "logo": "",
     "industry": "农化制品",
@@ -7265,7 +7271,7 @@ export const mockCompanies = [
     "rating": 4.6,
     "founded": "2003 年",
     "website": "www.nutrichem.cn",
-    "stockCode": "833819",
+    "stockCode": "920819",
     "englishName": "Nutrichem Company Limited",
     "tags": "融资融券, 转基因, 草甘膦",
     "parent": "",
@@ -8469,10 +8475,12 @@ export const mockCompanies = [
       "中船科技",
       "中海油服",
       "中国卫星"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-09-05 被中国船舶吸收合并，存续代码600150；新代码无（换股吸收合并）"
   },
   {
-    "id": "430047",
+    "id": "920047",
     "name": "诺思兰德",
     "logo": "",
     "industry": "生物制品",
@@ -8486,7 +8494,7 @@ export const mockCompanies = [
     "rating": 3.9,
     "founded": "1997 年",
     "website": "www.northland-bio.com",
-    "stockCode": "430047",
+    "stockCode": "920047",
     "englishName": "Beijing Northland Biotech Co.,Ltd.",
     "tags": "重组蛋白, 眼科医疗, 融资融券, 创新药",
     "parent": "",
@@ -9006,7 +9014,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873122",
+    "id": "920122",
     "name": "XD中纺标",
     "logo": "",
     "industry": "其他社会服务",
@@ -9020,7 +9028,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "1993 年",
     "website": "cttc.net.cn",
-    "stockCode": "873122",
+    "stockCode": "920122",
     "englishName": "Chinatesta Textile Testing & Certification Services Co., Ltd",
     "tags": "中字头股票, 国企改革, 融资融券, 央企国企改革, 跨境电商, 京津冀一体化",
     "parent": "",
@@ -9033,7 +9041,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "834021",
+    "id": "920021",
     "name": "流金科技",
     "logo": "",
     "industry": "文化传媒",
@@ -9047,7 +9055,7 @@ export const mockCompanies = [
     "rating": 4.8,
     "founded": "2020 年",
     "website": "www.bjljsy.com",
-    "stockCode": "834021",
+    "stockCode": "920021",
     "englishName": "Beijing Golden Times Media Technology Corp.,Ltd.",
     "tags": "白酒概念, 知识产权保护, 毫米波雷达, 芯片概念, 融资融券, 5G, 低空经济, 军工, 智能穿戴, 文化传媒概念, 电子商务, 网络直播",
     "parent": "",
@@ -9438,7 +9446,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836263",
+    "id": "920263",
     "name": "中航泰达",
     "logo": "",
     "industry": "环境治理",
@@ -9452,7 +9460,7 @@ export const mockCompanies = [
     "rating": 4.8,
     "founded": "1990 年",
     "website": "www.cnzhtd.com",
-    "stockCode": "836263",
+    "stockCode": "920263",
     "englishName": "Beijing Zhtd Environmental Protection Technology Co.,Ltd.",
     "tags": "节能环保, 专精特新, 融资融券",
     "parent": "",
@@ -9990,7 +9998,9 @@ export const mockCompanies = [
       "四川九洲",
       "赛为智能",
       "华是科技"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-06-10 财务类退市；新代码待核实"
   },
   {
     "id": "688084",
@@ -10664,7 +10674,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873703",
+    "id": "920703",
     "name": "广厦环能",
     "logo": "",
     "industry": "专用设备",
@@ -10678,7 +10688,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "2003 年",
     "website": "www.groundsun.com",
-    "stockCode": "873703",
+    "stockCode": "920703",
     "englishName": "Beijing Groundsun Technology Co.,Ltd.",
     "tags": "融资融券, 专精特新, 京津冀一体化, 新股与次新股, 核电, 节能环保",
     "parent": "",
@@ -10901,7 +10911,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873806",
+    "id": "920806",
     "name": "云星宇",
     "logo": "",
     "industry": "IT服务",
@@ -10915,7 +10925,7 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "2015 年",
     "website": "www.yunxingyu.com",
-    "stockCode": "873806",
+    "stockCode": "920806",
     "englishName": "Beijing Yunxingyu Traffic Technology Ltd.",
     "tags": "地方国企改革, 北京国企改革, ETC, 智能交通, 数据要素, 机器人概念, 京津冀一体化, 百度概念, 低空经济, 智慧城市, 无人驾驶, 融资融券, 国企改革, 车联网(车路协同), 新股与次新股",
     "parent": "",
@@ -11919,7 +11929,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832145",
+    "id": "920145",
     "name": "恒合股份",
     "logo": "",
     "industry": "环保设备",
@@ -11933,7 +11943,7 @@ export const mockCompanies = [
     "rating": 3.5,
     "founded": "2016 年",
     "website": "www.bjhenghe.com",
-    "stockCode": "832145",
+    "stockCode": "920145",
     "englishName": "Beijing Henghe Information And Technology Co., Ltd.",
     "tags": "传感器, 节能环保, 融资融券",
     "parent": "",
@@ -11994,7 +12004,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835508",
+    "id": "920508",
     "name": "殷图网联",
     "logo": "",
     "industry": "电网设备",
@@ -12008,7 +12018,7 @@ export const mockCompanies = [
     "rating": 3.5,
     "founded": "1997 年",
     "website": "www.intodigit.com",
-    "stockCode": "835508",
+    "stockCode": "920508",
     "englishName": "Beijing In-To Digital Technology Stock Co., Ltd.",
     "tags": "智能电网, 固态电池, 特高压, 物联网, 融资融券, 机器人概念",
     "parent": "",
@@ -12434,7 +12444,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "300117",
+    "id": "400262",
     "name": "*ST嘉寓",
     "logo": "",
     "industry": "建筑装饰",
@@ -12448,7 +12458,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "2007 年",
     "website": "www.jayugroup.com",
-    "stockCode": "300117",
+    "stockCode": "400262",
     "englishName": "Jiayu Holding Co.,Ltd.",
     "tags": "服务机器人, 装配式建筑, 雄安新区, 多晶硅, 太阳能, 光伏建筑一体化, HJT电池, 建筑节能, 光伏概念, TOPCON电池, ST板块",
     "parent": "",
@@ -12458,7 +12468,9 @@ export const mockCompanies = [
       "启迪设计",
       "东方日升",
       "通威股份"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-04-30 交易类退市，转入退市板块；退市板块新代码 400262"
   },
   {
     "id": "600246",
@@ -12647,7 +12659,9 @@ export const mockCompanies = [
       "口子窖",
       "金种子酒",
       "迎驾贡酒"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-06-29 财务类退市；新代码待核实"
   },
   {
     "id": "603196",
@@ -13238,7 +13252,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "830799",
+    "id": "920799",
     "name": "艾融软件",
     "logo": "",
     "industry": "软件开发",
@@ -13252,7 +13266,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "2012 年",
     "website": "www.i2finance.net",
-    "stockCode": "830799",
+    "stockCode": "920799",
     "englishName": "Shanghai I2finance Technology Co.,Ltd.",
     "tags": "互联网金融, 数字货币, 虚拟数字人, 汽车电子, 信创, 百度概念, 融资融券, 华为鲲鹏, 虚拟现实, 人工智能, 星闪概念, 华为欧拉, ChatGPT概念, 上海自贸区, 鸿蒙概念, 跨境支付(CIPS), 华为概念, 量子科技",
     "parent": "",
@@ -14490,7 +14504,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "430139",
+    "id": "920139",
     "name": "华岭股份",
     "logo": "",
     "industry": "半导体",
@@ -14504,7 +14518,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "1996 年",
     "website": "www.sinoictest.com.cn",
-    "stockCode": "430139",
+    "stockCode": "920139",
     "englishName": "Sino Ic Technology Co.,Ltd.",
     "tags": "融资融券, 汽车芯片, 上海自贸区, 先进封装, 芯片概念, 中芯国际概念, MCU芯片, 存储芯片",
     "parent": "",
@@ -15258,7 +15272,9 @@ export const mockCompanies = [
     "englishName": "Shanghai Supezet Engineering Technology Corp.,Ltd.",
     "tags": "融资融券, 转融券标的, 沪股通",
     "parent": "",
-    "related": []
+    "related": [],
+    "listed": false,
+    "stockStatus": "已退市：2026-12-04 交易类（市值）退市；新代码待核实"
   },
   {
     "id": "601696",
@@ -15705,7 +15721,9 @@ export const mockCompanies = [
       "韵达股份",
       "圆通速递",
       "中储股份"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-03-31 主动退市；新代码待核实"
   },
   {
     "id": "301062",
@@ -15858,7 +15876,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873693",
+    "id": "920693",
     "name": "阿为特",
     "logo": "",
     "industry": "通用设备",
@@ -15872,7 +15890,7 @@ export const mockCompanies = [
     "rating": 3.0,
     "founded": "2015 年",
     "website": "www.ahwit.com",
-    "stockCode": "873693",
+    "stockCode": "920693",
     "englishName": "Ahwit Precision(Shanghai)Co.,Ltd.",
     "tags": "融资融券, 医疗器械概念, 机器人概念, 芯片概念, 专精特新",
     "parent": "",
@@ -15885,7 +15903,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "600608",
+    "id": "400301",
     "name": "ST沪科",
     "logo": "",
     "industry": "贸易",
@@ -15899,13 +15917,15 @@ export const mockCompanies = [
     "rating": 3.4,
     "founded": "2014 年",
     "website": "www.600608.net",
-    "stockCode": "600608",
+    "stockCode": "400301",
     "englishName": "Shanghai Broadband Technology Co.,Ltd.",
     "tags": "ST板块, 云南国企改革, 地方国企改革, 国企改革",
     "parent": "",
     "related": [
       "ST交投"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-07-03 财务类退市，转入退市板块；退市板块新代码 400301"
   },
   {
     "id": "688435",
@@ -16151,7 +16171,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "872541",
+    "id": "920541",
     "name": "铁大科技",
     "logo": "",
     "industry": "轨交设备",
@@ -16165,7 +16185,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "2006 年",
     "website": "www.tddx.com.cn",
-    "stockCode": "872541",
+    "stockCode": "920541",
     "englishName": "Shanghai Tieda Telecom Technology Co.,Ltd.",
     "tags": "融资融券, 专精特新, 高铁, 机器人概念, 无人驾驶",
     "parent": "",
@@ -16738,7 +16758,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831961",
+    "id": "920961",
     "name": "创远信科",
     "logo": "",
     "industry": "通用设备",
@@ -16752,7 +16772,7 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "2018 年",
     "website": "www.transcom.net.cn",
-    "stockCode": "831961",
+    "stockCode": "920961",
     "englishName": "Transcom (Shanghai) Technology Co., Ltd.",
     "tags": "专精特新, 5G, 军工, 6G概念, 融资融券, 太赫兹, 卫星导航, 无人驾驶, 军工信息化, 低空经济, 商业航天, 车联网(车路协同), 毫米波雷达, 华为概念",
     "parent": "",
@@ -19132,7 +19152,9 @@ export const mockCompanies = [
       "国投资本",
       "光大证券",
       "东方证券"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-03-04 被国泰君安吸收合并，存续代码601211；新代码无（换股吸收合并）"
   },
   {
     "id": "600754",
@@ -19747,7 +19769,9 @@ export const mockCompanies = [
       "东方国信",
       "中电港",
       "广电运通"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-06-29 财务类退市；新代码待核实"
   },
   {
     "id": "601083",
@@ -20149,7 +20173,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836504",
+    "id": "920504",
     "name": "博迅生物",
     "logo": "",
     "industry": "医疗器械",
@@ -20163,7 +20187,7 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "1996 年",
     "website": "www.shbxyl.com",
-    "stockCode": "836504",
+    "stockCode": "920504",
     "englishName": "Shanghai Boxun Medical Biological Instrument Corp.",
     "tags": "医疗器械概念, 融资融券",
     "parent": "",
@@ -20461,7 +20485,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831305",
+    "id": "920405",
     "name": "海希通讯",
     "logo": "",
     "industry": "自动化设备",
@@ -20475,7 +20499,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "2003 年",
     "website": "www.hysea.com.cn",
-    "stockCode": "831305",
+    "stockCode": "920405",
     "englishName": "Shanghai Hysea Industrial Communication Co., Ltd.",
     "tags": "融资融券, 储能",
     "parent": "",
@@ -20767,7 +20791,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "605081",
+    "id": "400299",
     "name": "太和水",
     "logo": "",
     "industry": "环境治理",
@@ -20781,11 +20805,13 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "2003 年",
     "website": "www.shtaihe.net",
-    "stockCode": "605081",
+    "stockCode": "400299",
     "englishName": "Shanghai Taihe Water Technology Development Co.,Ltd.",
     "tags": "污水处理, 雄安新区, 大消费, 电子商务, 乡村振兴, 东数西算(算力)",
     "parent": "",
-    "related": []
+    "related": [],
+    "listed": false,
+    "stockStatus": "已退市：2026-07-03 财务类退市，转入退市板块；退市板块新代码 400299"
   },
   {
     "id": "603324",
@@ -22182,7 +22208,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "600193",
+    "id": "400300",
     "name": "创兴资源",
     "logo": "",
     "industry": "建筑装饰",
@@ -22196,11 +22222,13 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "2003 年",
     "website": "",
-    "stockCode": "600193",
+    "stockCode": "400300",
     "englishName": "Shanghai Prosolar Resources Development Co.,Ltd.",
     "tags": "稀土永磁, 精装修, 数字经济",
     "parent": "",
-    "related": []
+    "related": [],
+    "listed": false,
+    "stockStatus": "已退市：2026-07-06 财务类退市，转入退市板块；退市板块新代码 400300"
   },
   {
     "id": "600530",
@@ -22332,7 +22360,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836414",
+    "id": "920414",
     "name": "欧普泰",
     "logo": "",
     "industry": "光伏设备",
@@ -22346,7 +22374,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "1990 年",
     "website": "www.optjt.cn",
-    "stockCode": "836414",
+    "stockCode": "920414",
     "englishName": "Shanghai Optech Science And Technology Co.,Ltd.",
     "tags": "融资融券, 人工智能, 光伏概念, 机器人概念, 专精特新",
     "parent": "",
@@ -23570,7 +23598,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "603003",
+    "id": "400271",
     "name": "*ST龙宇",
     "logo": "",
     "industry": "通信服务",
@@ -23584,7 +23612,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "1993 年",
     "website": "www.lonyerdata.com",
-    "stockCode": "603003",
+    "stockCode": "400271",
     "englishName": "Shanghai Lonyer Data Co.,Ltd.",
     "tags": "油品升级, 阿里巴巴概念, 数据中心, 寒武纪概念, 油品改革, 独角兽概念, 算力租赁, 数字经济, 上海自贸区, 工业大麻, ST板块, 东数西算(算力)",
     "parent": "",
@@ -23594,7 +23622,9 @@ export const mockCompanies = [
       "亚康股份",
       "易华录",
       "荣联科技"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-07-03 规范类退市，转入退市板块；退市板块新代码 400271"
   },
   {
     "id": "603648",
@@ -23813,7 +23843,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "430300",
+    "id": "920300",
     "name": "辰光医疗",
     "logo": "",
     "industry": "医疗器械",
@@ -23827,7 +23857,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "2017 年",
     "website": "www.shanghaicg.net",
-    "stockCode": "430300",
+    "stockCode": "920300",
     "englishName": "Shanghai Chenguang Medical Technologies Co.,Ltd.",
     "tags": "超导概念, 专精特新, 可控核聚变, 医疗器械概念, 融资融券, 光伏概念",
     "parent": "",
@@ -23990,7 +24020,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "833346",
+    "id": "920346",
     "name": "威贸电子",
     "logo": "",
     "industry": "消费电子",
@@ -24004,7 +24034,7 @@ export const mockCompanies = [
     "rating": 3.4,
     "founded": "1993 年",
     "website": "www.shwmdz.com",
-    "stockCode": "833346",
+    "stockCode": "920346",
     "englishName": "Shanghai Weimao Electronic Co.,Ltd.",
     "tags": "长安汽车概念, 融资融券, 充电桩, 储能, 低空经济, 飞行汽车(eVTOL), PCB概念, 家用电器, 新能源汽车, 智能家居, 净水概念, 智能物流, 车联网(车路协同), 机器人概念, 人民币贬值受益",
     "parent": "",
@@ -25112,7 +25142,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831152",
+    "id": "920152",
     "name": "昆工科技",
     "logo": "",
     "industry": "金属新材料",
@@ -25126,7 +25156,7 @@ export const mockCompanies = [
     "rating": 4.8,
     "founded": "1999 年",
     "website": "www.hendera.com",
-    "stockCode": "831152",
+    "stockCode": "920152",
     "englishName": "Kunming Hendera Science And Technology Co.,Ltd.",
     "tags": "储能, 融资融券, 风电, 专精特新, 超级电容, 西部大开发, 数据中心",
     "parent": "",
@@ -25163,7 +25193,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833266",
+    "id": "920266",
     "name": "生物谷",
     "logo": "",
     "industry": "中药",
@@ -25177,7 +25207,7 @@ export const mockCompanies = [
     "rating": 3.4,
     "founded": "1993 年",
     "website": "www.biovalley.cn",
-    "stockCode": "833266",
+    "stockCode": "920266",
     "englishName": "Yunnan Biovalley Pharmaceutical Co.,Ltd.",
     "tags": "千金藤素, 融资融券, 西部大开发, 股权转让(并购重组)",
     "parent": "",
@@ -25209,7 +25239,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "603963",
+    "id": "400260",
     "name": "*ST大药",
     "logo": "",
     "industry": "中药",
@@ -25223,14 +25253,16 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "2016 年",
     "website": "www.daliyaoye.cn",
-    "stockCode": "603963",
+    "stockCode": "400260",
     "englishName": "Dali Pharmaceutical Co.,Ltd.",
     "tags": "中医药, ST板块, 西部大开发",
     "parent": "",
-    "related": []
+    "related": [],
+    "listed": false,
+    "stockStatus": "已退市：2025-03-21 交易类退市，转入退市板块；退市板块新代码 400260"
   },
   {
-    "id": "002750",
+    "id": "400270",
     "name": "*ST龙津",
     "logo": "",
     "industry": "中药",
@@ -25244,7 +25276,7 @@ export const mockCompanies = [
     "rating": 3.2,
     "founded": "2000 年",
     "website": "www.longjin.com.cn",
-    "stockCode": "002750",
+    "stockCode": "400270",
     "englishName": "Kunming Longjin Pharmaceutical Co.,Ltd.",
     "tags": "中医药, 工业大麻, 仿制药, 创新药, 细胞免疫治疗, ST板块, 西部大开发",
     "parent": "",
@@ -25254,10 +25286,12 @@ export const mockCompanies = [
       "德展健康",
       "康恩贝",
       "海南海药"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-06-27 退市，转入退市板块；退市板块新代码 400270"
   },
   {
-    "id": "832786",
+    "id": "920786",
     "name": "骑士乳业",
     "logo": "",
     "industry": "饮料制造",
@@ -25271,7 +25305,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "2018 年",
     "website": "www.qishiruye.com",
-    "stockCode": "832786",
+    "stockCode": "920786",
     "englishName": "Inner Mongolia Chevalese Dairy Group Co.,Ltd.",
     "tags": "融资融券, 乡村振兴, 农业种植, 乳业, 玉米, 电子商务, 农机, 三胎概念, 西部大开发",
     "parent": "",
@@ -25925,7 +25959,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836433",
+    "id": "920433",
     "name": "大唐药业",
     "logo": "",
     "industry": "中药",
@@ -25939,7 +25973,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "2014 年",
     "website": "www.nmdt.com.cn",
-    "stockCode": "836433",
+    "stockCode": "920433",
     "englishName": "Inner Mongolia Grand Pharmaceutical Co., Ltd.",
     "tags": "中医药, 融资融券, 西部大开发",
     "parent": "",
@@ -26081,7 +26115,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831726",
+    "id": "920726",
     "name": "朱老六",
     "logo": "",
     "industry": "食品加工制造",
@@ -26095,7 +26129,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "2015 年",
     "website": "www.zllsp.net",
-    "stockCode": "831726",
+    "stockCode": "920726",
     "englishName": "Changchun Zhulaoliu Food Co.,Ltd.",
     "tags": "超级品牌, 融资融券, 乡村振兴",
     "parent": "",
@@ -26663,7 +26697,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836077",
+    "id": "920077",
     "name": "吉林碳谷",
     "logo": "",
     "industry": "化学纤维",
@@ -26677,7 +26711,7 @@ export const mockCompanies = [
     "rating": 4.1,
     "founded": "2003 年",
     "website": "www.jltgtxw.com",
-    "stockCode": "836077",
+    "stockCode": "920077",
     "englishName": "Jilin Tangu Carbon Fiber Co.,Ltd.",
     "tags": "碳纤维, 专精特新, 地方国企改革, 国企改革, 吉林国企改革, 融资融券",
     "parent": "",
@@ -26999,7 +27033,9 @@ export const mockCompanies = [
       "德展健康",
       "长春高新",
       "百利电气"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-06-03 交易类退市；新代码待核实"
   },
   {
     "id": "002232",
@@ -27239,7 +27275,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "300108",
+    "id": "400269",
     "name": "*ST吉药",
     "logo": "",
     "industry": "中药",
@@ -27253,7 +27289,7 @@ export const mockCompanies = [
     "rating": 3.0,
     "founded": "2010 年",
     "website": "www.jiyaogroup.com",
-    "stockCode": "300108",
+    "stockCode": "400269",
     "englishName": "Ji Yao Holding Group Co.,Ltd.",
     "tags": "炭黑, 抗癌, 抗艾滋病, 中医药, 白炭黑, ST板块, 创新药, 眼科医疗",
     "parent": "",
@@ -27263,7 +27299,9 @@ export const mockCompanies = [
       "康恩贝",
       "海特生物",
       "方盛制药"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-05-29 交易类退市，转入退市板块；退市板块新代码 400269"
   },
   {
     "id": "603809",
@@ -27320,7 +27358,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "430425",
+    "id": "920425",
     "name": "乐创技术",
     "logo": "",
     "industry": "自动化设备",
@@ -27334,7 +27372,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "2016 年",
     "website": "www.leetro.com",
-    "stockCode": "430425",
+    "stockCode": "920425",
     "englishName": "Chengdu Leetro Automation Co., Ltd.",
     "tags": "苹果概念, 融资融券, 消费电子概念, 机器人概念, 西部大开发",
     "parent": "",
@@ -27482,7 +27520,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836260",
+    "id": "920260",
     "name": "中寰股份",
     "logo": "",
     "industry": "自动化设备",
@@ -27496,7 +27534,7 @@ export const mockCompanies = [
     "rating": 4.1,
     "founded": "2006 年",
     "website": "www.zh-flow.com",
-    "stockCode": "836260",
+    "stockCode": "920260",
     "englishName": "Chengdu Zhonghuan Flow Controls Mfg. Co., Ltd.",
     "tags": "专精特新, 天然气, 高股息精选, 融资融券, 西部大开发",
     "parent": "",
@@ -27536,7 +27574,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833943",
+    "id": "920943",
     "name": "优机股份",
     "logo": "",
     "industry": "通用设备",
@@ -27550,7 +27588,7 @@ export const mockCompanies = [
     "rating": 3.0,
     "founded": "2016 年",
     "website": "www.ynj-industries.cn",
-    "stockCode": "833943",
+    "stockCode": "920943",
     "englishName": "Sichuan Y&J Industries Co.,Ltd.",
     "tags": "中俄贸易概念, 油气管网, 融资融券, 商业航天, 风电, 西部大开发, 人民币贬值受益",
     "parent": "",
@@ -28476,7 +28514,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836239",
+    "id": "920239",
     "name": "长虹能源",
     "logo": "",
     "industry": "电池",
@@ -28490,7 +28528,7 @@ export const mockCompanies = [
     "rating": 4.8,
     "founded": "2001 年",
     "website": "www.changhongnewenergy.com",
-    "stockCode": "836239",
+    "stockCode": "920239",
     "englishName": "Sichuan Changhong Newenergy Technology Co.,Ltd.",
     "tags": "地方国企改革, 国企改革, 储能, 融资融券, 人形机器人, 固态电池, 钠离子电池, 西部大开发, 智能穿戴, 专精特新, 锂电池概念",
     "parent": "",
@@ -28530,7 +28568,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833781",
+    "id": "920781",
     "name": "瑞奇智造",
     "logo": "",
     "industry": "专用设备",
@@ -28544,7 +28582,7 @@ export const mockCompanies = [
     "rating": 4.0,
     "founded": "2020 年",
     "website": "www.cdrich.cn",
-    "stockCode": "833781",
+    "stockCode": "920781",
     "englishName": "Chengdu Rich Technology Co.,Ltd.",
     "tags": "油气装备, 核电, 高端装备, 专精特新, 节能减排, 融资融券, 军工, 西部大开发, 天然气",
     "parent": "",
@@ -30375,7 +30413,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836675",
+    "id": "920675",
     "name": "秉扬科技",
     "logo": "",
     "industry": "非金属材料",
@@ -30389,7 +30427,7 @@ export const mockCompanies = [
     "rating": 3.5,
     "founded": "2017 年",
     "website": "www.bingyangkeji.cn",
-    "stockCode": "836675",
+    "stockCode": "920675",
     "englishName": "Panzhihua Bing Yang Technology Co., Ltd.",
     "tags": "专精特新, 融资融券, 高股息精选, 西部大开发",
     "parent": "",
@@ -31286,7 +31324,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833230",
+    "id": "920230",
     "name": "欧康医药",
     "logo": "",
     "industry": "化学制药",
@@ -31300,7 +31338,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "2014 年",
     "website": "www.okaypharm.com",
-    "stockCode": "833230",
+    "stockCode": "920230",
     "englishName": "Chengdu Okay Pharmaceutical Co.,Ltd.",
     "tags": "融资融券, 专精特新, 合成生物, 维生素, 西部大开发, 高送转预期",
     "parent": "",
@@ -31553,7 +31591,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832566",
+    "id": "920566",
     "name": "梓橦宫",
     "logo": "",
     "industry": "化学制药",
@@ -31567,7 +31605,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "2011 年",
     "website": "www.zitonggong.com",
-    "stockCode": "832566",
+    "stockCode": "920566",
     "englishName": "Sichuan Zitonggong Pharmaceutical Co., Ltd.",
     "tags": "中医药, 抗癌, 融资融券, 高股息精选, 西部大开发",
     "parent": "",
@@ -31958,7 +31996,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "870199",
+    "id": "920199",
     "name": "倍益康",
     "logo": "",
     "industry": "小家电",
@@ -31972,7 +32010,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "2000 年",
     "website": "www.qlbeoka.com",
-    "stockCode": "870199",
+    "stockCode": "920199",
     "englishName": "Sichuanqian Li Beoka Medical Technology Co.,Ltd.",
     "tags": "融资融券, 医疗器械概念, 鸿蒙概念, 家用电器, 西部大开发, 电子商务, 机器人概念, IP经济(谷子经济)",
     "parent": "",
@@ -32405,7 +32443,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831526",
+    "id": "920526",
     "name": "凯华材料",
     "logo": "",
     "industry": "电子化学品",
@@ -32419,7 +32457,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "2005 年",
     "website": "www.tjkaihua.com",
-    "stockCode": "831526",
+    "stockCode": "920526",
     "englishName": "Tianjin Kaihua Insulation Material Co.,Ltd.",
     "tags": "芯片概念, 融资融券, 专精特新",
     "parent": "",
@@ -32912,7 +32950,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "871753",
+    "id": "920753",
     "name": "天纺标",
     "logo": "",
     "industry": "其他社会服务",
@@ -32926,7 +32964,7 @@ export const mockCompanies = [
     "rating": 4.8,
     "founded": "2015 年",
     "website": "www.cnttts.com",
-    "stockCode": "871753",
+    "stockCode": "920753",
     "englishName": "Tianfangbiao Standardization Certification & Testing Co.,Ltd.",
     "tags": "地方国企改革, 国企改革, 天津国企改革, 融资融券, 食品安全, 京津冀一体化",
     "parent": "",
@@ -33854,7 +33892,9 @@ export const mockCompanies = [
       "启明信息",
       "ST特信",
       "常山北明"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-03-06 重大违法强制退市，退市板块代码未核到；新代码待核实"
   },
   {
     "id": "600800",
@@ -33905,7 +33945,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "871478",
+    "id": "920578",
     "name": "巨能股份",
     "logo": "",
     "industry": "自动化设备",
@@ -33919,7 +33959,7 @@ export const mockCompanies = [
     "rating": 3.2,
     "founded": "1998 年",
     "website": "www.jnrs.com.cn",
-    "stockCode": "871478",
+    "stockCode": "920578",
     "englishName": "Ning Xia Juneng Robotics Co.,Ltd.",
     "tags": "专精特新, 新能源汽车, 机器人概念, 新型工业化, 融资融券, 西部大开发",
     "parent": "",
@@ -34246,7 +34286,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831010",
+    "id": "920010",
     "name": "凯添燃气",
     "logo": "",
     "industry": "燃气",
@@ -34260,7 +34300,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "2020 年",
     "website": "www.nxgas.com.cn",
-    "stockCode": "831010",
+    "stockCode": "920010",
     "englishName": "Ning Xia Kai Tian Gas Development Company Limited",
     "tags": "天然气, 融资融券, 储能, 氢能源, 西部大开发",
     "parent": "",
@@ -34510,7 +34550,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "870357",
+    "id": "920357",
     "name": "雅葆轩",
     "logo": "",
     "industry": "消费电子",
@@ -34524,7 +34564,7 @@ export const mockCompanies = [
     "rating": 3.7,
     "founded": "2014 年",
     "website": "www.yabosion.com",
-    "stockCode": "870357",
+    "stockCode": "920357",
     "englishName": "Wuhu Yabosion Electronic Technology Co.,Ltd.",
     "tags": "汽车电子, 小鹏汽车概念, 融资融券, 专精特新, 消费电子概念, PCB概念",
     "parent": "",
@@ -34826,7 +34866,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "430718",
+    "id": "920718",
     "name": "合肥高科",
     "logo": "",
     "industry": "白色家电",
@@ -34840,7 +34880,7 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "2020 年",
     "website": "www.gk-cn.com",
-    "stockCode": "430718",
+    "stockCode": "920718",
     "englishName": "Hefei Gaoco Technology Co.,Ltd.",
     "tags": "融资融券, 家用电器",
     "parent": "",
@@ -35387,7 +35427,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831856",
+    "id": "920856",
     "name": "浩淼科技",
     "logo": "",
     "industry": "专用设备",
@@ -35401,7 +35441,7 @@ export const mockCompanies = [
     "rating": 4.3,
     "founded": "2006 年",
     "website": "www.mgxf.com",
-    "stockCode": "831856",
+    "stockCode": "920856",
     "englishName": "Mingguang Haomiao Security Protection Technology Co.,Ltd.",
     "tags": "融资融券, 物联网, 专精特新",
     "parent": "",
@@ -35597,7 +35637,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "871981",
+    "id": "920981",
     "name": "晶赛科技",
     "logo": "",
     "industry": "元件",
@@ -35611,7 +35651,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "1995 年",
     "website": "www.tljsjm.cn",
-    "stockCode": "871981",
+    "stockCode": "920981",
     "englishName": "Anhui Jing Sai Technology Co.,Ltd.",
     "tags": "专精特新, 融资融券, 芯片概念, 华为海思概念股",
     "parent": "",
@@ -37952,7 +37992,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832000",
+    "id": "920000",
     "name": "安徽凤凰",
     "logo": "",
     "industry": "汽车零部件",
@@ -37966,7 +38006,7 @@ export const mockCompanies = [
     "rating": 4.8,
     "founded": "2001 年",
     "website": "www.phoenixfilters.net",
-    "stockCode": "832000",
+    "stockCode": "920000",
     "englishName": "Anhui Phoenix Filter Co., Ltd.",
     "tags": "专精特新, 新能源汽车, 融资融券, 人民币贬值受益",
     "parent": "",
@@ -38060,7 +38100,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835892",
+    "id": "920992",
     "name": "中科美菱",
     "logo": "",
     "industry": "医疗器械",
@@ -38074,7 +38114,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "2017 年",
     "website": "www.zkmeiling.com",
-    "stockCode": "835892",
+    "stockCode": "920992",
     "englishName": "Zhongke Meiling Cryogenics Co.,Ltd.",
     "tags": "专精特新, 冷链物流, 疫苗存储, 地方国企改革, 国企改革, 血氧仪, 医疗器械概念, 融资融券, 智能医疗",
     "parent": "",
@@ -38432,7 +38472,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "430478",
+    "id": "920478",
     "name": "峆一药业",
     "logo": "",
     "industry": "化学制药",
@@ -38446,7 +38486,7 @@ export const mockCompanies = [
     "rating": 3.9,
     "founded": "2010 年",
     "website": "www.heryipharma.com",
-    "stockCode": "430478",
+    "stockCode": "920478",
     "englishName": "Anhui Heryi Pharmaceutical Co.,Ltd.",
     "tags": "融资融券, CRO概念, 人民币贬值受益",
     "parent": "",
@@ -38477,7 +38517,9 @@ export const mockCompanies = [
       "东方国信",
       "中科曙光",
       "中电兴发"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-04-22 财务类退市；新代码待核实"
   },
   {
     "id": "002298",
@@ -38507,7 +38549,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "430489",
+    "id": "920489",
     "name": "佳先股份",
     "logo": "",
     "industry": "化学原料",
@@ -38521,7 +38563,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "1990 年",
     "website": "www.bbjx.com.cn",
-    "stockCode": "430489",
+    "stockCode": "920489",
     "englishName": "Anhui Jiaxian Functional Auxiliary Co., Ltd.",
     "tags": "专精特新, 地方国企改革, 国企改革, 融资融券, 可降解塑料, 节能环保, 光刻胶",
     "parent": "",
@@ -39119,7 +39161,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873132",
+    "id": "920132",
     "name": "泰鹏智能",
     "logo": "",
     "industry": "家居用品",
@@ -39133,7 +39175,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "2016 年",
     "website": "www.sdtpjj.com",
-    "stockCode": "873132",
+    "stockCode": "920132",
     "englishName": "Shandong Taipeng Intelligent Household Products Co.,Ltd.",
     "tags": "露营经济, 跨境电商, 融资融券, 人民币贬值受益",
     "parent": "",
@@ -39144,7 +39186,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835670",
+    "id": "920670",
     "name": "数字人",
     "logo": "",
     "industry": "医疗服务",
@@ -39158,7 +39200,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "2012 年",
     "website": "www.digihuman.com",
-    "stockCode": "835670",
+    "stockCode": "920670",
     "englishName": "Shandong Digihuman Technology Co.,Ltd.",
     "tags": "融资融券, 智能医疗, 专精特新, 数字经济, 虚拟现实, 人工智能",
     "parent": "",
@@ -39384,7 +39426,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "430510",
+    "id": "920510",
     "name": "丰光精密",
     "logo": "",
     "industry": "通用设备",
@@ -39398,7 +39440,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "1991 年",
     "website": "www.qdfg.cn",
-    "stockCode": "430510",
+    "stockCode": "920510",
     "englishName": "Qingdao Fengguang Precision Machinery Co.,Ltd.",
     "tags": "新能源汽车, 机器人概念, 融资融券, 减速器, 专精特新",
     "parent": "",
@@ -39540,7 +39582,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "300208",
+    "id": "400279",
     "name": "*ST中程",
     "logo": "",
     "industry": "综合",
@@ -39554,7 +39596,7 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "2018 年",
     "website": "www.qdzc.cc",
-    "stockCode": "300208",
+    "stockCode": "400279",
     "englishName": "Qingdao Zhongzi Zhongcheng Group Co.,Ltd.",
     "tags": "一带一路, 小额贷款, 智能电网, 厄尔尼诺概念, 融资租赁, 区块链, 风电, 小金属概念, 煤炭概念, 金属镍, 光伏概念, 地方国企改革, 山东国企改革, 国企改革, 物业管理, ST板块, 人民币贬值受益",
     "parent": "",
@@ -39564,7 +39606,9 @@ export const mockCompanies = [
       "特变电工",
       "*ST天沃",
       "*ST中利"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-07-21 规范类退市，转入退市板块；退市板块新代码 400279"
   },
   {
     "id": "002286",
@@ -39591,7 +39635,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832419",
+    "id": "920419",
     "name": "路斯股份",
     "logo": "",
     "industry": "农产品加工",
@@ -39605,7 +39649,7 @@ export const mockCompanies = [
     "rating": 4.0,
     "founded": "2007 年",
     "website": "www.luspet.com",
-    "stockCode": "832419",
+    "stockCode": "920419",
     "englishName": "Shandong Luscious Pet Food Inc.",
     "tags": "宠物经济, 融资融券, 人民币贬值受益",
     "parent": "",
@@ -39660,7 +39704,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "601028",
+    "id": "400267",
     "name": "玉龙股份",
     "logo": "",
     "industry": "贵金属",
@@ -39674,7 +39718,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "2013 年",
     "website": "www.yulonggold.com",
-    "stockCode": "601028",
+    "stockCode": "400267",
     "englishName": "Shandong Yulong Gold Co.,Ltd.",
     "tags": "中巴经济走廊, 天然气管道, 油气管网, 西气东输, 正极材料, 钒电池, 融资融券, 转融券标的, 地方国企改革, 国企改革, 储能, 沪股通, 山东国企改革, 煤炭概念, 石墨烯, 黄金概念, 养老金持股, 锂电池概念",
     "parent": "",
@@ -39684,7 +39728,9 @@ export const mockCompanies = [
       "新天绿能",
       "新兴铸管",
       "易成新能"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-05-27 主动退市，转入退市板块；退市板块新代码 400267"
   },
   {
     "id": "603026",
@@ -39714,7 +39760,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "600804",
+    "id": "400272",
     "name": "*ST鹏博",
     "logo": "",
     "industry": "通信服务",
@@ -39728,7 +39774,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "1990 年",
     "website": "www.drpeng.com.cn",
-    "stockCode": "600804",
+    "stockCode": "400272",
     "englishName": "Dr.Peng Telecom&Media Group Co.,Ltd.",
     "tags": "王者荣耀, 电子信息, 成渝特区, 5G, 物联网, 智慧城市, 华为概念, VPN, 云游戏, 云办公, 在线教育, 数据中心, 数字中国, 富时罗素概念股, ST板块, 腾讯概念, 数字经济, 百度概念, 京东概念, 算力租赁, 智能家居, 东数西算(算力)",
     "parent": "",
@@ -39738,7 +39784,9 @@ export const mockCompanies = [
       "启明星辰",
       "易华录",
       "飞利信"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-07-03 规范类退市，转入退市板块；退市板块新代码 400272"
   },
   {
     "id": "301498",
@@ -39820,7 +39868,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "872953",
+    "id": "920953",
     "name": "国子软件",
     "logo": "",
     "industry": "软件开发",
@@ -39834,7 +39882,7 @@ export const mockCompanies = [
     "rating": 4.8,
     "founded": "2011 年",
     "website": "www.googosoft.com",
-    "stockCode": "872953",
+    "stockCode": "920953",
     "englishName": "Shandong Guozi Software Co., Ltd.",
     "tags": "人工智能, 信创, 物联网, 融资融券, 数字经济, 鸿蒙概念, 人脸识别, 数据安全, 数据要素",
     "parent": "",
@@ -39982,7 +40030,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831689",
+    "id": "920689",
     "name": "克莱特",
     "logo": "",
     "industry": "通用设备",
@@ -39996,7 +40044,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "2016 年",
     "website": "www.creditfan.com.cn",
-    "stockCode": "831689",
+    "stockCode": "920689",
     "englishName": "Weihai Creditfan Ventilator Co., Ltd.",
     "tags": "专精特新, 核电, 高铁, 风电, 海工装备, 高股息精选, 高端装备, 融资融券",
     "parent": "",
@@ -40169,7 +40217,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831278",
+    "id": "920378",
     "name": "泰德股份",
     "logo": "",
     "industry": "汽车零部件",
@@ -40183,7 +40231,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "2011 年",
     "website": "www.qdtaide.com",
-    "stockCode": "831278",
+    "stockCode": "920378",
     "englishName": "Qingdao Taide Bearing Technology Co., Ltd.",
     "tags": "专精特新, 新能源汽车, 融资融券",
     "parent": "",
@@ -41138,7 +41186,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "830832",
+    "id": "920832",
     "name": "齐鲁华信",
     "logo": "",
     "industry": "非金属材料",
@@ -41152,7 +41200,7 @@ export const mockCompanies = [
     "rating": 4.8,
     "founded": "2007 年",
     "website": "www.sdqiluhuaxin.com",
-    "stockCode": "830832",
+    "stockCode": "920832",
     "englishName": "Shandong Qilu Huaxin Industry Co., Ltd.",
     "tags": "融资融券, 氢能源, 人民币贬值受益",
     "parent": "",
@@ -41632,7 +41680,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833394",
+    "id": "920394",
     "name": "民士达",
     "logo": "",
     "industry": "造纸",
@@ -41646,7 +41694,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "2014 年",
     "website": "www.metastar.cn",
-    "stockCode": "833394",
+    "stockCode": "920394",
     "englishName": "Yantai Metastar Special Paper Co.,Ltd.",
     "tags": "地方国企改革, 国企改革, 山东国企改革, 融资融券, 专精特新, 风电, 特高压, 新能源汽车, 无人机, 低空经济",
     "parent": "",
@@ -41686,7 +41734,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "837242",
+    "id": "920242",
     "name": "建邦科技",
     "logo": "",
     "industry": "汽车零部件",
@@ -41700,7 +41748,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "1995 年",
     "website": "www.qi-auto.com",
-    "stockCode": "837242",
+    "stockCode": "920242",
     "englishName": "Qi Automotive Co.,Ltd.",
     "tags": "无人驾驶, 毫米波雷达, 汽车电子, 汽车拆解概念, 新能源汽车, 融资融券, 特斯拉概念, 一带一路",
     "parent": "",
@@ -41767,7 +41815,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "430476",
+    "id": "920476",
     "name": "海能技术",
     "logo": "",
     "industry": "通用设备",
@@ -41781,7 +41829,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "2018 年",
     "website": "www.hanon.cc",
-    "stockCode": "430476",
+    "stockCode": "920476",
     "englishName": "Hanon Advanced Technology Group Co., Ltd.",
     "tags": "融资融券, 专精特新, 食品安全, 高端装备, 宠物经济",
     "parent": "",
@@ -41979,7 +42027,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "838171",
+    "id": "920271",
     "name": "邦德股份",
     "logo": "",
     "industry": "汽车零部件",
@@ -41993,7 +42041,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "2013 年",
     "website": "www.bdcooling.com",
-    "stockCode": "838171",
+    "stockCode": "920271",
     "englishName": "Weihai Bangde Cooling System Co.,Ltd.",
     "tags": "汽车热管理, 融资融券, 人民币贬值受益",
     "parent": "",
@@ -42297,7 +42345,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "830839",
+    "id": "920839",
     "name": "万通液压",
     "logo": "",
     "industry": "工程机械",
@@ -42311,7 +42359,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "2008 年",
     "website": "www.wantonghydraulic.com",
-    "stockCode": "830839",
+    "stockCode": "920839",
     "englishName": "Shandong Wantong Hydraumatic Co., Ltd.",
     "tags": "新能源汽车, 军工, 中俄贸易概念, 专精特新, 减速器, 融资融券",
     "parent": "",
@@ -42808,7 +42856,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831195",
+    "id": "920195",
     "name": "三祥科技",
     "logo": "",
     "industry": "汽车零部件",
@@ -42822,7 +42870,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "1999 年",
     "website": "www.sun-song.cn",
-    "stockCode": "831195",
+    "stockCode": "920195",
     "englishName": "Qingdao Sunsong Co.,Ltd.",
     "tags": "比亚迪概念, 新能源汽车, 长安汽车概念, 融资融券, 小鹏汽车概念, 人民币贬值受益",
     "parent": "",
@@ -44284,7 +44332,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832651",
+    "id": "920651",
     "name": "天罡股份",
     "logo": "",
     "industry": "通用设备",
@@ -44298,7 +44346,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "2012 年",
     "website": "www.plou.cn",
-    "stockCode": "832651",
+    "stockCode": "920651",
     "englishName": "Weihai Ploumeter Co.,Ltd.",
     "tags": "融资融券, 专精特新, 物联网",
     "parent": "",
@@ -44488,7 +44536,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "837092",
+    "id": "920092",
     "name": "汉鑫科技",
     "logo": "",
     "industry": "IT服务",
@@ -44502,7 +44550,7 @@ export const mockCompanies = [
     "rating": 4.3,
     "founded": "2001 年",
     "website": "www.hiacent.cn",
-    "stockCode": "837092",
+    "stockCode": "920092",
     "englishName": "Shandong Hiacent Technology Co.,Ltd.",
     "tags": "智慧城市, 融资融券, 华为概念, 无人驾驶, 工业互联网, 信创, 人工智能, 华为鲲鹏, 智慧政务, 机器人概念, 数据安全, 数字孪生, 智能交通, 机器视觉, 碳中和, 新型工业化, 独角兽概念, 无人机, 财税数字化, 东数西算(算力), 车联网(车路协同), AIGC概念, 算力租赁, 华为盘古",
     "parent": "",
@@ -44569,7 +44617,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "837212",
+    "id": "920212",
     "name": "智新电子",
     "logo": "",
     "industry": "消费电子",
@@ -44583,7 +44631,7 @@ export const mockCompanies = [
     "rating": 4.1,
     "founded": "2008 年",
     "website": "www.genius-gp.com",
-    "stockCode": "837212",
+    "stockCode": "920212",
     "englishName": "Weifang Genius Electronics Co.,Ltd.",
     "tags": "汽车电子, 融资融券, 消费电子概念, 新能源汽车, 电子竞技, 智能家居, 智能穿戴, 一带一路, 车联网(车路协同)",
     "parent": "",
@@ -46405,7 +46453,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "834261",
+    "id": "920261",
     "name": "一诺威",
     "logo": "",
     "industry": "化学制品",
@@ -46419,7 +46467,7 @@ export const mockCompanies = [
     "rating": 3.5,
     "founded": "2000 年",
     "website": "www.inovpu.com",
-    "stockCode": "834261",
+    "stockCode": "920261",
     "englishName": "Shandong Inov Polyurethane Co., Ltd.",
     "tags": "融资融券",
     "parent": "",
@@ -46688,7 +46736,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831304",
+    "id": "920304",
     "name": "迪尔化工",
     "logo": "",
     "industry": "化学原料",
@@ -46702,7 +46750,7 @@ export const mockCompanies = [
     "rating": 3.7,
     "founded": "2012 年",
     "website": "www.dier-chem.com",
-    "stockCode": "831304",
+    "stockCode": "920304",
     "englishName": "Shandong Huayang Dr Chemical Industry Co.,Ltd.",
     "tags": "储能, 融资融券, 化肥, 光热发电",
     "parent": "",
@@ -47033,7 +47081,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "600898",
+    "id": "400257",
     "name": "*ST美讯",
     "logo": "",
     "industry": "消费电子",
@@ -47047,11 +47095,13 @@ export const mockCompanies = [
     "rating": 4.6,
     "founded": "2005 年",
     "website": "www.gomecomm.com.cn",
-    "stockCode": "600898",
+    "stockCode": "400257",
     "englishName": "Gome Telecom Equipment Co.,Ltd.",
     "tags": "国产操作系统, 消费电子概念, ST板块",
     "parent": "",
-    "related": []
+    "related": [],
+    "listed": false,
+    "stockStatus": "已退市：2025-02-10 交易类退市，转入退市板块；退市板块新代码 400257"
   },
   {
     "id": "688455",
@@ -47081,7 +47131,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "872190",
+    "id": "920190",
     "name": "雷神科技",
     "logo": "",
     "industry": "计算机设备",
@@ -47095,7 +47145,7 @@ export const mockCompanies = [
     "rating": 4.1,
     "founded": "1990 年",
     "website": "www.thunderobot.com",
-    "stockCode": "872190",
+    "stockCode": "920190",
     "englishName": "Qingdao Thunderobot Technology Co.,Ltd.",
     "tags": "星闪概念, 融资融券, 电子竞技, 消费电子概念, WiFi 6, 无线耳机, AI PC, 跨境电商, AIGC概念, 人工智能, 信创, 多模态AI, IP经济(谷子经济)",
     "parent": "",
@@ -47237,7 +47287,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831832",
+    "id": "920932",
     "name": "科达自控",
     "logo": "",
     "industry": "软件开发",
@@ -47251,7 +47301,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "1999 年",
     "website": "www.sxkeda.com",
-    "stockCode": "831832",
+    "stockCode": "920932",
     "englishName": "Shanxi Keda Automatic Control Co.,Ltd.",
     "tags": "机器人概念, 华为概念, 充电桩, 专精特新, 融资融券, 知识产权保护, 信创, 人工智能, 换电概念, 新型工业化, 物联网, 无人驾驶, 钠离子电池, 智慧政务, 华为鲲鹏, 华为盘古",
     "parent": "",
@@ -47492,7 +47542,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "871970",
+    "id": "920970",
     "name": "大禹生物",
     "logo": "",
     "industry": "化学制品",
@@ -47506,7 +47556,7 @@ export const mockCompanies = [
     "rating": 3.5,
     "founded": "1995 年",
     "website": "www.sxdysw.cn",
-    "stockCode": "871970",
+    "stockCode": "920970",
     "englishName": "Shanxi Dayu Bioengineering Co.,Ltd.",
     "tags": "融资融券, 食品安全, 专精特新",
     "parent": "",
@@ -48207,7 +48257,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832982",
+    "id": "920982",
     "name": "锦波生物",
     "logo": "",
     "industry": "美容护理",
@@ -48221,7 +48271,7 @@ export const mockCompanies = [
     "rating": 4.3,
     "founded": "2012 年",
     "website": "www.sxjbswyy.com",
-    "stockCode": "832982",
+    "stockCode": "920982",
     "englishName": "Shanxi Jinbo Bio-Pharmaceutical Co.,Ltd.",
     "tags": "重组蛋白, 融资融券, 专精特新, 医疗器械概念, 合成生物, 高送转预期, 创新药",
     "parent": "",
@@ -48300,7 +48350,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "834765",
+    "id": "920765",
     "name": "美之高",
     "logo": "",
     "industry": "家居用品",
@@ -48314,7 +48364,7 @@ export const mockCompanies = [
     "rating": 4.6,
     "founded": "2016 年",
     "website": "www.meizhigao.com",
-    "stockCode": "834765",
+    "stockCode": "920765",
     "englishName": "Shenzhen Meizhigao Technology Co.,Ltd.",
     "tags": "融资融券, 人民币贬值受益, 跨境电商",
     "parent": "",
@@ -48508,7 +48558,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "838275",
+    "id": "920275",
     "name": "驱动力",
     "logo": "",
     "industry": "养殖业",
@@ -48522,14 +48572,14 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "2011 年",
     "website": "www.gzdrive.top",
-    "stockCode": "838275",
+    "stockCode": "920275",
     "englishName": "Guangdong Drive Bio-Tech Group Co., Ltd.",
     "tags": "融资融券, 宠物经济",
     "parent": "",
     "related": []
   },
   {
-    "id": "831167",
+    "id": "920267",
     "name": "鑫汇科",
     "logo": "",
     "industry": "消费电子",
@@ -48543,7 +48593,7 @@ export const mockCompanies = [
     "rating": 4.3,
     "founded": "2002 年",
     "website": "www.chkcorp.cn",
-    "stockCode": "831167",
+    "stockCode": "920267",
     "englishName": "Shenzhen Chk Co.,Ltd.",
     "tags": "专精特新, 融资融券, 芯片概念, 家用电器",
     "parent": "",
@@ -49207,7 +49257,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832491",
+    "id": "920491",
     "name": "奥迪威",
     "logo": "",
     "industry": "通用设备",
@@ -49221,7 +49271,7 @@ export const mockCompanies = [
     "rating": 4.8,
     "founded": "2005 年",
     "website": "www.audiowell.com",
-    "stockCode": "832491",
+    "stockCode": "920491",
     "englishName": "Audiowell Electronics (Guangdong) Co., Ltd.",
     "tags": "消费电子概念, 机器人概念, 智能汽车, 融资融券, 专精特新, 安防, 芯片概念, 无人驾驶, 新能源汽车, 汽车电子, 人形机器人, 飞行汽车(eVTOL), 低空经济, 物联网, 医疗器械概念, 无人机, 智能家居, 传感器",
     "parent": "",
@@ -49261,7 +49311,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "839680",
+    "id": "920680",
     "name": "广道数字",
     "logo": "",
     "industry": "软件开发",
@@ -49275,7 +49325,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "1995 年",
     "website": "www.suntang.com",
-    "stockCode": "839680",
+    "stockCode": "920680",
     "englishName": "Shenzhen Suntang Digital Technology Co., Ltd.",
     "tags": "军工, 数据安全, 数字经济, 人工智能, 融资融券, 华为概念, 军工信息化, 智慧城市, 职业教育, 数据要素, 新型工业化, 虚拟现实",
     "parent": "",
@@ -49285,7 +49335,9 @@ export const mockCompanies = [
       "启明星辰",
       "超图软件",
       "中科信息"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：北交所代码切换后退市（请过滤）"
   },
   {
     "id": "301413",
@@ -49450,7 +49502,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832469",
+    "id": "920469",
     "name": "富恒新材",
     "logo": "",
     "industry": "塑料制品",
@@ -49464,7 +49516,7 @@ export const mockCompanies = [
     "rating": 4.2,
     "founded": "2014 年",
     "website": "www.szfh.com",
-    "stockCode": "832469",
+    "stockCode": "920469",
     "englishName": "Shenzhen Fuheng New Material Co.,Ltd.",
     "tags": "比亚迪概念, 新能源汽车, 专精特新, PEEK材料, 消费电子概念, 碳纤维, 融资融券, 节能环保",
     "parent": "",
@@ -50688,7 +50740,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "870726",
+    "id": "920926",
     "name": "鸿智科技",
     "logo": "",
     "industry": "小家电",
@@ -50702,7 +50754,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "2004 年",
     "website": "www.hallsmart.com.cn",
-    "stockCode": "870726",
+    "stockCode": "920926",
     "englishName": "Guangdong Hallsmart Intelligence Technology Corp.,Ltd.",
     "tags": "电子商务, 跨境电商, 家用电器, 网络直播, 融资融券, 人民币贬值受益",
     "parent": "",
@@ -51706,7 +51758,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831039",
+    "id": "920039",
     "name": "国义招标",
     "logo": "",
     "industry": "其他社会服务",
@@ -51720,7 +51772,7 @@ export const mockCompanies = [
     "rating": 3.2,
     "founded": "2008 年",
     "website": "www.gmgitc.com",
-    "stockCode": "831039",
+    "stockCode": "920039",
     "englishName": "Gmg International Tendering Co.,Ltd.",
     "tags": "国企改革, 广东国企改革, 数据要素, 新型城镇化, 高股息精选, 融资融券, 军工, 碳中和, 人工智能",
     "parent": "",
@@ -52234,7 +52286,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833075",
+    "id": "920075",
     "name": "柏星龙",
     "logo": "",
     "industry": "包装印刷",
@@ -52248,7 +52300,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "1991 年",
     "website": "www.szbxl.com",
-    "stockCode": "833075",
+    "stockCode": "920075",
     "englishName": "Shenzhen Baixinglong Creative Packaging Co.,Ltd.",
     "tags": "融资融券, 高股息精选, AIGC概念, 多模态AI, 文化传媒概念, IP经济(谷子经济)",
     "parent": "",
@@ -53279,7 +53331,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "837023",
+    "id": "920123",
     "name": "芭薇股份",
     "logo": "",
     "industry": "美容护理",
@@ -53293,7 +53345,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "2000 年",
     "website": "www.gzbawei.com",
-    "stockCode": "837023",
+    "stockCode": "920123",
     "englishName": "Guangdong Bawei Biotechnology Corporation",
     "tags": "合成生物, 医美概念, 融资融券, 新股与次新股",
     "parent": "",
@@ -53961,7 +54013,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "839729",
+    "id": "920729",
     "name": "永顺生物",
     "logo": "",
     "industry": "养殖业",
@@ -53975,7 +54027,7 @@ export const mockCompanies = [
     "rating": 3.4,
     "founded": "2012 年",
     "website": "www.winsun-gd.com",
-    "stockCode": "839729",
+    "stockCode": "920729",
     "englishName": "Guangdong Winsun Bio Pharmaceutical Co.,Ltd.",
     "tags": "融资融券, 动物疫苗, 禽流感",
     "parent": "",
@@ -54833,7 +54885,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "872374",
+    "id": "920374",
     "name": "云里物里",
     "logo": "",
     "industry": "通信设备",
@@ -54847,7 +54899,7 @@ export const mockCompanies = [
     "rating": 4.6,
     "founded": "1990 年",
     "website": "www.minewtech.com",
-    "stockCode": "872374",
+    "stockCode": "920374",
     "englishName": "Shenzhen Minew Technologies Co.,Ltd.",
     "tags": "传感器, 融资融券, 物联网, 星闪概念, 机器人概念, 专精特新, 毫米波雷达, 人民币贬值受益",
     "parent": "",
@@ -55494,7 +55546,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832876",
+    "id": "920876",
     "name": "慧为智能",
     "logo": "",
     "industry": "消费电子",
@@ -55508,7 +55560,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "1996 年",
     "website": "www.techvision.com.cn",
-    "stockCode": "832876",
+    "stockCode": "920876",
     "englishName": "Techvision Intelligent Technology Co., Ltd",
     "tags": "人工智能, 专精特新, 在线教育, 智慧政务, 消费电子概念, 安防, 物联网, 融资融券, 鸿蒙概念, 信创, 芯片概念",
     "parent": "",
@@ -56352,7 +56404,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835185",
+    "id": "920185",
     "name": "贝特瑞",
     "logo": "",
     "industry": "电池",
@@ -56366,7 +56418,7 @@ export const mockCompanies = [
     "rating": 3.0,
     "founded": "2009 年",
     "website": "www.btrchina.com",
-    "stockCode": "835185",
+    "stockCode": "920185",
     "englishName": "Btr New Material Group Co.,Ltd.",
     "tags": "钠离子电池, 石墨烯, 固态电池, 融资融券, 一带一路, 燃料电池, 锂电池概念, 石墨电极",
     "parent": "",
@@ -58175,7 +58227,9 @@ export const mockCompanies = [
       "电科数字",
       "中电兴发",
       "恒为科技"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-07-14 退市；新代码待核实"
   },
   {
     "id": "300976",
@@ -59061,7 +59115,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "872925",
+    "id": "920925",
     "name": "锦好医疗",
     "logo": "",
     "industry": "医疗器械",
@@ -59075,7 +59129,7 @@ export const mockCompanies = [
     "rating": 3.4,
     "founded": "2011 年",
     "website": "www.jinghao.cn",
-    "stockCode": "872925",
+    "stockCode": "920925",
     "englishName": "Huizhou Jinghao Medical Technology Co.,Ltd.",
     "tags": "医疗器械概念, 融资融券, 芯片概念, 跨境电商, 人民币贬值受益",
     "parent": "",
@@ -59612,7 +59666,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "430556",
+    "id": "920556",
     "name": "雅达股份",
     "logo": "",
     "industry": "电网设备",
@@ -59626,7 +59680,7 @@ export const mockCompanies = [
     "rating": 4.6,
     "founded": "2006 年",
     "website": "www.yada.com.cn",
-    "stockCode": "430556",
+    "stockCode": "920556",
     "englishName": "Guangdong Yada Electronics Co., Ltd.",
     "tags": "智能电网, 融资融券, 华为概念, 充电桩, 传感器, 储能, 数据中心, 华为数字能源",
     "parent": "",
@@ -61918,7 +61972,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836892",
+    "id": "920892",
     "name": "广咨国际",
     "logo": "",
     "industry": "建筑装饰",
@@ -61932,7 +61986,7 @@ export const mockCompanies = [
     "rating": 4.2,
     "founded": "2013 年",
     "website": "www.gdiecc.com.cn",
-    "stockCode": "836892",
+    "stockCode": "920892",
     "englishName": "Guangdong Guangzi International Investment Consultants Group Co.,Ltd.",
     "tags": "地方国企改革, 国企改革, 粤港澳大湾区, 广东国企改革, 新型城镇化, 高股息精选, 融资融券, 房屋检测, 乡村振兴",
     "parent": "",
@@ -62674,7 +62728,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836957",
+    "id": "920957",
     "name": "汉维科技",
     "logo": "",
     "industry": "化学制品",
@@ -62688,7 +62742,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "2015 年",
     "website": "www.gdchnv.com",
-    "stockCode": "836957",
+    "stockCode": "920957",
     "englishName": "Chnv Technology Co.,Ltd.",
     "tags": "融资融券, 节能环保, 专精特新",
     "parent": "",
@@ -64346,7 +64400,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831175",
+    "id": "920375",
     "name": "派诺科技",
     "logo": "",
     "industry": "电网设备",
@@ -64360,7 +64414,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "1991 年",
     "website": "www.pmac.com.cn",
-    "stockCode": "831175",
+    "stockCode": "920375",
     "englishName": "Zhuhai Pilot Technology Co.,Ltd.",
     "tags": "充电桩, 物联网, 电力物联网, 智能电网, 专精特新, 碳中和, 华为鲲鹏, 粤港澳大湾区, 建筑节能, 数据中心, 华为概念, 数据要素, 碳交易, 虚拟电厂, 融资融券, 新股与次新股, 储能",
     "parent": "",
@@ -65015,7 +65069,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832110",
+    "id": "920110",
     "name": "雷特科技",
     "logo": "",
     "industry": "其他电源设备",
@@ -65029,7 +65083,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "2015 年",
     "website": "www.ltech.cn",
-    "stockCode": "832110",
+    "stockCode": "920110",
     "englishName": "Zhuhai Ltech Technology Co., Ltd.",
     "tags": "融资融券",
     "parent": "",
@@ -65621,7 +65675,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "837821",
+    "id": "920821",
     "name": "则成电子",
     "logo": "",
     "industry": "元件",
@@ -65635,7 +65689,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "2015 年",
     "website": "www.intflex.cn",
-    "stockCode": "837821",
+    "stockCode": "920821",
     "englishName": "Shenzhen Zecheng Electronics Co.,Ltd.",
     "tags": "PCB概念, 专精特新, 消费电子概念, 虚拟现实, 传感器, 汽车电子, 新能源汽车, 融资融券, 人民币贬值受益",
     "parent": "",
@@ -66889,7 +66943,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833523",
+    "id": "920523",
     "name": "德瑞锂电",
     "logo": "",
     "industry": "电池",
@@ -66903,7 +66957,7 @@ export const mockCompanies = [
     "rating": 3.0,
     "founded": "2017 年",
     "website": "www.huiderui.com",
-    "stockCode": "833523",
+    "stockCode": "920523",
     "englishName": "Huizhou Huiderui Lithium Battery Technology Co., Ltd.",
     "tags": "融资融券, 专精特新, 锂电池概念, 人民币贬值受益",
     "parent": "",
@@ -67078,7 +67132,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836871",
+    "id": "920871",
     "name": "派特尔",
     "logo": "",
     "industry": "汽车零部件",
@@ -67092,7 +67146,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "2017 年",
     "website": "www.w-painter.com",
-    "stockCode": "836871",
+    "stockCode": "920871",
     "englishName": "Zhuhai Painter Technology Co.,Ltd.",
     "tags": "融资融券",
     "parent": "",
@@ -67569,7 +67623,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "870976",
+    "id": "920976",
     "name": "视声智能",
     "logo": "",
     "industry": "计算机设备",
@@ -67583,7 +67637,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "2014 年",
     "website": "www.gvssmart.cn",
-    "stockCode": "870976",
+    "stockCode": "920976",
     "englishName": "Gvs Smart Co.,Ltd.",
     "tags": "智能家居, 融资融券, 数据安全, 网络安全, 人脸识别",
     "parent": "",
@@ -68342,7 +68396,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831627",
+    "id": "920627",
     "name": "力王股份",
     "logo": "",
     "industry": "电池",
@@ -68356,7 +68410,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "2001 年",
     "website": "www.liwangbattery.com",
-    "stockCode": "831627",
+    "stockCode": "920627",
     "englishName": "Guangdong Liwang New Energy Co.,Ltd.",
     "tags": "融资融券, 固态电池, 储能, 两轮车, 锂电池概念",
     "parent": "",
@@ -68531,7 +68585,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836807",
+    "id": "920807",
     "name": "奔朗新材",
     "logo": "",
     "industry": "通用设备",
@@ -68545,7 +68599,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "2000 年",
     "website": "www.monte-bianco.com",
-    "stockCode": "836807",
+    "stockCode": "920807",
     "englishName": "Monte Bianco Diamond Applications Co., Ltd.",
     "tags": "融资融券, 稀土永磁",
     "parent": "",
@@ -68897,7 +68951,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "870866",
+    "id": "920866",
     "name": "绿亨科技",
     "logo": "",
     "industry": "农化制品",
@@ -68911,7 +68965,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "2008 年",
     "website": "www.luhenggroup.com",
-    "stockCode": "870866",
+    "stockCode": "920866",
     "englishName": "Luheng Technology Group Co.,Ltd.",
     "tags": "融资融券, 乡村振兴, 农业种植, 数字经济, 玉米",
     "parent": "",
@@ -69245,7 +69299,9 @@ export const mockCompanies = [
       "新华制药",
       "华仁药业",
       "众生药业"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-07-17 退市；新代码待核实"
   },
   {
     "id": "002227",
@@ -69491,7 +69547,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873001",
+    "id": "920001",
     "name": "纬达光电",
     "logo": "",
     "industry": "光学光电子",
@@ -69505,7 +69561,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "2001 年",
     "website": "www.winda.cn",
-    "stockCode": "873001",
+    "stockCode": "920001",
     "englishName": "Winda Opto-Electronics Co.,Ltd.",
     "tags": "地方国企改革, 国企改革, 广东国企改革, 融资融券, 专精特新, OLED, AI眼镜",
     "parent": "",
@@ -69747,7 +69803,9 @@ export const mockCompanies = [
       "大华股份",
       "深天马A",
       "欣旺达"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-10-23 主动退市；新代码待核实"
   },
   {
     "id": "002888",
@@ -70074,7 +70132,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "000040",
+    "id": "400263",
     "name": "ST旭蓝",
     "logo": "",
     "industry": "电力",
@@ -70088,7 +70146,7 @@ export const mockCompanies = [
     "rating": 3.2,
     "founded": "2015 年",
     "website": "www.dongxulantian.com",
-    "stockCode": "000040",
+    "stockCode": "400263",
     "englishName": "Tunghsu Azure Renewable Energy Co.,Ltd.",
     "tags": "太阳能, 固废处理, 大运会, 农村环境治理, 区块链, PPP概念, 粤港澳大湾区, 华为概念, 富时罗素概念股, 美丽中国, 节能环保, 光伏建筑一体化, 绿色电力, 光伏概念, TOPCON电池, 储能, 粮食概念, 风电, ST板块, 生态农业",
     "parent": "",
@@ -70098,7 +70156,9 @@ export const mockCompanies = [
       "龙净环保",
       "ST中装",
       "*ST中利"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-04-30 交易类退市，转入退市板块；退市板块新代码 400263"
   },
   {
     "id": "002911",
@@ -70668,7 +70728,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "002336",
+    "id": "400274",
     "name": "*ST人乐",
     "logo": "",
     "industry": "零售",
@@ -70682,7 +70742,7 @@ export const mockCompanies = [
     "rating": 3.2,
     "founded": "2002 年",
     "website": "www.renrenle.cn",
-    "stockCode": "002336",
+    "stockCode": "400274",
     "englishName": "Renrenle Commercial Group Co.,Ltd.",
     "tags": "广东自贸区, 跨境电商, 电子商务, 地方国企改革, 国企改革, 商超百货, 粤港澳大湾区, 预制菜, 网络直播, ST板块",
     "parent": "",
@@ -70692,7 +70752,9 @@ export const mockCompanies = [
       "红棉股份",
       "天虹股份",
       "欧亚集团"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-07-04 规范类退市，转入退市板块；退市板块新代码 400274"
   },
   {
     "id": "000045",
@@ -71234,7 +71296,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831768",
+    "id": "920768",
     "name": "拾比佰",
     "logo": "",
     "industry": "白色家电",
@@ -71248,7 +71310,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "1998 年",
     "website": "www.zhspb.com",
-    "stockCode": "831768",
+    "stockCode": "920768",
     "englishName": "Zhuhai Speedbird Pvc Film Laminated Metal Sheet Co.,Ltd.",
     "tags": "华为概念, 融资融券, 粤港澳大湾区, 家用电器",
     "parent": "",
@@ -71609,7 +71671,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832023",
+    "id": "920023",
     "name": "田野股份",
     "logo": "",
     "industry": "农产品加工",
@@ -71623,7 +71685,7 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "2016 年",
     "website": "www.tygfny.cn",
-    "stockCode": "832023",
+    "stockCode": "920023",
     "englishName": "Tianye Innovation Company",
     "tags": "融资融券, 乡村振兴, 农业种植, 土地流转, 西部大开发, 创投",
     "parent": "",
@@ -71798,7 +71860,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832885",
+    "id": "920885",
     "name": "星辰科技",
     "logo": "",
     "industry": "自动化设备",
@@ -71812,7 +71874,7 @@ export const mockCompanies = [
     "rating": 3.2,
     "founded": "2013 年",
     "website": "www.stars.com.cn",
-    "stockCode": "832885",
+    "stockCode": "920885",
     "englishName": "Guilin Stars Science And Technology Co.,Ltd.",
     "tags": "军工, 风电, 融资融券, 新能源汽车, 商业航天, 西部大开发, 储能",
     "parent": "",
@@ -72095,7 +72157,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "838837",
+    "id": "920837",
     "name": "华原股份",
     "logo": "",
     "industry": "汽车零部件",
@@ -72109,7 +72171,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "1991 年",
     "website": "www.watyuan.com",
-    "stockCode": "838837",
+    "stockCode": "920837",
     "englishName": "Guangxi Watyuan Filtration System Co., Ltd.",
     "tags": "地方国企改革, 国企改革, 专精特新, 融资融券, 西部大开发",
     "parent": "",
@@ -73168,7 +73230,9 @@ export const mockCompanies = [
       "创意信息",
       "科大国创",
       "中电兴发"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-10-28 重大违法强制退市；新代码待核实"
   },
   {
     "id": "600251",
@@ -74262,7 +74326,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873593",
+    "id": "920593",
     "name": "鼎智科技",
     "logo": "",
     "industry": "自动化设备",
@@ -74276,7 +74340,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "1991 年",
     "website": "www.dingsmotion.com",
-    "stockCode": "873593",
+    "stockCode": "920593",
     "englishName": "Jiangsu Dings Intelligent Control Technology Co., Ltd.",
     "tags": "专精特新, 医疗器械概念, 融资融券, 机器人概念, 人形机器人, 3D打印, 减速器",
     "parent": "",
@@ -74289,7 +74353,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "839790",
+    "id": "920790",
     "name": "联迪信息",
     "logo": "",
     "industry": "IT服务",
@@ -74303,7 +74367,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "2017 年",
     "website": "www.liandisys.com.cn",
-    "stockCode": "839790",
+    "stockCode": "920790",
     "englishName": "Nanjing Liandi Information Systems Co.,Ltd.",
     "tags": "智慧城市, 电力物联网, 手机游戏, 互联网金融, 数据要素, 智能交通, 云办公, 互联网医疗, 融资融券, 水利, 节能环保, 储能, 乡村振兴, 数字乡村, 车联网(车路协同), 人民币贬值受益",
     "parent": "",
@@ -74370,7 +74434,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833533",
+    "id": "920533",
     "name": "骏创科技",
     "logo": "",
     "industry": "汽车零部件",
@@ -74384,7 +74448,7 @@ export const mockCompanies = [
     "rating": 3.2,
     "founded": "2009 年",
     "website": "www.szjunchuang.com",
-    "stockCode": "833533",
+    "stockCode": "920533",
     "englishName": "Suzhou Junchuang Auto Technologies Co.,Ltd.",
     "tags": "新能源汽车, 融资融券, 特斯拉概念, 人形机器人, 无人驾驶, 机器人概念, 人民币贬值受益",
     "parent": "",
@@ -74424,7 +74488,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836422",
+    "id": "920422",
     "name": "润普食品",
     "logo": "",
     "industry": "化学制品",
@@ -74438,7 +74502,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "2019 年",
     "website": "www.muprofood.com",
-    "stockCode": "836422",
+    "stockCode": "920422",
     "englishName": "Jiangsu Mupro Ift Corp.",
     "tags": "融资融券, 人民币贬值受益",
     "parent": "",
@@ -74909,7 +74973,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "430418",
+    "id": "920418",
     "name": "苏轴股份",
     "logo": "",
     "industry": "汽车零部件",
@@ -74923,7 +74987,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "1997 年",
     "website": "www.sbfcn.com",
-    "stockCode": "430418",
+    "stockCode": "920418",
     "englishName": "Suzhou Bearing Factory Co.,Ltd.",
     "tags": "专精特新, 地方国企改革, 国企改革, 江苏国企改革, 军民融合, 融资融券, 新能源汽车, 机器人概念, 军工",
     "parent": "",
@@ -75044,7 +75108,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873726",
+    "id": "920026",
     "name": "卓兆点胶",
     "logo": "",
     "industry": "专用设备",
@@ -75058,7 +75122,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "1990 年",
     "website": "www.zz-t.com",
-    "stockCode": "873726",
+    "stockCode": "920026",
     "englishName": "Suzhou Zhuozhao Dispensing Technology Co., Ltd",
     "tags": "融资融券, 比亚迪概念, 光伏概念, 苹果概念, 机器人概念, 专精特新, 芯片概念, 消费电子概念",
     "parent": "",
@@ -75233,7 +75297,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836720",
+    "id": "920720",
     "name": "吉冈精密",
     "logo": "",
     "industry": "通用设备",
@@ -75247,7 +75311,7 @@ export const mockCompanies = [
     "rating": 4.2,
     "founded": "2010 年",
     "website": "www.ysoka.com",
-    "stockCode": "836720",
+    "stockCode": "920720",
     "englishName": "Wuxi Yoshioka Precision Technology Corp.,Ltd.",
     "tags": "宁德时代概念, 小米概念, 华为汽车, 融资融券, 比亚迪概念, 新能源汽车, 5G, 减速器, 特斯拉概念, 富士康概念",
     "parent": "",
@@ -75557,7 +75621,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "872392",
+    "id": "920392",
     "name": "佳合科技",
     "logo": "",
     "industry": "包装印刷",
@@ -75571,7 +75635,7 @@ export const mockCompanies = [
     "rating": 4.3,
     "founded": "2002 年",
     "website": "www.supermix.com.cn",
-    "stockCode": "872392",
+    "stockCode": "920392",
     "englishName": "Kunshan Supermix Printing Technology Co.,Ltd.",
     "tags": "融资融券, 股权转让(并购重组), 高送转预期",
     "parent": "",
@@ -76597,7 +76661,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "839167",
+    "id": "920167",
     "name": "同享科技",
     "logo": "",
     "industry": "光伏设备",
@@ -76611,7 +76675,7 @@ export const mockCompanies = [
     "rating": 4.0,
     "founded": "2006 年",
     "website": "www.tonyshare.com",
-    "stockCode": "839167",
+    "stockCode": "920167",
     "englishName": "Tonyshare(Suzhou)Electronic Material Technology Co.,Ltd.",
     "tags": "融资融券, BC电池, 光伏概念, 专精特新",
     "parent": "",
@@ -76759,7 +76823,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831641",
+    "id": "920641",
     "name": "格利尔",
     "logo": "",
     "industry": "元件",
@@ -76773,7 +76837,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "1998 年",
     "website": "www.gloriatechnology.com",
-    "stockCode": "831641",
+    "stockCode": "920641",
     "englishName": "Gloria Technology Llc",
     "tags": "光伏概念, 新能源汽车, 融资融券, 智慧城市, 智慧灯杆, 传感器, 车联网(车路协同), 智能音箱, 军工, 家用电器",
     "parent": "",
@@ -76972,7 +77036,9 @@ export const mockCompanies = [
       "佰维存储",
       "深天马A",
       "深科达"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-12-11 交易类退市+重大违法；新代码待核实"
   },
   {
     "id": "688607",
@@ -77164,7 +77230,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "839371",
+    "id": "920371",
     "name": "欧福蛋业",
     "logo": "",
     "industry": "农产品加工",
@@ -77178,14 +77244,14 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "1994 年",
     "website": "www.ovodan.cn",
-    "stockCode": "839371",
+    "stockCode": "920371",
     "englishName": "Suzhou Ovodan Foods Co.,Ltd.",
     "tags": "预制菜, 融资融券",
     "parent": "",
     "related": []
   },
   {
-    "id": "838262",
+    "id": "920262",
     "name": "太湖雪",
     "logo": "",
     "industry": "服装家纺",
@@ -77199,7 +77265,7 @@ export const mockCompanies = [
     "rating": 4.0,
     "founded": "2007 年",
     "website": "www.taihuxue.com",
-    "stockCode": "838262",
+    "stockCode": "920262",
     "englishName": "Suzhou Taihusnow Silk Co.,Ltd.",
     "tags": "融资融券, 跨境电商, 网红经济, 网络直播",
     "parent": "",
@@ -77478,7 +77544,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833914",
+    "id": "920914",
     "name": "远航精密",
     "logo": "",
     "industry": "能源金属",
@@ -77492,7 +77558,7 @@ export const mockCompanies = [
     "rating": 3.9,
     "founded": "2015 年",
     "website": "www.sinonic.com",
-    "stockCode": "833914",
+    "stockCode": "920914",
     "englishName": "Jiangsu Sinonic Precision Alloy Co.,Ltd.",
     "tags": "专精特新, 金属镍, 小金属概念, 融资融券, 锂电池概念",
     "parent": "",
@@ -77823,7 +77889,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832735",
+    "id": "920735",
     "name": "德源药业",
     "logo": "",
     "industry": "化学制药",
@@ -77837,7 +77903,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "2003 年",
     "website": "www.pharmdy.com",
-    "stockCode": "832735",
+    "stockCode": "920735",
     "englishName": "Jiangsu Deyuan Pharmaceutical Co.,Ltd.",
     "tags": "融资融券, 仿制药一致性评价, 减肥药, 创新药",
     "parent": "",
@@ -78249,7 +78315,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "837663",
+    "id": "920663",
     "name": "明阳科技",
     "logo": "",
     "industry": "汽车零部件",
@@ -78263,7 +78329,7 @@ export const mockCompanies = [
     "rating": 3.0,
     "founded": "2001 年",
     "website": "www.mykj-sz.com",
-    "stockCode": "837663",
+    "stockCode": "920663",
     "englishName": "Mingyang Technology Suzhou Co., Ltd.",
     "tags": "融资融券, 减速器, 专精特新",
     "parent": "",
@@ -78699,7 +78765,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836221",
+    "id": "920221",
     "name": "易实精密",
     "logo": "",
     "industry": "汽车零部件",
@@ -78713,7 +78779,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "2009 年",
     "website": "www.ecprecision.com",
-    "stockCode": "836221",
+    "stockCode": "920221",
     "englishName": "Ec Precision Technology (Jiangsu) Corporation",
     "tags": "融资融券, 专精特新, 新能源汽车",
     "parent": "",
@@ -78801,7 +78867,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "870436",
+    "id": "920436",
     "name": "大地电气",
     "logo": "",
     "industry": "汽车零部件",
@@ -78815,7 +78881,7 @@ export const mockCompanies = [
     "rating": 4.0,
     "founded": "2012 年",
     "website": "www.ntgec.com",
-    "stockCode": "870436",
+    "stockCode": "920436",
     "englishName": "Nantong Great Electric Co.,Ltd.",
     "tags": "新能源汽车, 专精特新, 融资融券, 无人驾驶, 百度概念, 充电桩",
     "parent": "",
@@ -79059,7 +79125,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "871694",
+    "id": "920694",
     "name": "中裕科技",
     "logo": "",
     "industry": "橡胶制品",
@@ -79073,7 +79139,7 @@ export const mockCompanies = [
     "rating": 3.2,
     "founded": "2016 年",
     "website": "www.zyfire.cc",
-    "stockCode": "871694",
+    "stockCode": "920694",
     "englishName": "Zyfire Hose Corporation",
     "tags": "页岩气, 融资融券, 专精特新, 人民币贬值受益",
     "parent": "",
@@ -80358,7 +80424,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "871396",
+    "id": "920396",
     "name": "常辅股份",
     "logo": "",
     "industry": "自动化设备",
@@ -80372,7 +80438,7 @@ export const mockCompanies = [
     "rating": 3.7,
     "founded": "1994 年",
     "website": "www.czcdf.cn",
-    "stockCode": "871396",
+    "stockCode": "920396",
     "englishName": "Changzhou Power Station Auxiliary Equipment Co.,Ltd.",
     "tags": "核电, 融资融券, 可控核聚变",
     "parent": "",
@@ -80589,7 +80655,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "873665",
+    "id": "920665",
     "name": "科强股份",
     "logo": "",
     "industry": "橡胶制品",
@@ -80603,7 +80669,7 @@ export const mockCompanies = [
     "rating": 4.2,
     "founded": "1998 年",
     "website": "www.keqiangtape.com",
-    "stockCode": "873665",
+    "stockCode": "920665",
     "englishName": "Jiangsu Keqiang New Material Co.,Ltd.",
     "tags": "融资融券, 光伏概念, 高铁, PCB概念, 商业航天, 专精特新",
     "parent": "",
@@ -81146,7 +81212,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832278",
+    "id": "920278",
     "name": "鹿得医疗",
     "logo": "",
     "industry": "医疗器械",
@@ -81160,7 +81226,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "2014 年",
     "website": "www.asian-medical.com",
-    "stockCode": "832278",
+    "stockCode": "920278",
     "englishName": "Honsun(Nantong) Co.,Ltd.",
     "tags": "医疗器械概念, 跨境电商, 融资融券, 阿里巴巴概念, 人民币贬值受益",
     "parent": "",
@@ -81281,7 +81347,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835305",
+    "id": "920305",
     "name": "云创数据",
     "logo": "",
     "industry": "IT服务",
@@ -81295,7 +81361,7 @@ export const mockCompanies = [
     "rating": 4.1,
     "founded": "2013 年",
     "website": "www.cstor.cn",
-    "stockCode": "835305",
+    "stockCode": "920305",
     "englishName": "Nanjing Innovative Data Technologies,Inc.",
     "tags": "专精特新, 人工智能, 数字经济, 智慧城市, ChatGPT概念, AIGC概念, 信创, 国产替代, 融资融券, 新型工业化, 数据要素, 智能医疗, 机器视觉, 智能交通, 华为概念, 独角兽概念, 东数西算(算力)",
     "parent": "",
@@ -81305,7 +81371,9 @@ export const mockCompanies = [
       "荣联科技",
       "汉王科技",
       "中科信息"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：北交所代码切换后退市（请过滤）"
   },
   {
     "id": "301229",
@@ -83540,7 +83608,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831834",
+    "id": "920834",
     "name": "三维股份",
     "logo": "",
     "industry": "橡胶制品",
@@ -83554,7 +83622,7 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "1999 年",
     "website": "www.sanweijs.com",
-    "stockCode": "831834",
+    "stockCode": "920834",
     "englishName": "Zhenjiang Sanwei Conveying Equipment Co.,Ltd.",
     "tags": "融资融券",
     "parent": "",
@@ -83615,7 +83683,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "871642",
+    "id": "920642",
     "name": "通易航天",
     "logo": "",
     "industry": "军工装备",
@@ -83629,7 +83697,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "2015 年",
     "website": "",
-    "stockCode": "871642",
+    "stockCode": "920642",
     "englishName": "Nantong Tongyi Aerospace Science And Technology Co., Ltd.",
     "tags": "军工, 小米概念, 融资融券, 新能源汽车, 专精特新, 大飞机, 碳纤维",
     "parent": "",
@@ -84359,7 +84427,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836547",
+    "id": "920547",
     "name": "无锡晶海",
     "logo": "",
     "industry": "化学制药",
@@ -84373,7 +84441,7 @@ export const mockCompanies = [
     "rating": 3.5,
     "founded": "2010 年",
     "website": "www.chinaaminoacid.com",
-    "stockCode": "836547",
+    "stockCode": "920547",
     "englishName": "Wuxi Jinghai Amino Acid Co.,Ltd.",
     "tags": "融资融券, 专精特新, 合成生物, 新股与次新股, 人民币贬值受益",
     "parent": "",
@@ -84916,7 +84984,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "837006",
+    "id": "920006",
     "name": "晟楠科技",
     "logo": "",
     "industry": "军工装备",
@@ -84930,7 +84998,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "2020 年",
     "website": "www.jssndz.com",
-    "stockCode": "837006",
+    "stockCode": "920006",
     "englishName": "Jiangsu Shengnan Electronic Technology Co.,Ltd.",
     "tags": "专精特新, 军工, 融资融券, 减速器, 无人机",
     "parent": "",
@@ -84997,7 +85065,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "834950",
+    "id": "920950",
     "name": "迅安科技",
     "logo": "",
     "industry": "通用设备",
@@ -85011,7 +85079,7 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "2001 年",
     "website": "www.shine-xunan.com",
-    "stockCode": "834950",
+    "stockCode": "920950",
     "englishName": "Changzhou Shine Science And Technology Co.,Ltd.",
     "tags": "融资融券, 人民币贬值受益",
     "parent": "",
@@ -86233,7 +86301,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "872931",
+    "id": "920931",
     "name": "无锡鼎邦",
     "logo": "",
     "industry": "专用设备",
@@ -86247,7 +86315,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "2006 年",
     "website": "www.ding-bang.com.cn",
-    "stockCode": "872931",
+    "stockCode": "920931",
     "englishName": "Wuxi Dingbang Heat Exchange Equipment Co.,Ltd.",
     "tags": "融资融券, 专精特新, 新股与次新股",
     "parent": "",
@@ -86308,7 +86376,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832089",
+    "id": "920089",
     "name": "禾昌聚合",
     "logo": "",
     "industry": "塑料制品",
@@ -86322,7 +86390,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "2009 年",
     "website": "www.szhc.com",
-    "stockCode": "832089",
+    "stockCode": "920089",
     "englishName": "Suzhou Hechang Polymeric Materials Co.,Ltd.",
     "tags": "融资融券, 比亚迪概念, 小米汽车",
     "parent": "",
@@ -86350,7 +86418,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "833509",
+    "id": "920509",
     "name": "同惠电子",
     "logo": "",
     "industry": "通用设备",
@@ -86364,7 +86432,7 @@ export const mockCompanies = [
     "rating": 4.3,
     "founded": "1993 年",
     "website": "www.tonghui.com.cn",
-    "stockCode": "833509",
+    "stockCode": "920509",
     "englishName": "Changzhou Tonghui Electronic Co.,Ltd.",
     "tags": "专精特新, 融资融券, 华为概念, 第三代半导体, 汽车芯片, 消费电子概念, 芯片概念",
     "parent": "",
@@ -86859,7 +86927,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "871245",
+    "id": "920245",
     "name": "威博液压",
     "logo": "",
     "industry": "工程机械",
@@ -86873,7 +86941,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "2005 年",
     "website": "www.vibo-hydraulics.com",
-    "stockCode": "871245",
+    "stockCode": "920245",
     "englishName": "Jiangsu Vibo Hydraulics Joint Stock Co.,Ltd.",
     "tags": "融资融券, 专精特新, 中俄贸易概念",
     "parent": "",
@@ -87516,7 +87584,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832662",
+    "id": "920662",
     "name": "方盛股份",
     "logo": "",
     "industry": "通用设备",
@@ -87530,7 +87598,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "1999 年",
     "website": "www.fscoolers.com",
-    "stockCode": "832662",
+    "stockCode": "920662",
     "englishName": "Wuxi Fangsheng Heat Exchanger Co.,Ltd.",
     "tags": "军民融合, 风电, 储能, 氢能源, 融资融券, 燃料电池, 专精特新, 新能源汽车, 数据中心",
     "parent": "",
@@ -88361,7 +88429,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835857",
+    "id": "920057",
     "name": "百甲科技",
     "logo": "",
     "industry": "建筑装饰",
@@ -88375,7 +88443,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "2002 年",
     "website": "www.zmbesta.com",
-    "stockCode": "835857",
+    "stockCode": "920057",
     "englishName": "Xuzhou Zm-Besta Heavy Steel Structure Co.,Ltd.",
     "tags": "融资融券, 光伏建筑一体化",
     "parent": "",
@@ -88544,7 +88612,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "600200",
+    "id": "400286",
     "name": "江苏吴中",
     "logo": "",
     "industry": "化学制药",
@@ -88558,7 +88626,7 @@ export const mockCompanies = [
     "rating": 3.7,
     "founded": "1998 年",
     "website": "www.600200.com",
-    "stockCode": "600200",
+    "stockCode": "400286",
     "englishName": "Jiangsu Wuzhong Pharmaceutical Development Co.,Ltd.",
     "tags": "抗癌, 融资融券, 转融券标的, 医保目录, 仿制药, 流感, 仿制药一致性评价, 富时罗素概念股, 医美概念, 中医药, 幽门螺杆菌概念, 肝炎概念, 辅助生殖, 创新药, 沪股通, 猴痘概念, 重组蛋白, 人工智能, 维生素",
     "parent": "",
@@ -88568,7 +88636,9 @@ export const mockCompanies = [
       "双鹭药业",
       "新华制药",
       "众生药业"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-12-31 重大违法强制退市，转入退市板块；退市板块新代码 400286"
   },
   {
     "id": "601100",
@@ -89276,7 +89346,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "000584",
+    "id": "400275",
     "name": "*ST工智",
     "logo": "",
     "industry": "自动化设备",
@@ -89290,7 +89360,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "1997 年",
     "website": "www.hgzn.com",
-    "stockCode": "000584",
+    "stockCode": "400275",
     "englishName": "Jiangsu Hagong Intelligent Robot Co.,Ltd.",
     "tags": "高端装备, 蔚来汽车概念, 工业机器人, 机器人概念, 新能源汽车, 军工, 比亚迪概念, 理想汽车概念, 专精特新, 医疗机器人, ST板块, 医美概念, 新型工业化, 长安汽车概念, 一体化压铸, 机器视觉, 固态电池, 特斯拉概念, 人工智能, 锂电池概念",
     "parent": "",
@@ -89300,7 +89370,9 @@ export const mockCompanies = [
       "巨一科技",
       "信邦智能",
       "三丰智能"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-07-11 规范类退市，转入退市板块；退市板块新代码 400275"
   },
   {
     "id": "000816",
@@ -89723,7 +89795,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "837046",
+    "id": "920046",
     "name": "亿能电力",
     "logo": "",
     "industry": "电网设备",
@@ -89737,7 +89809,7 @@ export const mockCompanies = [
     "rating": 4.6,
     "founded": "2001 年",
     "website": "www.yinow.cn",
-    "stockCode": "837046",
+    "stockCode": "920046",
     "englishName": "Wuxi Yinow Electric Equipment Co., Ltd.",
     "tags": "储能, 高铁, 融资融券, 专精特新, 光伏概念",
     "parent": "",
@@ -89960,7 +90032,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "870204",
+    "id": "920204",
     "name": "沪江材料",
     "logo": "",
     "industry": "包装印刷",
@@ -89974,7 +90046,7 @@ export const mockCompanies = [
     "rating": 4.2,
     "founded": "2015 年",
     "website": "www.njhjgs.com",
-    "stockCode": "870204",
+    "stockCode": "920204",
     "englishName": "Nanjing Hujiang Composite Materials Co., Ltd.",
     "tags": "PET铜箔, 核污染防治, 融资融券, 专精特新, 光伏概念",
     "parent": "",
@@ -89985,7 +90057,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "870299",
+    "id": "920299",
     "name": "灿能电力",
     "logo": "",
     "industry": "电网设备",
@@ -89999,7 +90071,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "2014 年",
     "website": "www.shining-electric.com",
-    "stockCode": "870299",
+    "stockCode": "920299",
     "englishName": "Nanjing Shining Electric Automation Co,Ltd.",
     "tags": "特高压, 智能电网, 融资融券",
     "parent": "",
@@ -90531,7 +90603,9 @@ export const mockCompanies = [
       "ST证通",
       "吉大正元",
       "久远银海"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-07-14 退市；新代码待核实"
   },
   {
     "id": "300385",
@@ -90696,7 +90770,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "830946",
+    "id": "920946",
     "name": "森萱医药",
     "logo": "",
     "industry": "化学制药",
@@ -90710,7 +90784,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "2014 年",
     "website": "www.senxuan.cn",
-    "stockCode": "830946",
+    "stockCode": "920946",
     "englishName": "Jiangsu Senxuan Pharmaceutical Co.,Ltd.",
     "tags": "地方国企改革, 国企改革, 融资融券",
     "parent": "",
@@ -90744,7 +90818,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836699",
+    "id": "920699",
     "name": "海达尔",
     "logo": "",
     "industry": "白色家电",
@@ -90758,7 +90832,7 @@ export const mockCompanies = [
     "rating": 3.9,
     "founded": "2014 年",
     "website": "www.wxhdgroup.com",
-    "stockCode": "836699",
+    "stockCode": "920699",
     "englishName": "Wuxi Haidaer Precision Slides Co.,Ltd.",
     "tags": "华为概念, 家用电器, 比亚迪概念, 融资融券, 高送转预期",
     "parent": "",
@@ -90900,7 +90974,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "871263",
+    "id": "920363",
     "name": "莱赛激光",
     "logo": "",
     "industry": "通用设备",
@@ -90914,7 +90988,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "2002 年",
     "website": "www.laisai.com",
-    "stockCode": "871263",
+    "stockCode": "920363",
     "englishName": "Laisai Laser Technology Co.,Ltd.",
     "tags": "专精特新, 农机, 新型城镇化, 高端装备, 卫星导航, 无人驾驶, 无人机, 机器视觉, 安防, 传感器, 商业航天, 生态农业, 融资融券, 车联网(车路协同), 新股与次新股",
     "parent": "",
@@ -90981,7 +91055,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833284",
+    "id": "920284",
     "name": "灵鸽科技",
     "logo": "",
     "industry": "专用设备",
@@ -90995,7 +91069,7 @@ export const mockCompanies = [
     "rating": 3.9,
     "founded": "2009 年",
     "website": "www.lingood.com.cn",
-    "stockCode": "833284",
+    "stockCode": "920284",
     "englishName": "Wuxi Lingood Machinery Technology Co.,Ltd.",
     "tags": "专精特新, 宁德时代概念, 人造肉, 新型工业化, 融资融券, 固态电池, 锂电池概念, 新股与次新股",
     "parent": "",
@@ -91035,7 +91109,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "834014",
+    "id": "920014",
     "name": "特瑞斯",
     "logo": "",
     "industry": "专用设备",
@@ -91049,7 +91123,7 @@ export const mockCompanies = [
     "rating": 3.5,
     "founded": "1990 年",
     "website": "www.terrence.com.cn",
-    "stockCode": "834014",
+    "stockCode": "920014",
     "englishName": "Terrence Energy Co.,Ltd.",
     "tags": "专精特新, 天然气, 融资融券, 氢能源",
     "parent": "",
@@ -91323,7 +91397,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "600083",
+    "id": "400258",
     "name": "*ST博信",
     "logo": "",
     "industry": "综合",
@@ -91337,7 +91411,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "2011 年",
     "website": "www.toppers.com.cn",
-    "stockCode": "600083",
+    "stockCode": "400258",
     "englishName": "Jiangsu Boxin Investing&Holdings Co.,Ltd.",
     "tags": "机器人概念, 地方国企改革, 江苏国企改革, 国企改革, 智能手表, 智能音箱, 消费电子概念, 家用电器, 智能家居, ST板块",
     "parent": "",
@@ -91347,7 +91421,9 @@ export const mockCompanies = [
       "福日电子",
       "澳柯玛",
       "万润科技"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-03-05 交易类退市，转入退市板块；退市板块新代码 400258"
   },
   {
     "id": "603358",
@@ -92216,7 +92292,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "873339",
+    "id": "920339",
     "name": "恒太照明",
     "logo": "",
     "industry": "光学光电子",
@@ -92230,7 +92306,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "1994 年",
     "website": "www.evertielighting.cn",
-    "stockCode": "873339",
+    "stockCode": "920339",
     "englishName": "Jiangsu Ever-Tie Lighting Co.,Ltd.",
     "tags": "融资融券, 人民币贬值受益",
     "parent": "",
@@ -92264,7 +92340,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836149",
+    "id": "920149",
     "name": "旭杰科技",
     "logo": "",
     "industry": "建筑装饰",
@@ -92278,7 +92354,7 @@ export const mockCompanies = [
     "rating": 3.7,
     "founded": "2019 年",
     "website": "www.jcongroup.cn",
-    "stockCode": "836149",
+    "stockCode": "920149",
     "englishName": "Jcon Technology (Suzhou) Co.,Ltd.",
     "tags": "装配式建筑, 光伏建筑一体化, 融资融券, 新型城镇化, 建筑节能, 房屋检测, 股权转让(并购重组)",
     "parent": "",
@@ -92291,7 +92367,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832802",
+    "id": "920802",
     "name": "保丽洁",
     "logo": "",
     "industry": "环保设备",
@@ -92305,7 +92381,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "2002 年",
     "website": "www.polygee.com",
-    "stockCode": "832802",
+    "stockCode": "920802",
     "englishName": "Jiangsu Polygee Environmental Technology Co.,Ltd.",
     "tags": "融资融券, 节能环保",
     "parent": "",
@@ -92390,7 +92466,9 @@ export const mockCompanies = [
       "*ST嘉寓",
       "TCL中环",
       "拓日新能"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-07-10 财务类退市；新代码待核实"
   },
   {
     "id": "603906",
@@ -92522,7 +92600,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "833427",
+    "id": "920427",
     "name": "华维设计",
     "logo": "",
     "industry": "建筑装饰",
@@ -92536,7 +92614,7 @@ export const mockCompanies = [
     "rating": 3.5,
     "founded": "2007 年",
     "website": "www.hwsjjt.com",
-    "stockCode": "833427",
+    "stockCode": "920427",
     "englishName": "Hua Wei Design Group Co.,Ltd.",
     "tags": "高股息精选, 新型城镇化, 融资融券, 房屋检测, 地下管网",
     "parent": "",
@@ -92975,7 +93053,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873167",
+    "id": "920367",
     "name": "新赣江",
     "logo": "",
     "industry": "化学制药",
@@ -92989,7 +93067,7 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "1999 年",
     "website": "www.xgjyy.com",
-    "stockCode": "873167",
+    "stockCode": "920367",
     "englishName": "Jiangxi Xinganjiang Pharmaceutical Co.,Ltd.",
     "tags": "流感, 维生素, 融资融券",
     "parent": "",
@@ -94648,7 +94726,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "839719",
+    "id": "920719",
     "name": "宁新新材",
     "logo": "",
     "industry": "钢铁",
@@ -94662,7 +94740,7 @@ export const mockCompanies = [
     "rating": 4.6,
     "founded": "1999 年",
     "website": "www.jxningxin.com",
-    "stockCode": "839719",
+    "stockCode": "920719",
     "englishName": "Jiangxi Ningxin New Material Co., Ltd.",
     "tags": "石墨电极, 专精特新, 宁德时代概念, 石墨烯, 融资融券, 第三代半导体, 锂电池概念, 燃料电池",
     "parent": "",
@@ -94830,7 +94908,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832171",
+    "id": "920171",
     "name": "志晟信息",
     "logo": "",
     "industry": "IT服务",
@@ -94844,7 +94922,7 @@ export const mockCompanies = [
     "rating": 4.1,
     "founded": "2015 年",
     "website": "www.zccninfo.com",
-    "stockCode": "832171",
+    "stockCode": "920171",
     "englishName": "Hebei Raisesun Information Technology Co.,Ltd.",
     "tags": "智慧城市, 融资融券, 养老概念, 数据要素, 华为概念, 信创, 百度概念, 光纤概念, 互联网金融, 移动支付, 京津冀一体化, 智慧政务, 乡村振兴, 网络安全, 数据中心",
     "parent": "",
@@ -94938,7 +95016,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832471",
+    "id": "920471",
     "name": "美邦科技",
     "logo": "",
     "industry": "化学制品",
@@ -94952,7 +95030,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "2014 年",
     "website": "www.hbmbet.com",
-    "stockCode": "832471",
+    "stockCode": "920471",
     "englishName": "Hebei Meibang Engineering And Technology Co.,Ltd.",
     "tags": "融资融券, 合成生物, NMN概念, 基因测序",
     "parent": "",
@@ -95013,7 +95091,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836247",
+    "id": "920247",
     "name": "华密新材",
     "logo": "",
     "industry": "汽车零部件",
@@ -95027,7 +95105,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "1998 年",
     "website": "www.hmxj.com",
-    "stockCode": "836247",
+    "stockCode": "920247",
     "englishName": "Hebei Huami New Material Technology Co.,Ltd.",
     "tags": "专精特新, 高铁, 新能源汽车, 军工, 大飞机, 融资融券, 长安汽车概念, PEEK材料, 有机硅概念, 低空经济, 飞行汽车(eVTOL), 比亚迪概念, 京津冀一体化",
     "parent": "",
@@ -95067,7 +95145,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832522",
+    "id": "920522",
     "name": "纳科诺尔",
     "logo": "",
     "industry": "电池",
@@ -95081,7 +95159,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "2002 年",
     "website": "www.naknor.com",
-    "stockCode": "832522",
+    "stockCode": "920522",
     "englishName": "Xingtai Naknor Technology Co.,Ltd.",
     "tags": "宁德时代概念, 比亚迪概念, 专精特新, 融资融券, 固态电池, 碳纤维, 钠离子电池, 锂电池概念",
     "parent": "",
@@ -96006,7 +96084,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "830964",
+    "id": "920964",
     "name": "润农节水",
     "logo": "",
     "industry": "种植业与林业",
@@ -96020,7 +96098,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "2006 年",
     "website": "www.hbrnjs.com",
-    "stockCode": "830964",
+    "stockCode": "920964",
     "englishName": "Hebei Runnong Water-Saving Technology Co., Ltd.",
     "tags": "专精特新, 融资融券, 乡村振兴, 水利, 农机, 股权转让(并购重组)",
     "parent": "",
@@ -96141,7 +96219,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835985",
+    "id": "920985",
     "name": "海泰新能",
     "logo": "",
     "industry": "光伏设备",
@@ -96155,7 +96233,7 @@ export const mockCompanies = [
     "rating": 3.2,
     "founded": "1998 年",
     "website": "www.haitai-solar.cn",
-    "stockCode": "835985",
+    "stockCode": "920985",
     "englishName": "Tangshan Haitai New Energy Technology Co.,Ltd.",
     "tags": "HJT电池, 储能, 融资融券, 氢能源, 换电概念, TOPCON电池, 光伏概念",
     "parent": "",
@@ -96750,7 +96828,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "838163",
+    "id": "920163",
     "name": "方大新材",
     "logo": "",
     "industry": "包装印刷",
@@ -96764,7 +96842,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "1995 年",
     "website": "www.hbfd.cn",
-    "stockCode": "838163",
+    "stockCode": "920163",
     "englishName": "Fangda Packaging Co., Ltd.(Hebei, China)",
     "tags": "可降解塑料, 融资融券, 京津冀一体化, 工业互联网, 人民币贬值受益",
     "parent": "",
@@ -96983,7 +97061,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836717",
+    "id": "920717",
     "name": "瑞星股份",
     "logo": "",
     "industry": "专用设备",
@@ -96997,14 +97075,14 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "2016 年",
     "website": "www.rxtyq.cn",
-    "stockCode": "836717",
+    "stockCode": "920717",
     "englishName": "Hebei Ruixing Gas Equipment Co.,Ltd.",
     "tags": "天然气, 融资融券",
     "parent": "",
     "related": []
   },
   {
-    "id": "834407",
+    "id": "920407",
     "name": "驰诚股份",
     "logo": "",
     "industry": "通用设备",
@@ -97018,7 +97096,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "2013 年",
     "website": "www.cce-china.com",
-    "stockCode": "834407",
+    "stockCode": "920407",
     "englishName": "Henan Chicheng Electric Co.,Ltd.",
     "tags": "融资融券, 传感器",
     "parent": "",
@@ -97160,7 +97238,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833580",
+    "id": "920580",
     "name": "科创新材",
     "logo": "",
     "industry": "建筑材料",
@@ -97174,14 +97252,14 @@ export const mockCompanies = [
     "rating": 4.1,
     "founded": "2006 年",
     "website": "www.kcnh.com",
-    "stockCode": "833580",
+    "stockCode": "920580",
     "englishName": "Luoyang Kechuang New Material Co.,Ltd.",
     "tags": "专精特新, 第三代半导体, 融资融券",
     "parent": "",
     "related": []
   },
   {
-    "id": "831087",
+    "id": "920087",
     "name": "秋乐种业",
     "logo": "",
     "industry": "种植业与林业",
@@ -97195,7 +97273,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "1995 年",
     "website": "www.qiule.cn",
-    "stockCode": "831087",
+    "stockCode": "920087",
     "englishName": "Henan Qiule Seeds Technology,Co.,Ltd.",
     "tags": "地方国企改革, 乡村振兴, 农业种植, 玉米, 粮食概念, 转基因, 河南国企改革, 国企改革, 融资融券, 大豆",
     "parent": "",
@@ -97262,7 +97340,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "838971",
+    "id": "920971",
     "name": "天马新材",
     "logo": "",
     "industry": "非金属材料",
@@ -97276,7 +97354,7 @@ export const mockCompanies = [
     "rating": 4.8,
     "founded": "1994 年",
     "website": "www.tianmaweifen.cn",
-    "stockCode": "838971",
+    "stockCode": "920971",
     "englishName": "Henan Tianma New Material Co., Ltd.",
     "tags": "融资融券, 专精特新, 芯片概念, 锂电池概念",
     "parent": "",
@@ -97393,7 +97471,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833454",
+    "id": "920454",
     "name": "同心传动",
     "logo": "",
     "industry": "汽车零部件",
@@ -97407,7 +97485,7 @@ export const mockCompanies = [
     "rating": 3.5,
     "founded": "2020 年",
     "website": "www.hntxcd.com",
-    "stockCode": "833454",
+    "stockCode": "920454",
     "englishName": "Henan Tongxin Transmission Co.,Ltd.",
     "tags": "融资融券, 专精特新, 机器人概念",
     "parent": "",
@@ -97468,7 +97546,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831396",
+    "id": "920496",
     "name": "许昌智能",
     "logo": "",
     "industry": "电网设备",
@@ -97482,7 +97560,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "1997 年",
     "website": "www.xjpmf.com",
-    "stockCode": "831396",
+    "stockCode": "920496",
     "englishName": "Xuchang Intelligent Relay Co.,Ltd.",
     "tags": "专精特新, 储能, 充电桩, 电力物联网, 光伏概念, 智能电网, 机器人概念, 数字孪生, 融资融券, 华为概念, 新股与次新股",
     "parent": "",
@@ -97869,7 +97947,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832225",
+    "id": "920225",
     "name": "利通科技",
     "logo": "",
     "industry": "橡胶制品",
@@ -97883,7 +97961,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "2010 年",
     "website": "www.letone.cn",
-    "stockCode": "832225",
+    "stockCode": "920225",
     "englishName": "Luohe Letone Hydraulics Technology Co.,Ltd.",
     "tags": "专精特新, 油气开采, 融资融券, 地下管网, 人民币贬值受益",
     "parent": "",
@@ -98507,7 +98585,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "839725",
+    "id": "920725",
     "name": "惠丰钻石",
     "logo": "",
     "industry": "通用设备",
@@ -98521,7 +98599,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "2001 年",
     "website": "www.hfdiamond.com",
-    "stockCode": "839725",
+    "stockCode": "920725",
     "englishName": "Huifeng Diamond Co., Ltd.",
     "tags": "培育钻石, 专精特新, 第三代半导体, 融资融券",
     "parent": "",
@@ -98985,7 +99063,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "838402",
+    "id": "920402",
     "name": "硅烷科技",
     "logo": "",
     "industry": "电子化学品",
@@ -98999,7 +99077,7 @@ export const mockCompanies = [
     "rating": 4.2,
     "founded": "2006 年",
     "website": "www.hnsilane.com",
-    "stockCode": "838402",
+    "stockCode": "920402",
     "englishName": "Henan Silane Technology Development Co.,Ltd.",
     "tags": "国产替代, 碳中和, 光伏概念, 氢能源, 地方国企改革, 国企改革, 芯片概念, 河南国企改革, 融资融券",
     "parent": "",
@@ -99767,7 +99845,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "834415",
+    "id": "920415",
     "name": "恒拓开源",
     "logo": "",
     "industry": "软件开发",
@@ -99781,7 +99859,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "2010 年",
     "website": "www.foreveross.com",
-    "stockCode": "834415",
+    "stockCode": "920415",
     "englishName": "Forever Opensource Software Inc.",
     "tags": "智能交通, 国产替代, 百度概念, 融资融券, 拼多多概念, 低空经济, 信创, 车联网(车路协同), 股权转让(并购重组)",
     "parent": "",
@@ -99848,7 +99926,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832175",
+    "id": "920175",
     "name": "东方碳素",
     "logo": "",
     "industry": "非金属材料",
@@ -99862,7 +99940,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "2009 年",
     "website": "www.dongfangtansu.com",
-    "stockCode": "832175",
+    "stockCode": "920175",
     "englishName": "Pingdingshan Oriental Carbon Co.,Ltd.",
     "tags": "专精特新, 石墨烯, 石墨电极, 融资融券",
     "parent": "",
@@ -99872,7 +99950,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835207",
+    "id": "920207",
     "name": "众诚科技",
     "logo": "",
     "industry": "软件开发",
@@ -99886,7 +99964,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "2018 年",
     "website": "www.cocyber.com.cn",
-    "stockCode": "835207",
+    "stockCode": "920207",
     "englishName": "Henan Cocyber Information And Technology Co., Ltd.",
     "tags": "信创, 智慧政务, 华为概念, 数字孪生, 虚拟现实, 专精特新, 华为鲲鹏, 网络安全, 新基建, AIGC概念, 智能医疗, 人工智能, 融资融券, 数据要素, 元宇宙, 数据安全, 空间计算, 数据中心, 职业教育, 数字经济, 东数西算(算力), 智慧城市",
     "parent": "",
@@ -99899,7 +99977,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "872895",
+    "id": "920895",
     "name": "花溪科技",
     "logo": "",
     "industry": "专用设备",
@@ -99913,7 +99991,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "1996 年",
     "website": "www.xxhuaxi.com",
-    "stockCode": "872895",
+    "stockCode": "920895",
     "englishName": "Xinxiang Huaxi Technology Co.,Ltd.",
     "tags": "农机, 专精特新, 融资融券",
     "parent": "",
@@ -100952,7 +101030,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831906",
+    "id": "920906",
     "name": "舜宇精工",
     "logo": "",
     "industry": "汽车零部件",
@@ -100966,7 +101044,7 @@ export const mockCompanies = [
     "rating": 4.1,
     "founded": "2005 年",
     "website": "www.sunnymould.com",
-    "stockCode": "831906",
+    "stockCode": "920906",
     "englishName": "Ningbo Sunny Precision Industry Co.,Ltd.",
     "tags": "新能源汽车, 比亚迪概念, 机器人概念, 融资融券, 长安汽车概念, 高端装备, 智能座舱",
     "parent": "",
@@ -101027,7 +101105,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873570",
+    "id": "920570",
     "name": "坤博精工",
     "logo": "",
     "industry": "通用设备",
@@ -101041,7 +101119,7 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "2005 年",
     "website": "www.zjkunbo.com",
-    "stockCode": "873570",
+    "stockCode": "920570",
     "englishName": "Zhejiang Kunbo Precision Technology Co.,Ltd.",
     "tags": "机器人概念, 芯片概念, 海工装备, 风电, 高端装备, 光伏概念, 融资融券, 专精特新, 新型工业化",
     "parent": "",
@@ -101378,7 +101456,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "834639",
+    "id": "920639",
     "name": "晨光电缆",
     "logo": "",
     "industry": "电网设备",
@@ -101392,7 +101470,7 @@ export const mockCompanies = [
     "rating": 4.3,
     "founded": "2006 年",
     "website": "www.cgcable.com",
-    "stockCode": "834639",
+    "stockCode": "920639",
     "englishName": "Zhejiang Chenguang Cable Co., Ltd.",
     "tags": "融资融券, 物联网, 参股银行",
     "parent": "",
@@ -102288,7 +102366,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "834058",
+    "id": "920058",
     "name": "华洋赛车",
     "logo": "",
     "industry": "汽车服务及其他",
@@ -102302,7 +102380,7 @@ export const mockCompanies = [
     "rating": 4.0,
     "founded": "2006 年",
     "website": "www.kayo.com.cn",
-    "stockCode": "834058",
+    "stockCode": "920058",
     "englishName": "Zhejiang Kayo Motor Co.,Ltd.",
     "tags": "融资融券, 两轮车, 中俄贸易概念, 人民币贬值受益",
     "parent": "",
@@ -103153,7 +103231,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873690",
+    "id": "920690",
     "name": "捷众科技",
     "logo": "",
     "industry": "汽车零部件",
@@ -103167,7 +103245,7 @@ export const mockCompanies = [
     "rating": 4.1,
     "founded": "2020 年",
     "website": "www.cnjztech.com",
-    "stockCode": "873690",
+    "stockCode": "920690",
     "englishName": "Zhejiang Jiezhong Science And Technology Co.,Ltd.",
     "tags": "专精特新, 新能源汽车, 融资融券, 高送转预期, 新股与次新股",
     "parent": "",
@@ -103342,7 +103420,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833030",
+    "id": "920130",
     "name": "立方控股",
     "logo": "",
     "industry": "IT服务",
@@ -103356,7 +103434,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "2020 年",
     "website": "www.reformer.com.cn",
-    "stockCode": "833030",
+    "stockCode": "920130",
     "englishName": "Hangzhou Reformer Holding Co.,Ltd.",
     "tags": "融资融券, 专精特新, 人工智能, 智慧城市, 安防, 网约车",
     "parent": "",
@@ -104918,7 +104996,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "834062",
+    "id": "920062",
     "name": "科润智控",
     "logo": "",
     "industry": "电网设备",
@@ -104932,7 +105010,7 @@ export const mockCompanies = [
     "rating": 4.3,
     "founded": "2007 年",
     "website": "www.krgroup.cn",
-    "stockCode": "834062",
+    "stockCode": "920062",
     "englishName": "Kerun Intelligent Control Co.,Ltd.",
     "tags": "融资融券, 专精特新, 储能",
     "parent": "",
@@ -105557,7 +105635,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832149",
+    "id": "920249",
     "name": "利尔达",
     "logo": "",
     "industry": "通信设备",
@@ -105571,7 +105649,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "2010 年",
     "website": "www.lierda.com",
-    "stockCode": "832149",
+    "stockCode": "920249",
     "englishName": "Lierda Science&Technology Group Co.,Ltd.",
     "tags": "人工智能, 融资融券, 星闪概念, 华为概念, 5G, 芯片概念, 机器人概念, 光伏概念, 物联网, 智能穿戴, 存储芯片, WiFi 6, 汽车电子, 车联网(车路协同), 充电桩, 百度概念, 安防, 智能座舱, 智慧灯杆, 两轮车, 智能交通, 智能家居",
     "parent": "",
@@ -106268,7 +106346,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "838227",
+    "id": "920227",
     "name": "美登科技",
     "logo": "",
     "industry": "IT服务",
@@ -106282,7 +106360,7 @@ export const mockCompanies = [
     "rating": 3.7,
     "founded": "2006 年",
     "website": "www.meideng.net",
-    "stockCode": "838227",
+    "stockCode": "920227",
     "englishName": "Hangzhou Meideng Technology Co.,Ltd.",
     "tags": "融资融券, 抖音概念, 拼多多概念, 电子商务, 网络直播",
     "parent": "",
@@ -107236,7 +107314,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "834682",
+    "id": "920682",
     "name": "球冠电缆",
     "logo": "",
     "industry": "电网设备",
@@ -107250,7 +107328,7 @@ export const mockCompanies = [
     "rating": 3.9,
     "founded": "2008 年",
     "website": "www.qrunning.com",
-    "stockCode": "834682",
+    "stockCode": "920682",
     "englishName": "Ningbo Qrunning Cable Co.,Ltd.",
     "tags": "融资融券, 充电桩, 光伏概念, 特高压, 风电, 专精特新, 高股息精选, 核电",
     "parent": "",
@@ -107344,7 +107422,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836270",
+    "id": "920270",
     "name": "天铭科技",
     "logo": "",
     "industry": "汽车零部件",
@@ -107358,7 +107436,7 @@ export const mockCompanies = [
     "rating": 4.2,
     "founded": "1999 年",
     "website": "www.tmax.cn",
-    "stockCode": "836270",
+    "stockCode": "920270",
     "englishName": "T-Max (Hangzhou) Technology Co., Ltd.",
     "tags": "融资融券, 专精特新, 军工, 高股息精选, 人民币贬值受益",
     "parent": "",
@@ -111254,7 +111332,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "838701",
+    "id": "920701",
     "name": "豪声电子",
     "logo": "",
     "industry": "消费电子",
@@ -111268,7 +111346,7 @@ export const mockCompanies = [
     "rating": 4.3,
     "founded": "1992 年",
     "website": "www.haoshenget.com",
-    "stockCode": "838701",
+    "stockCode": "920701",
     "englishName": "Zhejiang Haosheng Electronic Technology Co.,Ltd.",
     "tags": "华为概念, 融资融券, 消费电子概念, 小米概念, 高送转预期",
     "parent": "",
@@ -112113,7 +112191,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836395",
+    "id": "920395",
     "name": "朗鸿科技",
     "logo": "",
     "industry": "计算机设备",
@@ -112127,7 +112205,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "1990 年",
     "website": "www.lhtglobal.com",
-    "stockCode": "836395",
+    "stockCode": "920395",
     "englishName": "Hangzhou Langhong Technology Co., Ltd.",
     "tags": "小米概念, 融资融券, 高股息精选, 华为概念, 消费电子概念, 安防, 华为手机",
     "parent": "",
@@ -112458,7 +112536,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "834770",
+    "id": "920770",
     "name": "艾能聚",
     "logo": "",
     "industry": "光伏设备",
@@ -112472,7 +112550,7 @@ export const mockCompanies = [
     "rating": 4.0,
     "founded": "1996 年",
     "website": "www.energy-zj.com",
-    "stockCode": "834770",
+    "stockCode": "920770",
     "englishName": "Zhejiang Energy Pv Tech Co.,Ltd.",
     "tags": "绿色电力, 光伏概念, 融资融券",
     "parent": "",
@@ -113304,7 +113382,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873679",
+    "id": "920679",
     "name": "前进科技",
     "logo": "",
     "industry": "通用设备",
@@ -113318,7 +113396,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "1994 年",
     "website": "www.yy-forward.com",
-    "stockCode": "873679",
+    "stockCode": "920679",
     "englishName": "Zhejiang Forward Heating Technologies Co.,Ltd.",
     "tags": "融资融券, 节能环保, 人民币贬值受益",
     "parent": "",
@@ -113352,7 +113430,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873223",
+    "id": "920223",
     "name": "荣亿精密",
     "logo": "",
     "industry": "通用设备",
@@ -113366,7 +113444,7 @@ export const mockCompanies = [
     "rating": 4.1,
     "founded": "1996 年",
     "website": "www.ronnie.com.cn",
-    "stockCode": "873223",
+    "stockCode": "920223",
     "englishName": "Zhejiang Ronnie Precision Machine Co., Ltd.",
     "tags": "专精特新, 富士康概念, 新能源汽车, 航空发动机, 融资融券, 储能, 消费电子概念, 比亚迪概念",
     "parent": "",
@@ -113589,7 +113667,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873169",
+    "id": "920169",
     "name": "七丰精工",
     "logo": "",
     "industry": "通用设备",
@@ -113603,7 +113681,7 @@ export const mockCompanies = [
     "rating": 4.3,
     "founded": "2014 年",
     "website": "www.qfwj.com",
-    "stockCode": "873169",
+    "stockCode": "920169",
     "englishName": "Qifeng Precision Industry Science And Technic Corp.",
     "tags": "成飞概念, 高铁, 商业航天, 融资融券, 军民融合, 共同富裕示范区, 核电, 风电, 跨境电商, 人民币贬值受益",
     "parent": "",
@@ -113643,7 +113721,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "834475",
+    "id": "920475",
     "name": "三友科技",
     "logo": "",
     "industry": "专用设备",
@@ -113657,7 +113735,7 @@ export const mockCompanies = [
     "rating": 3.0,
     "founded": "2020 年",
     "website": "www.sanyouco.com",
-    "stockCode": "834475",
+    "stockCode": "920475",
     "englishName": "Sanmen Sanyou Technology Inc",
     "tags": "专精特新, 机器人概念, AIGC概念, 无人驾驶, 融资融券",
     "parent": "",
@@ -114060,7 +114138,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "430685",
+    "id": "920685",
     "name": "新芝生物",
     "logo": "",
     "industry": "通用设备",
@@ -114074,7 +114152,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "1997 年",
     "website": "www.scientz.com",
-    "stockCode": "430685",
+    "stockCode": "920685",
     "englishName": "Ningbo Scientz Biotechnology Co.,Ltd.",
     "tags": "合成生物, 融资融券",
     "parent": "",
@@ -115487,7 +115565,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "600387",
+    "id": "400276",
     "name": "*ST海越",
     "logo": "",
     "industry": "石油加工贸易",
@@ -115501,7 +115579,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "1992 年",
     "website": "www.chinahaiyue.com",
-    "stockCode": "600387",
+    "stockCode": "400276",
     "englishName": "Hy Energy Group Co.,Ltd.",
     "tags": "丙烷脱氢, 甲乙酮, 丙烯, 液化气, 创投, 富时罗素概念, 透明工厂, 海航系, 富时罗素概念股, 钒电池, 地方国企改革, 国企改革, ST板块, 股权转让(并购重组), 锂电池概念",
     "parent": "",
@@ -115511,7 +115589,9 @@ export const mockCompanies = [
       "ST特信",
       "华工科技",
       "润达医疗"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-07-11 规范类退市，转入退市板块；退市板块新代码 400276"
   },
   {
     "id": "600512",
@@ -116013,7 +116093,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "838924",
+    "id": "920924",
     "name": "广脉科技",
     "logo": "",
     "industry": "通信服务",
@@ -116027,7 +116107,7 @@ export const mockCompanies = [
     "rating": 3.2,
     "founded": "2018 年",
     "website": "www.gcomtechnology.com",
-    "stockCode": "838924",
+    "stockCode": "920924",
     "englishName": "Gcom Technology Co., Ltd.",
     "tags": "5G, 融资融券, 专精特新, 养老概念, 高铁, 网络安全, 智慧城市, 东数西算(算力), 安防, 信创, 算力租赁, 车联网(车路协同), 华为概念, 抖音概念",
     "parent": "",
@@ -116113,7 +116193,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "603388",
+    "id": "400284",
     "name": "ST元成",
     "logo": "",
     "industry": "建筑装饰",
@@ -116127,7 +116207,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "2013 年",
     "website": "www.ycgf.cn",
-    "stockCode": "603388",
+    "stockCode": "400284",
     "englishName": "Yuancheng Environment Co.,Ltd.",
     "tags": "节能环保, 美丽中国, 园林开发, 风电, 新型城镇化, 先进封装, 旅游概念, ST板块",
     "parent": "",
@@ -116137,7 +116217,9 @@ export const mockCompanies = [
       "岭南股份",
       "节能铁汉",
       "大千生态"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-12-05 交易类退市，转入退市板块；退市板块新代码 400284"
   },
   {
     "id": "002615",
@@ -117181,7 +117263,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "830974",
+    "id": "920974",
     "name": "凯大催化",
     "logo": "",
     "industry": "化学制品",
@@ -117195,7 +117277,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "2018 年",
     "website": "www.katal.com.cn",
-    "stockCode": "830974",
+    "stockCode": "920974",
     "englishName": "Hangzhou Kaida Metal Catalyst And Compounds Co.,Ltd.",
     "tags": "氢能源, 融资融券, 燃料电池, 金属回收",
     "parent": "",
@@ -117505,7 +117587,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "836961",
+    "id": "920061",
     "name": "西磁科技",
     "logo": "",
     "industry": "专用设备",
@@ -117519,7 +117601,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "1994 年",
     "website": "www.1stmagnetech.com",
-    "stockCode": "836961",
+    "stockCode": "920061",
     "englishName": "Ningbo Souwest Magnetech Development Co.,Ltd.",
     "tags": "专精特新, 宁德时代概念, 稀土永磁, 融资融券, 锂电池概念, 新股与次新股",
     "parent": "",
@@ -118077,7 +118159,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873152",
+    "id": "920252",
     "name": "天宏锂电",
     "logo": "",
     "industry": "电池",
@@ -118091,7 +118173,7 @@ export const mockCompanies = [
     "rating": 4.6,
     "founded": "2004 年",
     "website": "www.cnthpower.com",
-    "stockCode": "873152",
+    "stockCode": "920252",
     "englishName": "Zhejiang Tianhong Lithiumion Battery Co.,Ltd.",
     "tags": "融资融券, 专精特新, 两轮车, 储能, 锂电池概念",
     "parent": "",
@@ -118200,7 +118282,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "870508",
+    "id": "920608",
     "name": "丰安股份",
     "logo": "",
     "industry": "专用设备",
@@ -118214,7 +118296,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "1993 年",
     "website": "www.pjgear.com",
-    "stockCode": "870508",
+    "stockCode": "920608",
     "englishName": "Zhejiang Pjgear Co.,Ltd.",
     "tags": "融资融券, 农机",
     "parent": "",
@@ -118356,7 +118438,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "600070",
+    "id": "400265",
     "name": "*ST富润",
     "logo": "",
     "industry": "综合",
@@ -118370,7 +118452,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "2005 年",
     "website": "www.furun.net",
-    "stockCode": "600070",
+    "stockCode": "400265",
     "englishName": "Zhejiang Furun Digital Technology Co.,Ltd.",
     "tags": "小额贷款, 节能环保, 华为概念, 独角兽概念, 区块链, 腾讯概念, 快手概念, 抖音概念, 参股银行, 共同富裕示范区, ST板块",
     "parent": "",
@@ -118380,10 +118462,12 @@ export const mockCompanies = [
       "利欧股份",
       "岩山科技",
       "中文在线"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-04-30 交易类退市，转入退市板块；退市板块新代码 400265"
   },
   {
-    "id": "870656",
+    "id": "920656",
     "name": "海昇药业",
     "logo": "",
     "industry": "化学制药",
@@ -118397,14 +118481,14 @@ export const mockCompanies = [
     "rating": 4.2,
     "founded": "1993 年",
     "website": "www.zcpc.net",
-    "stockCode": "870656",
+    "stockCode": "920656",
     "englishName": "Zhejiang Chemsyn Pharm Co., Ltd.",
     "tags": "宠物经济, 融资融券, 新股与次新股",
     "parent": "",
     "related": []
   },
   {
-    "id": "873527",
+    "id": "920527",
     "name": "夜光明",
     "logo": "",
     "industry": "纺织制造",
@@ -118418,7 +118502,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "1992 年",
     "website": "www.yeguangming.cn",
-    "stockCode": "873527",
+    "stockCode": "920527",
     "englishName": "Zhejiang Ygm Technology Co.,Ltd.",
     "tags": "融资融券, 专精特新",
     "parent": "",
@@ -118452,7 +118536,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831855",
+    "id": "920855",
     "name": "浙江大农",
     "logo": "",
     "industry": "通用设备",
@@ -118466,7 +118550,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "2011 年",
     "website": "www.danau.cn",
-    "stockCode": "831855",
+    "stockCode": "920855",
     "englishName": "Zhejiang Danau Industries Co., Ltd.",
     "tags": "融资融券, 人民币贬值受益",
     "parent": "",
@@ -119078,7 +119162,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "300630",
+    "id": "400266",
     "name": "普利制药",
     "logo": "",
     "industry": "化学制药",
@@ -119092,7 +119176,7 @@ export const mockCompanies = [
     "rating": 3.7,
     "founded": "2004 年",
     "website": "www.hnpoly.com",
-    "stockCode": "300630",
+    "stockCode": "400266",
     "englishName": "Hainan Poly Pharm.Co.,Ltd.",
     "tags": "深股通, 融资融券, 转融券标的, 海南自贸区, 富时罗素概念, 富时罗素概念股, 仿制药一致性评价, 高血压药, 核污染防治, 流感, 猴痘概念, 减肥药, 创新药, CRO概念, NMN概念, 合成生物",
     "parent": "",
@@ -119102,7 +119186,9 @@ export const mockCompanies = [
       "双鹭药业",
       "众生药业",
       "普洛药业"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-05-22 重大违法强制退市，转入退市板块；退市板块新代码 400266"
   },
   {
     "id": "000796",
@@ -119508,7 +119594,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "837403",
+    "id": "920403",
     "name": "康农种业",
     "logo": "",
     "industry": "种植业与林业",
@@ -119522,7 +119608,7 @@ export const mockCompanies = [
     "rating": 4.6,
     "founded": "2002 年",
     "website": "www.kangnongyu.com",
-    "stockCode": "837403",
+    "stockCode": "920403",
     "englishName": "Hubei Kangnong Seed Co., Ltd.",
     "tags": "玉米, 粮食概念, 乡村振兴, 农业种植, 转基因, 融资融券, 新股与次新股",
     "parent": "",
@@ -119643,7 +119729,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "838670",
+    "id": "920870",
     "name": "恒进感应",
     "logo": "",
     "industry": "通用设备",
@@ -119657,7 +119743,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "2002 年",
     "website": "www.syheatking.com",
-    "stockCode": "838670",
+    "stockCode": "920870",
     "englishName": "Heatking Induction Technology (Shiyan)Co., Ltd.",
     "tags": "专精特新, 工业母机, 国产替代, 风电, 融资融券, 新型工业化",
     "parent": "",
@@ -119994,7 +120080,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "832978",
+    "id": "920978",
     "name": "开特股份",
     "logo": "",
     "industry": "汽车零部件",
@@ -120008,7 +120094,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "2014 年",
     "website": "www.kait.com.cn",
-    "stockCode": "832978",
+    "stockCode": "920978",
     "englishName": "Hubei Kait Automotive Electronic&Electrical Systems Co.,Ltd.",
     "tags": "融资融券, 新能源汽车, 传感器, 汽车热管理, 专精特新, 比亚迪概念, 长安汽车概念, 小米汽车, 储能",
     "parent": "",
@@ -120222,7 +120308,9 @@ export const mockCompanies = [
     "englishName": "--",
     "tags": "传感器, 数据要素, 智慧城市, 股权转让(并购重组)",
     "parent": "",
-    "related": []
+    "related": [],
+    "listed": false,
+    "stockStatus": "已退市：2026-06-26 财务类退市；新代码待核实"
   },
   {
     "id": "603738",
@@ -121023,7 +121111,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "000627",
+    "id": "400281",
     "name": "天茂集团",
     "logo": "",
     "industry": "保险",
@@ -121037,7 +121125,7 @@ export const mockCompanies = [
     "rating": 4.6,
     "founded": "2002 年",
     "website": "www.tianmaogroup.net",
-    "stockCode": "000627",
+    "stockCode": "400281",
     "englishName": "--",
     "tags": "线型, 融资融券, 深股通, 转融券标的, 互联网保险, 富时罗素概念, 富时罗素概念股, 养老概念, 参股券商",
     "parent": "",
@@ -121047,7 +121135,9 @@ export const mockCompanies = [
       "万达信息",
       "东方财富",
       "陆家嘴"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-09-30 主动退市，转入退市板块；退市板块新代码 400281"
   },
   {
     "id": "000708",
@@ -121338,7 +121428,9 @@ export const mockCompanies = [
       "同方股份",
       "科大智能",
       "东土科技"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-04-27 交易类（市值）退市；新代码待核实"
   },
   {
     "id": "603281",
@@ -121737,7 +121829,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "839946",
+    "id": "920146",
     "name": "华阳变速",
     "logo": "",
     "industry": "汽车零部件",
@@ -121751,7 +121843,7 @@ export const mockCompanies = [
     "rating": 4.0,
     "founded": "2012 年",
     "website": "www.hybiansu.com",
-    "stockCode": "839946",
+    "stockCode": "920146",
     "englishName": "Hubei Huayang Automobile Gearshift System Co.,Ltd.",
     "tags": "融资融券, 比亚迪概念, 新能源汽车, 氢能源",
     "parent": "",
@@ -122169,7 +122261,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835438",
+    "id": "920438",
     "name": "戈碧迦",
     "logo": "",
     "industry": "光学光电子",
@@ -122183,7 +122275,7 @@ export const mockCompanies = [
     "rating": 3.4,
     "founded": "2016 年",
     "website": "www.gbjgd.com",
-    "stockCode": "835438",
+    "stockCode": "920438",
     "englishName": "Hubei Gabrielle Optech Co.,Ltd.",
     "tags": "比亚迪概念, 专精特新, 消费电子概念, 军工, 海工装备, 融资融券, 新股与次新股",
     "parent": "",
@@ -122379,7 +122471,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "830779",
+    "id": "920779",
     "name": "武汉蓝电",
     "logo": "",
     "industry": "电池",
@@ -122393,7 +122485,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "2000 年",
     "website": "www.whland.com",
-    "stockCode": "830779",
+    "stockCode": "920779",
     "englishName": "Wuhan Land Electronic Co.,Ltd.",
     "tags": "融资融券, 消费电子概念, 固态电池, 锂电池概念",
     "parent": "",
@@ -122484,7 +122576,9 @@ export const mockCompanies = [
       "京运通",
       "新筑股份",
       "电投产融"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-04-13 重大违法强制退市；新代码待核实"
   },
   {
     "id": "002194",
@@ -122541,7 +122635,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873305",
+    "id": "920505",
     "name": "九菱科技",
     "logo": "",
     "industry": "通用设备",
@@ -122555,7 +122649,7 @@ export const mockCompanies = [
     "rating": 4.0,
     "founded": "2012 年",
     "website": "",
-    "stockCode": "873305",
+    "stockCode": "920505",
     "englishName": "Jingzhou Julin Science And Technology Co.,Ltd.",
     "tags": "融资融券, 稀土永磁, 专精特新, 风电",
     "parent": "",
@@ -122593,7 +122687,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "430198",
+    "id": "920198",
     "name": "微创光电",
     "logo": "",
     "industry": "计算机设备",
@@ -122607,7 +122701,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "2010 年",
     "website": "www.wtoe.cn",
-    "stockCode": "430198",
+    "stockCode": "920198",
     "englishName": "Welltrans O&E Co., Ltd.",
     "tags": "安防, 融资融券, 人工智能, 地方国企改革, 湖北国企改革, 创投, 智能交通, 国企改革, 股权转让(并购重组)",
     "parent": "",
@@ -122755,7 +122849,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836942",
+    "id": "920942",
     "name": "恒立钻具",
     "logo": "",
     "industry": "工程机械",
@@ -122769,14 +122863,14 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "1998 年",
     "website": "www.hltools.cn",
-    "stockCode": "836942",
+    "stockCode": "920942",
     "englishName": "Wuhan Hl Engineering Tool Co., Ltd",
     "tags": "融资融券, 高端装备",
     "parent": "",
     "related": []
   },
   {
-    "id": "837174",
+    "id": "920274",
     "name": "宏裕包材",
     "logo": "",
     "industry": "包装印刷",
@@ -122790,7 +122884,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "1994 年",
     "website": "www.hybaocai.com",
-    "stockCode": "837174",
+    "stockCode": "920274",
     "englishName": "Hubei Hongyu New Packaging Materials Co.,Ltd.",
     "tags": "地方国企改革, 湖北国企改革, 国企改革, 专精特新, 融资融券, 锂电池概念",
     "parent": "",
@@ -122803,7 +122897,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "839273",
+    "id": "920273",
     "name": "一致魔芋",
     "logo": "",
     "industry": "食品加工制造",
@@ -122817,7 +122911,7 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "2012 年",
     "website": "www.yizkonjac.com",
-    "stockCode": "839273",
+    "stockCode": "920273",
     "englishName": "Hubei Yizhi Konjac Biotechnology Co.,Ltd.",
     "tags": "预制菜, 融资融券, 专精特新, 电子商务",
     "parent": "",
@@ -122899,7 +122993,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835237",
+    "id": "920237",
     "name": "力佳科技",
     "logo": "",
     "industry": "电池",
@@ -122913,7 +123007,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "2018 年",
     "website": "www.szlijia.com",
-    "stockCode": "835237",
+    "stockCode": "920237",
     "englishName": "Power Glory Battery Tech(Hubei) Co., Ltd.",
     "tags": "专精特新, 固态电池, 融资融券, 高送转预期, 锂电池概念, 人民币贬值受益",
     "parent": "",
@@ -123115,7 +123209,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "600462",
+    "id": "400278",
     "name": "*ST九有",
     "logo": "",
     "industry": "文化传媒",
@@ -123129,11 +123223,13 @@ export const mockCompanies = [
     "rating": 3.3,
     "founded": "2011 年",
     "website": "www.jlshixian.com",
-    "stockCode": "600462",
+    "stockCode": "400278",
     "englishName": "Hubei Geoway Investment Co.,Ltd.",
     "tags": "中朝贸易区, 独角兽概念, ST板块, 网红经济",
     "parent": "",
-    "related": []
+    "related": [],
+    "listed": false,
+    "stockStatus": "已退市：2025-07-21 退市，转入退市板块；退市板块新代码 400278"
   },
   {
     "id": "002962",
@@ -123526,7 +123622,9 @@ export const mockCompanies = [
     "englishName": "Panda Financial Holding Corp.,Ltd.",
     "tags": "互联网金融, ST板块",
     "parent": "",
-    "related": []
+    "related": [],
+    "listed": false,
+    "stockStatus": "已退市：2026-06-26 财务类退市；新代码待核实"
   },
   {
     "id": "002650",
@@ -123604,7 +123702,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833751",
+    "id": "920751",
     "name": "惠同新材",
     "logo": "",
     "industry": "金属新材料",
@@ -123618,7 +123716,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "1997 年",
     "website": "www.ht-metalfiber.com",
-    "stockCode": "833751",
+    "stockCode": "920751",
     "englishName": "Hunan Huitong Advanced Materials Co.,Ltd.",
     "tags": "融资融券, 氢能源, 燃料电池, 专精特新",
     "parent": "",
@@ -124321,7 +124419,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "871634",
+    "id": "920634",
     "name": "新威凌",
     "logo": "",
     "industry": "工业金属",
@@ -124335,7 +124433,7 @@ export const mockCompanies = [
     "rating": 3.4,
     "founded": "1999 年",
     "website": "www.welllinkzn.com",
-    "stockCode": "871634",
+    "stockCode": "920634",
     "englishName": "Hunan New Welllink Advanced Metallic Material Co.,Ltd.",
     "tags": "金属锌, 融资融券, 专精特新, 高送转预期, 储能",
     "parent": "",
@@ -124371,7 +124469,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "838030",
+    "id": "920030",
     "name": "德众汽车",
     "logo": "",
     "industry": "汽车服务及其他",
@@ -124385,7 +124483,7 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "2005 年",
     "website": "www.hndzgf.com",
-    "stockCode": "838030",
+    "stockCode": "920030",
     "englishName": "Hunan Dezhong Automotive Sales Service Limited By Share Ltd.",
     "tags": "新能源汽车, 汽车拆解概念, 动力电池回收, 融资融券, 华为汽车, 充电桩, 特斯拉概念, 文化传媒概念, 金属回收, 金属铜, ERP概念",
     "parent": "",
@@ -126750,7 +126848,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "000622",
+    "id": "400277",
     "name": "*ST恒立",
     "logo": "",
     "industry": "综合",
@@ -126764,11 +126862,13 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "1992 年",
     "website": "www.hlsyfzjt.com",
-    "stockCode": "000622",
+    "stockCode": "400277",
     "englishName": "Hengli Industrial Development Group Co.,Ltd.",
     "tags": "小金属概念, 新能源汽车, 汽车热管理, ST板块, 锂电池概念",
     "parent": "",
-    "related": []
+    "related": [],
+    "listed": false,
+    "stockStatus": "已退市：2025-07-16 规范类退市，转入退市板块；退市板块新代码 400277"
   },
   {
     "id": "300338",
@@ -127041,7 +127141,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "872351",
+    "id": "920351",
     "name": "华光源海",
     "logo": "",
     "industry": "物流",
@@ -127055,7 +127155,7 @@ export const mockCompanies = [
     "rating": 3.9,
     "founded": "2001 年",
     "website": "www.higoshipping.com",
-    "stockCode": "872351",
+    "stockCode": "920351",
     "englishName": "Higoshipping Co.,Ltd.",
     "tags": "融资融券, 航运概念, 统一大市场, 跨境电商, 一带一路",
     "parent": "",
@@ -127122,7 +127222,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835174",
+    "id": "920174",
     "name": "五新隧装",
     "logo": "",
     "industry": "工程机械",
@@ -127136,7 +127236,7 @@ export const mockCompanies = [
     "rating": 4.3,
     "founded": "2000 年",
     "website": "www.wuxinmining.com",
-    "stockCode": "835174",
+    "stockCode": "920174",
     "englishName": "Hunan Wuxin Tunnel Intelligent Equipment Co.,Ltd.",
     "tags": "一带一路, 专精特新, 融资融券, 水利",
     "parent": "",
@@ -128314,7 +128414,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873706",
+    "id": "920706",
     "name": "铁拓机械",
     "logo": "",
     "industry": "工程机械",
@@ -128328,7 +128428,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "1997 年",
     "website": "www.fjttm.com",
-    "stockCode": "873706",
+    "stockCode": "920706",
     "englishName": "Fujian Tietuo Machinery Co.,Ltd.",
     "tags": "专精特新, 中俄贸易概念, 融资融券, 新股与次新股, 海峡两岸, 福建自贸区",
     "parent": "",
@@ -128497,7 +128597,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "837748",
+    "id": "920748",
     "name": "路桥信息",
     "logo": "",
     "industry": "IT服务",
@@ -128511,7 +128611,7 @@ export const mockCompanies = [
     "rating": 4.0,
     "founded": "1996 年",
     "website": "www.xmrbi.com",
-    "stockCode": "837748",
+    "stockCode": "920748",
     "englishName": "Xiamen Road And Bridge Information Co.,Ltd.",
     "tags": "地方国企改革, 人工智能, 智能交通, 国企改革, 融资融券, 智慧城市, 充电桩, 移动支付, 福建自贸区, 车联网(车路协同), 乡村振兴",
     "parent": "",
@@ -129628,7 +129728,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831445",
+    "id": "920445",
     "name": "龙竹科技",
     "logo": "",
     "industry": "家居用品",
@@ -129642,7 +129742,7 @@ export const mockCompanies = [
     "rating": 3.0,
     "founded": "2004 年",
     "website": "www.longbamboogroup.com",
-    "stockCode": "831445",
+    "stockCode": "920445",
     "englishName": "Long Bamboo Technology Group Co.,Ltd.",
     "tags": "融资融券, 跨境电商, 高股息精选, 电子商务, 人民币贬值受益",
     "parent": "",
@@ -131699,7 +131799,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833171",
+    "id": "920571",
     "name": "国航远洋",
     "logo": "",
     "industry": "港口航运",
@@ -131713,7 +131813,7 @@ export const mockCompanies = [
     "rating": 3.2,
     "founded": "2011 年",
     "website": "www.gh-shipping.com",
-    "stockCode": "833171",
+    "stockCode": "920571",
     "englishName": "Fujian Guohang Ocean Shipping(Group) Co., Ltd.",
     "tags": "融资融券, 航运概念, 海峡两岸, 2024三季报预增, 人民币贬值受益",
     "parent": "",
@@ -132218,7 +132318,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "300280",
+    "id": "400282",
     "name": "紫天科技",
     "logo": "",
     "industry": "文化传媒",
@@ -132232,7 +132332,7 @@ export const mockCompanies = [
     "rating": 3.7,
     "founded": "2016 年",
     "website": "www.psdmt.com",
-    "stockCode": "300280",
+    "stockCode": "400282",
     "englishName": "Fujian Zitian Media Technology Co.,Ltd.",
     "tags": "快手概念, 抖音概念, 网络游戏, 广告营销, 数据中心, 深股通, 短剧游戏, 小米概念, ChatGPT概念, 成泉资本持股, 福建自贸区, 文化传媒概念",
     "parent": "",
@@ -132242,7 +132342,9 @@ export const mockCompanies = [
       "元隆雅图",
       "蓝色光标",
       "省广集团"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-10-14 交易类退市，转入退市板块；退市板块新代码 400282"
   },
   {
     "id": "600815",
@@ -133948,7 +134050,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "830809",
+    "id": "920809",
     "name": "安达科技",
     "logo": "",
     "industry": "电池",
@@ -133962,7 +134064,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "2018 年",
     "website": "www.adkjny.com",
-    "stockCode": "830809",
+    "stockCode": "920809",
     "englishName": "Guizhou Anda Energy Technology Co., Ltd.",
     "tags": "比亚迪概念, 专精特新, 宁德时代概念, 正极材料, 储能, 磷酸铁锂, 融资融券, 西部大开发, 磷化工, 锂电池概念",
     "parent": "",
@@ -134002,7 +134104,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "000851",
+    "id": "400283",
     "name": "ST高鸿",
     "logo": "",
     "industry": "通信设备",
@@ -134016,7 +134118,7 @@ export const mockCompanies = [
     "rating": 3.6,
     "founded": "1993 年",
     "website": "www.gohigh.com.cn",
-    "stockCode": "000851",
+    "stockCode": "400283",
     "englishName": "Gohigh Networks Co.,Ltd.",
     "tags": "创投, 京东概念, IPV6, 互联网保险, 电子商务, 电子信息, 电子标签, 物联网, 物联网感知层, 区块链, 在线教育, 数据中心, 网络安全, 人工智能, 工业互联网, 智慧城市, 物流电商平台, 国产操作系统, 富时罗素概念, 蚂蚁金服概念, 无人驾驶, 百度概念, 乡村振兴, 信创, 星闪概念, 芯片概念, ChatGPT概念, ST板块, 西部大开发, 车联网(车路协同), 污水处理, 文化传媒概念, 汽车芯片",
     "parent": "",
@@ -134026,7 +134128,9 @@ export const mockCompanies = [
       "神州泰岳",
       "中兴通讯",
       "润和软件"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-11-11 交易类退市，转入退市板块；退市板块新代码 400283"
   },
   {
     "id": "002927",
@@ -134158,7 +134262,7 @@ export const mockCompanies = [
     "related": []
   },
   {
-    "id": "833455",
+    "id": "920455",
     "name": "汇隆活塞",
     "logo": "",
     "industry": "通用设备",
@@ -134172,7 +134276,7 @@ export const mockCompanies = [
     "rating": 4.3,
     "founded": "2002 年",
     "website": "www.chinapiston.com",
-    "stockCode": "833455",
+    "stockCode": "920455",
     "englishName": "Dalian Hellon Piston Co.,Ltd.",
     "tags": "融资融券",
     "parent": "",
@@ -134491,7 +134595,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835368",
+    "id": "920368",
     "name": "连城数控",
     "logo": "",
     "industry": "光伏设备",
@@ -134505,7 +134609,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "2008 年",
     "website": "www.linton.group",
-    "stockCode": "835368",
+    "stockCode": "920368",
     "englishName": "Linton Technologies Group",
     "tags": "光伏概念, 融资融券, 第三代半导体, HJT电池, TOPCON电池",
     "parent": "",
@@ -135637,7 +135741,9 @@ export const mockCompanies = [
     "englishName": "Shenyang Cuihua Gold And Silver Jewelry Co.,Ltd.",
     "tags": "黄金概念, 锂矿, 三胎概念, 锂电池概念",
     "parent": "",
-    "related": []
+    "related": [],
+    "listed": false,
+    "stockStatus": "已退市：2026-11-13 规范类退市；新代码待核实"
   },
   {
     "id": "600653",
@@ -135826,10 +135932,12 @@ export const mockCompanies = [
       "四川九洲",
       "上海瀚讯",
       "康达新材"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2026-03-27 交易类（市值）退市；新代码待核实"
   },
   {
-    "id": "839792",
+    "id": "920792",
     "name": "东和新材",
     "logo": "",
     "industry": "建筑材料",
@@ -135843,14 +135951,14 @@ export const mockCompanies = [
     "rating": 4.1,
     "founded": "1995 年",
     "website": "www.lndhref.com.cn",
-    "stockCode": "839792",
+    "stockCode": "920792",
     "englishName": "Liaoning Donghe New Materials Co.,Ltd.",
     "tags": "融资融券, 股权转让(并购重组), 专精特新",
     "parent": "",
     "related": []
   },
   {
-    "id": "600190",
+    "id": "400280",
     "name": "ST锦港",
     "logo": "",
     "industry": "港口航运",
@@ -135864,7 +135972,7 @@ export const mockCompanies = [
     "rating": 3.7,
     "founded": "2001 年",
     "website": "www.jinzhouport.com",
-    "stockCode": "600190",
+    "stockCode": "400280",
     "englishName": "Jinzhou Port Co.,Ltd.",
     "tags": "中韩自贸区, 油气运输仓储, 区块链, 中俄贸易概念, 统一大市场, 航运概念, ST板块, 一带一路",
     "parent": "",
@@ -135874,7 +135982,9 @@ export const mockCompanies = [
       "中国外运",
       "长久物流",
       "中创物流"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-07-25 重大违法强制退市，转入退市板块；退市板块新代码 400280"
   },
   {
     "id": "000809",
@@ -136240,7 +136350,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "838810",
+    "id": "920810",
     "name": "春光药装",
     "logo": "",
     "industry": "专用设备",
@@ -136254,14 +136364,14 @@ export const mockCompanies = [
     "rating": 3.1,
     "founded": "1990 年",
     "website": "www.lncgjx.com",
-    "stockCode": "838810",
+    "stockCode": "920810",
     "englishName": "Liaoning Chunguang Pharmaceutical Equipment Corp.,Ltd.",
     "tags": "融资融券, 专精特新",
     "parent": "",
     "related": []
   },
   {
-    "id": "836826",
+    "id": "920826",
     "name": "盖世食品",
     "logo": "",
     "industry": "食品加工制造",
@@ -136275,7 +136385,7 @@ export const mockCompanies = [
     "rating": 4.3,
     "founded": "2020 年",
     "website": "www.gaishi.cn",
-    "stockCode": "836826",
+    "stockCode": "920826",
     "englishName": "Dalian Gaishi Food Co.,Ltd.",
     "tags": "预制菜, 融资融券, 网络直播, 人民币贬值受益",
     "parent": "",
@@ -136284,7 +136394,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "830896",
+    "id": "920896",
     "name": "旺成科技",
     "logo": "",
     "industry": "汽车零部件",
@@ -136298,7 +136408,7 @@ export const mockCompanies = [
     "rating": 3.5,
     "founded": "2011 年",
     "website": "www.cwcgear.com",
-    "stockCode": "830896",
+    "stockCode": "920896",
     "englishName": "Chongqing Wangcheng Technology Co.,Ltd.",
     "tags": "融资融券, 农机, 减速器, 新能源汽车, 西部大开发, 风电, 人民币贬值受益",
     "parent": "",
@@ -136338,7 +136448,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "871857",
+    "id": "920857",
     "name": "泓禧科技",
     "logo": "",
     "industry": "消费电子",
@@ -136352,7 +136462,7 @@ export const mockCompanies = [
     "rating": 4.5,
     "founded": "2011 年",
     "website": "www.hong-xi.com.cn",
-    "stockCode": "871857",
+    "stockCode": "920857",
     "englishName": "Chongqing Hong Xi Technology Co., Ltd.",
     "tags": "消费电子概念, 小米概念, 融资融券, 西部大开发",
     "parent": "",
@@ -136363,7 +136473,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "833873",
+    "id": "920873",
     "name": "中设咨询",
     "logo": "",
     "industry": "建筑装饰",
@@ -136377,7 +136487,7 @@ export const mockCompanies = [
     "rating": 4.8,
     "founded": "2009 年",
     "website": "www.zscbd.com",
-    "stockCode": "833873",
+    "stockCode": "920873",
     "englishName": "Zhongshe Engineering Consulting (Chongqing) Co., Ltd.",
     "tags": "一带一路, 人工智能, 融资融券, 新型城镇化, 水利, 西部大开发, 房屋检测",
     "parent": "",
@@ -136471,7 +136581,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "831370",
+    "id": "920370",
     "name": "新安洁",
     "logo": "",
     "industry": "环境治理",
@@ -136485,7 +136595,7 @@ export const mockCompanies = [
     "rating": 3.8,
     "founded": "2017 年",
     "website": "www.cqange.com",
-    "stockCode": "831370",
+    "stockCode": "920370",
     "englishName": "Newange Ambient Intelligence Technical Service Co.Ltd.",
     "tags": "融资融券, 西部大开发, 乡村振兴, 垃圾分类",
     "parent": "",
@@ -137691,7 +137801,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "834033",
+    "id": "920033",
     "name": "康普化学",
     "logo": "",
     "industry": "化学制品",
@@ -137705,7 +137815,7 @@ export const mockCompanies = [
     "rating": 5.0,
     "founded": "2016 年",
     "website": "www.kopperchem.com",
-    "stockCode": "834033",
+    "stockCode": "920033",
     "englishName": "Kopper Chemical Industry Corp.,Ltd.",
     "tags": "融资融券, 金属回收, 金属铜, 小金属概念, 金属镍, 西部大开发, 动力电池回收",
     "parent": "",
@@ -138240,7 +138350,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873833",
+    "id": "920833",
     "name": "美心翼申",
     "logo": "",
     "industry": "通用设备",
@@ -138254,7 +138364,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "2003 年",
     "website": "www.mexinys.com",
-    "stockCode": "873833",
+    "stockCode": "920833",
     "englishName": "Chongqing Mexin Yishen Machinery Co.,Ltd.",
     "tags": "融资融券, 专精特新, 新能源汽车, 西部大开发, 人民币贬值受益, 两轮车",
     "parent": "",
@@ -138697,8 +138807,8 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "300114",
-    "name": "中航电测",
+    "id": "302132",
+    "name": "中航成飞",
     "logo": "",
     "industry": "军工电子",
     "scale": "1-99 人",
@@ -138711,7 +138821,7 @@ export const mockCompanies = [
     "rating": 4.7,
     "founded": "2011 年",
     "website": "cac.avic.com",
-    "stockCode": "300114",
+    "stockCode": "302132",
     "englishName": "Zhonghang Electronic Measuring Instruments Co.,Ltd.",
     "tags": "工业机器人, 中航系, 深股通, 专精特新, 传感器, 融资融券, 转融券标的, 中字头股票, 国企改革, 机器人概念, 智能交通, 军工, 成飞概念, 低空经济, 无人机, 央企国企改革, 西部大开发, 股权转让(并购重组)",
     "parent": "",
@@ -139663,7 +139773,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "836419",
+    "id": "920519",
     "name": "万德股份",
     "logo": "",
     "industry": "化学制品",
@@ -139677,7 +139787,7 @@ export const mockCompanies = [
     "rating": 3.9,
     "founded": "1993 年",
     "website": "www.xawonder.com",
-    "stockCode": "836419",
+    "stockCode": "920519",
     "englishName": "Xi'An Wonder Energy Chemical Co.,Ltd.",
     "tags": "融资融券, 西部大开发, 军工, 专精特新, 人民币贬值受益",
     "parent": "",
@@ -139879,7 +139989,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "873576",
+    "id": "920576",
     "name": "天力复合",
     "logo": "",
     "industry": "金属新材料",
@@ -139893,7 +140003,7 @@ export const mockCompanies = [
     "rating": 4.2,
     "founded": "2011 年",
     "website": "www.c-tlc.com",
-    "stockCode": "873576",
+    "stockCode": "920576",
     "englishName": "Xi’An Tianli Clad Metal Materials Co.,Ltd.",
     "tags": "地方国企改革, 核电, 卫星导航, 融资融券, 专精特新, 可控核聚变, 商业航天, 国企改革, 西部大开发",
     "parent": "",
@@ -139987,7 +140097,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "430564",
+    "id": "920564",
     "name": "天润科技",
     "logo": "",
     "industry": "IT服务",
@@ -140001,7 +140111,7 @@ export const mockCompanies = [
     "rating": 4.4,
     "founded": "1996 年",
     "website": "www.trgis.com",
-    "stockCode": "430564",
+    "stockCode": "920564",
     "englishName": "Shaanxi Tirain Science Technology Co.,Ltd.",
     "tags": "数字孪生, 时空大数据, 融资融券, 数据要素, 空间计算, 旅游概念, 智慧城市, 人工智能, 乡村振兴, 西部大开发, 华为鲲鹏",
     "parent": "",
@@ -140386,7 +140496,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "834599",
+    "id": "920599",
     "name": "同力股份",
     "logo": "",
     "industry": "工程机械",
@@ -140400,7 +140510,7 @@ export const mockCompanies = [
     "rating": 3.0,
     "founded": "2006 年",
     "website": "www.sntonly.com",
-    "stockCode": "834599",
+    "stockCode": "920599",
     "englishName": "Shaanxi Tonly Heavy Industries Co.,Ltd.",
     "tags": "融资融券, 无人驾驶, 工业互联网, 高股息精选, 西部大开发",
     "parent": "",
@@ -140412,7 +140522,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "835640",
+    "id": "920640",
     "name": "富士达",
     "logo": "",
     "industry": "通信设备",
@@ -140426,7 +140536,7 @@ export const mockCompanies = [
     "rating": 3.5,
     "founded": "1991 年",
     "website": "www.forstar.com.cn",
-    "stockCode": "835640",
+    "stockCode": "920640",
     "englishName": "Avic Forstar S&T Co., Ltd.",
     "tags": "5G, 中航系, 国企改革, 融资融券, 华为概念, 卫星导航, 量子科技, 商业航天, 央企国企改革, 西部大开发, 毫米波雷达, 专精特新, 铜缆高速连接",
     "parent": "",
@@ -140944,7 +141054,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "600705",
+    "id": "400268",
     "name": "中航产融",
     "logo": "",
     "industry": "多元金融",
@@ -140958,7 +141068,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "2016 年",
     "website": "www.avicindustry-finance.com",
-    "stockCode": "600705",
+    "stockCode": "400268",
     "englishName": "Avic Industry-Finance Holdings Co.,Ltd.",
     "tags": "3D打印, 金控平台, 融资融券, 沪股通, 期货概念, 融资租赁, 军民融合, 信托概念, 黑龙江自贸区, 富时罗素概念, 参股券商, 富时罗素概念股, 中字头股票, 国企改革, 成飞概念, 北京自贸区, 参股保险, 参股银行, 京津冀一体化, 中航系, 同花顺中特估100, 军工, 中国电科系, 创投, 央企国企改革, 化债概念(AMC概念)",
     "parent": "",
@@ -140968,7 +141078,9 @@ export const mockCompanies = [
       "中航重机",
       "国投资本",
       "中航沈飞"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-05-27 主动退市，转入退市板块；退市板块新代码 400268"
   },
   {
     "id": "300040",
@@ -141727,7 +141839,7 @@ export const mockCompanies = [
     ]
   },
   {
-    "id": "600811",
+    "id": "400264",
     "name": "东方集团",
     "logo": "",
     "industry": "农产品加工",
@@ -141741,7 +141853,7 @@ export const mockCompanies = [
     "rating": 4.9,
     "founded": "2002 年",
     "website": "www.china-orient.com",
-    "stockCode": "600811",
+    "stockCode": "400264",
     "englishName": "Orient Group Incorporation",
     "tags": "振兴东北, 融资融券, 沪股通, 贸易战受益股, 电子商务, 黑龙江自贸区, 农业种植, 乡村振兴, 中俄贸易概念, 俄乌冲突概念, 电子身份证, 钾肥, 化肥, 预制菜, 人造肉, 新型城镇化, 参股银行, 粮食概念, 数字乡村, 跨境支付(CIPS), 转融券标的",
     "parent": "",
@@ -141751,7 +141863,9 @@ export const mockCompanies = [
       "浙农股份",
       "农发种业",
       "大北农"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "已退市：2025-04-30 交易类退市，转入退市板块；退市板块新代码 400264"
   },
   {
     "id": "600829",
@@ -141854,9 +141968,8 @@ export const mockCompanies = [
       "天津港",
       "青岛港"
     ]
-  }
-  ,
-    {
+  },
+  {
     "id": 10086,
     "name": "测试科技",
     "logo": "",
@@ -141878,6 +141991,8 @@ export const mockCompanies = [
       "江苏雷利",
       "银轮股份",
       "宗申动力"
-    ]
+    ],
+    "listed": false,
+    "stockStatus": "无效测试数据（非真实上市公司，请过滤）"
   }
 ]

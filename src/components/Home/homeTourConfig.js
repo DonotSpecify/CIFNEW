@@ -19,12 +19,12 @@ export const AUTO_START_HOME_TOUR = true;
  * 不要随意修改 target 的取值。
  */
 export const HOME_TOUR_STEPS = [
-  { target: 'archive', title: '归档', intro: '归档函数' },
+  { target: 'archive', title: '归档', intro: '归档文章数据加载' },
   { target: 'home', title: '首页', intro: '主界面' },
   { target: 'news', title: '新闻', intro: '新闻' },
   { target: 'qa', title: '问答', intro: '问答界面' },
   { target: 'standardize', title: '标准化', intro: '文章和帐号管理' },
-  { target: 'github', title: 'Github', intro: 'Github地址' },
+  { target: 'github', title: 'Github', intro: 'Github' },
   { target: 'search', title: '搜索区', intro: '搜索区' },
   { target: 'addCompany', title: '新增公司节点', intro: '新增公司节点' },
   { target: 'card', title: '公司卡片', intro: '公司卡片' },

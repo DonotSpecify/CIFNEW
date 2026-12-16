@@ -12,6 +12,7 @@ import { QaChapterProvider } from './context/QaChapterContext';
 import CompanySearchBar from './components/Home/CompanySearchBar';
 import CompanyList from './components/Home/CompanyList';
 import CompanyDetail from './components/Home/CompanyDetail';
+import CollectPage from './components/Home/CollectPage';
 import HomeTour from './components/Home/HomeTour';
 import StandardizePage from './components/Standardization/StandardizePage';
 import NotFoundPage from './components/Home/NotFoundPage';
@@ -207,6 +208,7 @@ const AppRoutes = () => {
           <Route path="/standardize" element={<StandardizePage />} />
           <Route path="/qa" element={<CommonQAPage />} />
           <Route path="/articles" element={<MyDocuments />} />
+          <Route path="/collect" element={<CollectPage companies={companies} />} />
           <Route path="/article/:id" element={<ArticleDetail />} />
           <Route path="/company/:id" element={<CompanyDetail />} />
           <Route path="/test" element={<TestRouter />} />

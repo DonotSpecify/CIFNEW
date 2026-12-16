@@ -5,7 +5,8 @@ import {
   faHome,
   faUser,
   faNewspaper,
-  faSignInAlt
+  faSignInAlt,
+  faStar
 } from '@fortawesome/free-solid-svg-icons';
 import BigSearch from './BigSearch';
 import Button from '../ui/Button';
@@ -67,6 +68,12 @@ const Navigation = () => {
               className={`hover:bg-white/20 ${isScrolled ? 'text-black hover:bg-gray-100' : 'text-white'}`}
             >
               <FontAwesomeIcon icon={faNewspaper} className="mr-2" /> 文章列表
+            </Button>
+            <Button
+              onClick={() => { navigate('/collect'); }} variant="ghost"
+              className={`hover:bg-white/20 ${isScrolled ? 'text-black hover:bg-gray-100' : 'text-white'}`}
+            >
+              <FontAwesomeIcon icon={faStar} className="mr-2" /> 个人收藏
             </Button>
             {/* <Button
               onClick={() => { navigate('/searchtree'); }} variant="ghost"
