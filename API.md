@@ -1,1093 +1,414 @@
 # API 接口文档
 
-## 1. 基础信息
+> 本文档描述**当前仓库实际实现**的后端接口
 
-| 项目 | 值 |
-|------|-----|
-| **基础 URL** | `http://localhost:4000` |
-| **Content-Type** | `application/json` |
-| **开发环境** | 认证已禁用，可直接调用 |
-| **生产环境** | 需在请求头中添加 `X-API-Key` 或 `Authorization: Bearer <key>` |
+## 0. 服务、端口与配置
 
-## 2. 通用规范
+| 服务 | 启动命令 | 配置文件 | 默认端口 | 角色 |
+|------|----------|----------|----------|------|
+| `orbit-server`（Go 后端） | `cd orbit-server && ./orbit-server` | `orbit-server/orbit-config.json` | `3456` | OrbitDB 文档库 HTTP API；只实现 `handlers.go` 中注册的路由 |
+| Kubo（IPFS 守护进程） | `npm run ipfs`（`ipfs daemon --enable-pubsub-experiment`） | `~/.ipfs/config` | `5001`（HTTP RPC）、`4001`（swarm） | 前端浏览器通过 `kubo-rpc-client` 直连 `/api/v0` |
 
-### 2.1 成功响应格式
 
-```json
-{
-  "success": true,
-  "data": { ... },
-  "message": "操作成功",
-  "timestamp": "2026-05-04T02:39:11.000Z"
-}
+
+前端环境变量（`.env`）：
+
+| 变量 | 默认值 | 读取位置 |
+|------|--------|----------|
+| `REACT_APP_HELIA_URL` | `http://localhost:3456` | `src/services/backendClient.js:8` |
+| `REACT_APP_IPFS_URL` | `http://localhost:5001/api/v0` | `src/config.js` |
+| `REACT_APP_IPFS_HOST` / `_PORT` / `_PROTOCOL` | `localhost` / `5001` / `http` | `src/config.js`（`REACT_APP_IPFS_URL` 未设置时用于拼接） |
+| `REACT_APP_GUN_PEERS` | `http://localhost:8765/gun`（逗号分隔多个） | `src/config.js` |
+
+## 1. 通用约定
+
+- **数据格式**：OrbitDB API 的请求与响应均为 `application/json`。
+- **认证**：当前 Go 后端未实现 API Key / Token 校验，也未实现速率限制。
+- **CORS**：
+  - Go 后端对所有响应设置 `Access-Control-Allow-Origin: *`、
+    `Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS`、
+    `Access-Control-Allow-Headers: Content-Type, Authorization`，`OPTIONS` 预检直接返回 `200`。
+- **成功响应**：没有统一的 `{success, data}` 外层包装，**直接返回业务数据**（对象 / 数组 / `null`）。
+- **错误响应**：统一为 `{"error": "错误描述"}`，由 HTTP 状态码表达错误类型。
+
+
+### 1.1 Go 后端状态码
+
+| 状态码 | 含义 | 典型响应 |
+|--------|------|----------|
+| `200` | 成功（查询不到文档时也是 `200` + `null`） | 数据或 `{"ok": true}` |
+| `400` | 请求格式错误 / 缺少必填字段 | `{"error": "invalid JSON body"}` |
+| `404` | 未知的数据库名或不支持的动作 | `{"error": "unknown database: xxx"}` |
+| `405` | 方法不允许（legacy `/api/db/put` 路由） | `{"error": "POST required"}` |
+| `500` | OrbitDB / IPFS 内部错误 | `{"error": "unable to put document: ..."}` |
+
+---
+
+## 2. OrbitDB 后端 API（Go `orbit-server`，`:3456`）
+
+### 2.1 路由总表（`handlers.go:RegisterRoutes`）
+
+| 方法 | 路径 | 说明 |
+|------|------|------|
+| `GET` | `/api/ping` | 健康检查 |
+| `GET` | `/api/p2p/status` | 节点连接状态（PeerID、已连接数） |
+| `GET` | `/api/p2p/peers` | 已连接的对等节点列表 |
+| `GET` | `/api/dbs` | 服务器已打开的数据库名列表 |
+| `POST` | `/api/db/{name}/put` | 写入（upsert）文档到数据库 `{name}` |
+| `GET` | `/api/db/{name}/get/{id}` | 按 `_id` 读取文档 |
+| `GET` | `/api/db/{name}/all` | 读取数据库 `{name}` 的全部文档 |
+
+> ⚠️ **legacy 路由注意**：当前 `orbit-config.json` 配置了 **18 个数据库**（见 §3.4），
+> `len(mc.Names()) != 1`，因此 `/api/db/put`、`/api/db/get/{id}`、`/api/db/all` **不会被注册**：
+> - `POST /api/db/put` → `400 {"error":"missing db name and action"}`
+> - `GET /api/db/get/xxx` → `404 {"error":"unknown database: get"}`
+>
+> 因此当前多数据库配置下应使用 `dbNamedPut/dbNamedGet/dbNamedAll`（见 §3.1）。
+
+`{name}` 必须是 `orbit-config.json` 中 `dbs[].name`（区分大小写），否则返回
+`404 {"error": "unknown database: {name}"}`。
+
+### 2.2 健康检查
+
 ```
-
-### 2.2 错误响应格式
-
-```json
-{
-  "success": false,
-  "error": {
-    "code": "ERROR_CODE",
-    "message": "错误描述",
-    "details": [
-      { "field": "参数名", "message": "具体错误信息" }
-    ]
-  }
-}
+GET /api/ping
 ```
-
-### 2.3 通用 HTTP 状态码
-
-| 状态码 | 含义 |
-|--------|------|
-| `200` | 请求成功 |
-| `201` | 创建成功 |
-| `400` | 请求参数错误（`VALIDATION_ERROR`） |
-| `401` | 未授权，API Key 无效或缺失 |
-| `404` | 资源不存在 |
-| `429` | 请求频率过高（速率限制） |
-| `500` | 服务器内部错误 |
-
-## 3. IPFS 核心 API (`/api`)
-
-### 3.1 上传数据
-
-将数据上传到网络，返回内容标识符（CID）。
-
-```
-POST /api/upload
-```
-
-#### Request Body
-
-| 参数 | 类型 | 必填 | 说明 |
-|------|------|------|------|
-| `data` | `string` | ✅ | 要上传的数据内容（纯文本或 JSON 字符串） |
-| `metadata` | `object` | ❌ | 元数据信息 |
-| `metadata.contentType` | `string` | ❌ | 内容类型（如 `text/plain`、`application/json`） |
-| `metadata.filename` | `string` | ❌ | 文件名，最长 255 字符 |
-
-> **注意**：上传数据大小不能超过 10MB（可通过环境变量 `MAX_UPLOAD_SIZE` 配置）。
-
-#### 示例
-
-**简单上传：**
 
 ```bash
-curl -X POST http://localhost:4000/api/upload \
-  -H "Content-Type: application/json" \
-  -d '{"data": "Hello IPFS!"}'
+curl http://localhost:3456/api/ping
 ```
-
-**带元数据上传：**
-
-```bash
-curl -X POST http://localhost:4000/api/upload \
-  -H "Content-Type: application/json" \
-  -d '{
-    "data": "文件内容...",
-    "metadata": {
-      "filename": "example.txt",
-      "contentType": "text/plain"
-    }
-  }'
-```
-
-#### Response `200`
 
 ```json
-{
-  "success": true,
-  "cid": "bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f",
-  "size": 1234,
-  "message": "数据上传成功",
-  "timestamp": "2026-05-04T02:39:11.000Z"
-}
+{ "ok": true, "timestamp": 1776312345678 }
 ```
 
-#### 字段说明
+`timestamp` 为 Unix 毫秒时间戳；该处理器不做 HTTP 方法校验。
+
+### 2.3 P2P 节点状态
+
+```
+GET /api/p2p/status
+```
+
+```bash
+curl http://localhost:3456/api/p2p/status
+```
+
+```json
+{ "connected": true, "peerId": "12D3KooW...", "peers": 3 }
+```
 
 | 字段 | 类型 | 说明 |
 |------|------|------|
-| `cid` | `string` | 内容标识符（CID v1 格式，以 `bafy` 开头） |
-| `size` | `number` | 上传数据大小（字节） |
+| `connected` | `boolean` | 是否从 Kubo 取到自身 PeerID |
+| `peerId` | `string` | 本地 Kubo 节点 PeerID（取不到时为 `""`） |
+| `peers` | `number` | 当前已连接的对等节点数量 |
 
+> 实现上使用服务器内第一个数据库客户端共享的 Kubo CoreAPI。
 
-### 3.2 读取数据
-
-根据 CID 从网络读取数据。
+### 2.4 对等节点列表
 
 ```
-GET /api/read/:cid
+GET /api/p2p/peers
 ```
-
-#### Path 参数
-
-| 参数 | 类型 | 必填 | 说明 |
-|------|------|------|------|
-| `cid` | `string` | ✅ | IPFS 内容标识符，长度 46-100 字符，仅含字母数字 |
-
-#### 示例
 
 ```bash
-curl http://localhost:4000/api/read/bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f
+curl http://localhost:3456/api/p2p/peers
 ```
-
-#### Response `200`
 
 ```json
 {
-  "success": true,
-  "data": "Hello!",
-  "cid": "bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f",
-  "rawContent": "Hello!",
-  "metadata": null,
-  "timestamp": "2026-05-04T02:39:11.000Z"
+  "peers": [
+    { "peer": "12D3KooW...", "addr": "/ip4/1.2.3.4/tcp/4001", "latency": "12.3ms" }
+  ]
 }
 ```
-
-> **说明**：如果上传时包含 `metadata`，返回的 `data` 为原始内容，`metadata` 会附带元数据信息。
-
-#### Response `404`
-
-```json
-{
-  "success": false,
-  "error": {
-    "code": "CID_NOT_FOUND",
-    "message": "CID 不存在：bafy...1e2f"
-  }
-}
-```
-
-### 3.3 检查 CID
-
-检查指定 CID 是否存在于网络中。
-
-```
-GET /api/check/:cid
-```
-
-#### Path 参数
-
-| 参数 | 类型 | 必填 | 说明 |
-|------|------|------|------|
-| `cid` | `string` | ✅ | 内容标识符 |
-
-#### 示例
-
-```bash
-curl http://localhost:4000/api/check/bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "cid": "bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f",
-  "exists": true,
-  "timestamp": "2026-05-04T02:39:11.000Z"
-}
-```
-
-### 3.4 节点统计
-
-获取本地节点的统计信息。
-
-```
-GET /api/stats
-```
-
-#### 示例
-
-```bash
-curl http://localhost:4000/api/stats
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "stats": {
-    "repoSize": "1048576",
-    "numObjects": 42
-  },
-  "nodeId": "12D3KooW...",
-  "timestamp": "2026-05-04T02:39:11.000Z"
-}
-```
-
-#### 字段说明
 
 | 字段 | 类型 | 说明 |
 |------|------|------|
-| `stats.repoSize` | `string` | 仓库大小（字节，转换为字符串以避免 BigInt 序列化问题） |
-| `stats.numObjects` | `number` | 存储的对象数量 |
-| `nodeId` | `string` | 节点 Peer ID |
+| `peers[].peer` | `string` | 对端 PeerID |
+| `peers[].addr` | `string` | 对端 multiaddr |
+| `peers[].latency` | `string` | 延迟（Go `time.Duration.String()`），取不到时为 `""` |
 
-## 4. IPNS API (`/api/ipns`)
+无连接时为 `{"peers": []}`。
 
-### 4.1 发布 IPNS 名称
-
-将 CID 绑定到 IPNS 名称（密钥），使得可以通过 IPNS 名称访问 IPFS 内容。
+### 2.5 数据库列表
 
 ```
-POST /api/ipns/publish
+GET /api/dbs
 ```
-
-#### Request Body
-
-| 参数 | 类型 | 必填 | 说明 | 默认值 |
-|------|------|------|------|--------|
-| `cid` | `string` | ✅ | IPFS 内容标识符 | - |
-| `lifetime` | `string` | ❌ | IPNS 记录有效期 | `24h` |
-| `ttl` | `string` | ❌ | DNS TTL 值 | - |
-| `key` | `string` | ❌ | 使用的密钥名称 | `self` |
-
-#### 示例
 
 ```bash
-curl -X POST http://localhost:4000/api/ipns/publish \
+curl http://localhost:3456/api/dbs
+```
+
+```json
+["users", "companies", "companyRelated", "orbitdt", "2026-07", "CommonQA", "images"]
+```
+
+> 直接序列化 Go `map` 的键，**顺序不固定**；包含 `users`、`companies` 等非月份库。
+> 前端 `backendClient.fetchMonthDBs()` 会按 `/^\d{4}-(0[1-9]|1[0-2])$/` 过滤出月份库并排序。
+
+### 2.6 写入文档（upsert）
+
+```
+POST /api/db/{name}/put
+```
+
+请求体就是**文档对象本身**（不是 `{doc: ...}` 包装）。DocumentStore 以 `_id` 为主键，同 `_id` 重复写入即覆盖。
+
+```bash
+curl -X POST http://localhost:3456/api/db/companies/put \
   -H "Content-Type: application/json" \
-  -d '{
-    "cid": "bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f",
-    "lifetime": "48h",
-    "key": "my-key"
-  }'
+  -d '{"_id":"10086","name":"某某公司","updatedAt":1776312345678}'
 ```
 
-#### Response `200`
+Response `200`：
 
 ```json
-{
-  "success": true,
-  "data": {
-    "name": "k51qzi5uqu5d...",
-    "value": "/ipfs/bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f"
-  },
-  "message": "IPNS 发布成功"
-}
+{ "ok": true, "id": "10086" }
 ```
 
----
-
-### 4.2 解析 IPNS 名称
-
-将 IPNS 名称解析为 IPFS 路径。
-
-```
-POST /api/ipns/resolve
-```
-
-#### Request Body
-
-| 参数 | 类型 | 必填 | 说明 |
-|------|------|------|------|
-| `name` | `string` | ✅ | IPNS 名称（可包含 `/ipns/` 前缀或不含） |
-| `recursive` | `boolean` | ❌ | 是否递归解析 |
-
-#### 示例
-
-```bash
-curl -X POST http://localhost:4000/api/ipns/resolve \
-  -H "Content-Type: application/json" \
-  -d '{"name": "k51qzi5uqu5d...", "recursive": false}'
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": {
-    "name": "k51qzi5uqu5d...",
-    "resolved": "/ipfs/bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f"
-  },
-  "message": "IPNS 解析成功"
-}
-```
-
----
-
-### 4.3 快速解析 IPNS 名称（REST 风格）
-
-通过 GET 请求快速解析 IPNS 名称。
-
-```
-GET /api/ipns/:name
-```
-
-#### Path 参数
-
-| 参数 | 类型 | 必填 | 说明 |
-|------|------|------|------|
-| `name` | `string` | ✅ | IPNS 名称 |
-
-#### Query 参数
-
-| 参数 | 类型 | 必填 | 说明 |
-|------|------|------|------|
-| `recursive` | `string` | ❌ | 是否递归解析（传 `"true"` 启用） |
-
-#### 示例
-
-```bash
-curl "http://localhost:4000/api/ipns/k51qzi5uqu5d...?recursive=true"
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": {
-    "name": "/ipns/k51qzi5uqu5d...",
-    "resolved": "/ipfs/bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f"
-  }
-}
-```
-
----
-
-### 4.4 获取 Pubsub 状态
-
-获取 IPNS Pubsub 功能是否启用。
-
-```
-GET /api/ipns/pubsub/state
-```
-
-#### 示例
-
-```bash
-curl http://localhost:4000/api/ipns/pubsub/state
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": {
-    "enabled": true
-  }
-}
-```
-
----
-
-### 4.5 获取订阅列表
-
-获取当前节点的 IPNS 订阅列表。
-
-```
-GET /api/ipns/pubsub/subs
-```
-
-#### 示例
-
-```bash
-curl http://localhost:4000/api/ipns/pubsub/subs
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": {
-    "subscriptions": [
-      "k51qzi5uqu5d..."
-    ],
-    "count": 1
-  }
-}
-```
-
----
-
-### 4.6 取消订阅
-
-取消指定的 IPNS 订阅。
-
-```
-POST /api/ipns/pubsub/cancel
-```
-
-#### Request Body
-
-| 参数 | 类型 | 必填 | 说明 |
-|------|------|------|------|
-| `name` | `string` | ✅ | 要取消的订阅名称 |
-
-#### 示例
-
-```bash
-curl -X POST http://localhost:4000/api/ipns/pubsub/cancel \
-  -H "Content-Type: application/json" \
-  -d '{"name": "k51qzi5uqu5d..."}'
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": {
-    "canceled": true
-  },
-  "message": "订阅已取消"
-}
-```
-
----
-
-### 4.7 获取密钥列表
-
-获取本地 IPFS 节点的所有 IPNS 密钥。
-
-```
-GET /api/ipns/keys
-```
-
-#### 示例
-
-```bash
-curl http://localhost:4000/api/ipns/keys
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": {
-    "keys": [
-      {
-        "id": "12D3KooW...",
-        "name": "self"
-      },
-      {
-        "id": "12D3KooX...",
-        "name": "my-key"
-      }
-    ],
-    "count": 2
-  }
-}
-```
-
----
-
-### 4.8 生成新密钥
-
-生成一个新的 IPNS 密钥对。
-
-```
-POST /api/ipns/keys
-```
-
-#### Request Body
-
-| 参数 | 类型 | 必填 | 说明 | 默认值 |
-|------|------|------|------|--------|
-| `name` | `string` | ✅ | 密钥名称 | - |
-| `type` | `string` | ❌ | 密钥类型 | `rsa` |
-| `size` | `number` | ❌ | 密钥大小（位数） | `2048` |
-
-#### 示例
-
-```bash
-curl -X POST http://localhost:4000/api/ipns/keys \
-  -H "Content-Type: application/json" \
-  -d '{"name": "blog-key", "type": "rsa", "size": 2048}'
-```
-
-#### Response `201`
-
-```json
-{
-  "success": true,
-  "data": {
-    "id": "12D3KooX...",
-    "name": "blog-key"
-  },
-  "message": "密钥生成成功"
-}
-```
-
----
-
-## 5. 博客 API (`/api/blog`)
-
-### 5.1 获取文章列表
-
-获取博客文章列表，支持分页。
-
-```
-GET /api/blog/posts
-```
-
-#### Query 参数
-
-| 参数 | 类型 | 必填 | 说明 | 默认值 |
-|------|------|------|------|--------|
-| `page` | `number` | ❌ | 页码（从 1 开始） | `1` |
-| `limit` | `number` | ❌ | 每页数量 | `10` |
-
-#### 示例
-
-```bash
-curl "http://localhost:4000/api/blog/posts?page=1&limit=5"
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": {
-    "posts": [
-      {
-        "id": 1,
-        "title": "Hello World",
-        "excerpt": "这是我的第一篇博客文章...",
-        "cid": "bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f",
-        "tags": ["hello", "ipfs"],
-        "createdAt": "2026-05-04T02:00:00.000Z",
-        "updatedAt": "2026-05-04T02:00:00.000Z"
-      }
-    ],
-    "pagination": {
-      "page": 1,
-      "limit": 5,
-      "total": 12,
-      "totalPages": 3
-    }
-  }
-}
-```
-
-> **说明**：文章按创建时间倒序排列，列表不返回完整内容（content），仅返回摘要（excerpt）。
-
----
-
-### 5.2 获取单篇文章
-
-获取单篇博客文章的完整内容（包含从 IPFS 读取的内容）。
-
-```
-GET /api/blog/posts/:id
-```
-
-#### Path 参数
-
-| 参数 | 类型 | 必填 | 说明 |
-|------|------|------|------|
-| `id` | `number` | ✅ | 文章 ID |
-
-#### 示例
-
-```bash
-curl http://localhost:4000/api/blog/posts/1
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": {
-    "id": 1,
-    "title": "Hello World",
-    "content": "这是完整的博客文章内容...",
-    "excerpt": "这是我的第一篇博客文章...",
-    "cid": "bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f",
-    "tags": ["hello", "ipfs"],
-    "metadata": {
-      "size": "2048"
-    },
-    "createdAt": "2026-05-04T02:00:00.000Z",
-    "updatedAt": "2026-05-04T02:00:00.000Z"
-  }
-}
-```
-
-#### Response `404`
-
-```json
-{
-  "success": false,
-  "error": {
-    "code": "POST_NOT_FOUND",
-    "message": "文章不存在"
-  }
-}
-```
-
----
-
-### 5.3 创建文章
-
-创建一篇新的博客文章。文章内容会上传到 IPFS，元数据保存在本地数据库。
-
-```
-POST /api/blog/posts
-```
-
-#### Request Body
-
-| 参数 | 类型 | 必填 | 说明 | 默认值 |
-|------|------|------|------|--------|
-| `title` | `string` | ✅ | 文章标题 | - |
-| `content` | `string` | ✅ | 文章内容（Markdown 或纯文本） | - |
-| `excerpt` | `string` | ❌ | 文章摘要 | 自动截取 content 前 200 字符 |
-| `tags` | `string[]` | ❌ | 标签数组 | `[]` |
-
-#### 示例
-
-```bash
-curl -X POST http://localhost:4000/api/blog/posts \
-  -H "Content-Type: application/json" \
-  -d '{
-    "title": "Hello World",
-    "content": "这是我的第一篇博客文章，存储在 IPFS 上！",
-    "tags": ["hello", "ipfs"]
-  }'
-```
-
-#### Response `201`
-
-```json
-{
-  "success": true,
-  "data": {
-    "id": 1,
-    "title": "Hello World",
-    "excerpt": "这是我的第一篇博客文章，存储在 IPFS 上！",
-    "cid": "bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f",
-    "tags": ["hello", "ipfs"],
-    "metadata": {
-      "size": 1234
-    },
-    "createdAt": "2026-05-04T02:00:00.000Z",
-    "updatedAt": "2026-05-04T02:00:00.000Z"
-  }
-}
-```
-
----
-
-### 5.4 更新文章
-
-更新指定的博客文章。如果提供了 `content`，会重新上传到 IPFS 并获得新 CID。
-
-```
-PUT /api/blog/posts/:id
-```
-
-#### Path 参数
-
-| 参数 | 类型 | 必填 | 说明 |
-|------|------|------|------|
-| `id` | `number` | ✅ | 文章 ID |
-
-#### Request Body（所有字段可选，只传需要更新的字段）
-
-| 参数 | 类型 | 说明 |
+| 字段 | 类型 | 说明 |
 |------|------|------|
-| `title` | `string` | 新标题 |
-| `content` | `string` | 新内容（更新此字段会重新上传 IPFS） |
-| `excerpt` | `string` | 新摘要 |
-| `tags` | `string[]` | 新标签数组 |
+| `ok` | `boolean` | 固定 `true` |
+| `id` | `string` | 取自请求文档的 `_id`（缺失或非字符串时为 `""`，**不会自动生成**） |
 
-#### 示例
+错误：
+
+| 状态码 | 响应 | 触发条件 |
+|--------|------|----------|
+| `400` | `{"error":"invalid JSON body"}` | 请求体不是合法 JSON |
+| `400` | `{"error":"invalid document"}` | 请求体为 `null` |
+| `404` | `{"error":"unknown database: {name}"}` | 数据库名未在配置中 |
+| `404` | `{"error":"unsupported action: put"}` | 方法不是 `POST`（注意：是 `404` 而不是 `405`） |
+| `500` | `{"error":"unable to put document: ..."}` | OrbitDB 写入失败 |
+
+> 方法判断在 `handleDBNamed` 内，非 POST 的 `put` 会落到 `default` 分支返回 `404 unsupported action`；
+> 只有直接命中 legacy 路由（单库模式）时才会得到 `405 {"error":"POST required"}`。
+
+### 2.7 读取单篇文档
+
+```
+GET /api/db/{name}/get/{id}
+```
 
 ```bash
-curl -X PUT http://localhost:4000/api/blog/posts/1 \
-  -H "Content-Type: application/json" \
-  -d '{
-    "title": "Hello World (已更新)",
-    "content": "更新后的内容..."
-  }'
+curl http://localhost:3456/api/db/companies/get/10086
 ```
 
-#### Response `200`
+Response `200`（找到）：
 
 ```json
-{
-  "success": true,
-  "data": {
-    "id": 1,
-    "title": "Hello World (已更新)",
-    "excerpt": "这是我第一篇博客文章...",
-    "cid": "bafybeic3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d",
-    "tags": ["hello", "ipfs"],
-    "metadata": {
-      "size": 5678
-    },
-    "createdAt": "2026-05-04T02:00:00.000Z",
-    "updatedAt": "2026-05-04T02:30:00.000Z"
-  },
-  "message": "文章更新成功"
-}
+{ "_id": "10086", "name": "某某公司", "updatedAt": 1776312345678 }
 ```
 
-> **注意**：更新后 `cid` 会改变（如果更新了内容），因为 IPFS 地址基于内容哈希。
+Response `200`（未找到）：
+
+```json
+null
+```
+
+> 未找到返回 **`200` + `null`**，不是 `404`。`id` 为空（`/api/db/{name}/get/`）时返回
+> `400 {"error":"id required"}`。`id` 需 URL 编码（`backendClient` 使用 `encodeURIComponent`）。
+> 该动作不做 HTTP 方法校验。
+
+### 2.8 读取全部文档
+
+```
+GET /api/db/{name}/all
+```
+
+```bash
+curl http://localhost:3456/api/db/companies/all
+```
+
+Response `200`：
+
+```json
+[
+  { "_id": "10086", "name": "某某公司" },
+  { "_id": "10087", "name": "另一家公司" }
+]
+```
+
+无数据时返回 `[]`；方法不是 `GET` 时返回 `404 {"error":"unsupported action: all"}`。
+
+> 部分 OrbitDB 实现/版本会在数组元素外包一层 `{hash, key, value}`，`backendClient.dbCompaniesAll()`
+> 已做 `doc.value ? doc.value : doc` 解包；直接调用 HTTP 时需自行判断。
+> 全部文档一次性返回、**无分页参数**——按月分库（`2026-07`…`2027-06`）就是为了控制单库体积。
+
+### 2.9 Go 后端错误响应汇总
+
+| 状态码 | 响应体 | 出现位置 |
+|--------|--------|----------|
+| `400` | `{"error":"missing db name and action"}` | 路径形如 `/api/db/{name}`（没有动作段） |
+| `400` | `{"error":"invalid JSON body"}` | `put` 请求体解析失败 |
+| `400` | `{"error":"invalid document"}` | `put` 请求体为 `null` |
+| `400` | `{"error":"id required"}` | `get` 的 `id` 为空 |
+| `404` | `{"error":"unknown database: {name}"}` | `{name}` 不在配置中 |
+| `404` | `{"error":"unsupported action: {action}"}` | 动作不是 `put` / `get/...` / `all`，或方法不对 |
+| `405` | `{"error":"POST required"}` | legacy `/api/db/put` 非 POST |
+| `500` | `{"error":"unable to ..."}` | OrbitDB 读写异常（如 `unable to put document: ...`） |
 
 ---
 
-### 5.5 删除文章
+## 3. 前端调用映射与数据模型
 
-删除指定的博客文章（仅删除本地元数据记录，IPFS 上的数据本身不可删除）。
+### 3.1 `backendClient` 方法 → Go HTTP 端点
+
+`src/services/backendClient.js` 是浏览器端唯一的后端 HTTP 封装（`BASE_URL = REACT_APP_HELIA_URL || http://localhost:3456`）。
+
+| 方法 | HTTP 请求 | Go 后端支持情况 |
+|------|-----------|------------------|
+| `ping()` | `GET /api/ping` | ✅ |
+| `getStatus()` | `GET /api/p2p/status` | ✅ |
+| `getPeers()` | `GET /api/p2p/peers` | ✅ |
+| `fetchDBs()` / `fetchMonthDBs()` | `GET /api/dbs` | ✅ |
+| `dbNamedPut(name, doc)` | `POST /api/db/{name}/put` | ✅ |
+| `dbNamedGet(name, id)` | `GET /api/db/{name}/get/{id}` | ✅ |
+| `dbNamedAll(name)` | `GET /api/db/{name}/all` | ✅ |
+| `dbCompanyPut(companyId, doc)` | `POST /api/db/{companyId}/put` | ✅（普通命名库） |
+| `dbCompanyGet(companyId, id)` | `GET /api/db/{companyId}/get/{id}` | ✅ |
+| `dbCompanyAll(companyId)` | `GET /api/db/{companyId}/all` | ✅ |
+| `dbCompaniesPut/Get/All` | `POST /api/db/companies/put`、`GET /api/db/companies/get/{id}`、`GET /api/db/companies/all` | ✅ |
+| `dbMonthlyPut(month, doc)` | `POST /api/db/{YYYY-MM}/put` | ✅（月份库必须在配置中） |
+| `dbMonthlyAll(month)` | `GET /api/db/{YYYY-MM}/all` | ✅ |
+| `dbPut(doc)` / `dbGet(id)` / `dbAll()` | legacy `/api/db/put`、`/api/db/get/{id}`、`/api/db/all` | ❌（当前多库配置下未注册） |
+
+> 注意：当前 Go 后端不提供 PubSub 和图片上传代理路由。生产路径中：
+> - 图片：前端 `ipfsService.uploadImage()` 直连 Kubo `add`，再把元数据 `dbNamedPut('images', meta)`；
+> - 实时通知：前端 `ipfsClient.pubsub*` 直连 Kubo `/api/v0/pubsub/*`，不经过 3456 后端。
+
+### 3.2 常用数据库（`orbit-config.json` 的 `dbs`）
+
+| 名称 | 用途（依据前端调用） |
+|------|----------------------|
+| `users` | 用户数据 |
+| `companies` | 公司库（`orbitCompanyService` / `dbCompanies*`，`_id` 为公司 id 字符串） |
+| `companyRelated` | 公司关联信息（`companyRelatedService`，`_id` 为公司 id） |
+| `orbitdt` | 测试/通用数据 |
+| `2026-07` … `2027-06` | **按月分库**，存文章索引 |
+| `CommonQA` | 常见问答 |
+| `images` | 图片元数据（`ipfsService.uploadImage`，`_id` 为图片 CID） |
+
+> 新增月份库需要修改 `orbit-server/orbit-config.json` 的 `dbs` 数组并重启后端；
+> 未配置的月份写入会返回 `404 unknown database: {YYYY-MM}`。
+
+### 3.3 文档结构示例
+
+**按月文章索引**（`ipfsDB.saveMarkdown` → `dbMonthlyPut(month, doc)`）：
+
+```json
+{
+  "_id": "bafkreif...",
+  "title": "文章标题",
+  "companyId": "10086",
+  "owner": { "publicKey": "...", "signature": "...", "algorithm": "...", "timestamp": 1776312345678 },
+  "timestamp": 1776312345678,
+  "content": "{\"id\":\"...\",\"title\":\"...\",\"content\":\"markdown...\"}"
+}
+```
+
+- `_id` = 文档内容在 IPFS 上的 CID（`upload` 使用 `pin: true, cidVersion: 1`）；
+- `content` 是完整文章 JSON 的**字符串**，前端同步时无需再回源 IPFS 读正文。
+
+**图片元数据**（`dbNamedPut('images', meta)`）：
+
+```json
+{
+  "_id": "bafkrei...",
+  "type": "image",
+  "mimeType": "image/png",
+  "size": 12345,
+  "timestamp": 1776312345678
+}
+```
+
+### 3.4 典型调用流程
 
 ```
-DELETE /api/blog/posts/:id
+保存文章：
+  ipfsClient.upload(docData)            → POST /api/v0/add（Kubo，pin + CIDv1）
+  ipfsClient.pubsubPublish(topic, {...})→ POST /api/v0/pubsub/pub（Kubo，失败不影响保存）
+  backendClient.dbMonthlyPut(month, doc)→ POST /api/db/{YYYY-MM}/put（失败会向上抛出）
+
+上传图片：
+  ipfsClient.upload(buffer)             → POST /api/v0/add
+  backendClient.dbNamedPut('images', m)→ POST /api/db/images/put（失败仅告警）
+
+启动同步（App.js）：
+  backendClient.fetchMonthDBs()         → GET /api/dbs → 过滤 YYYY-MM
+  backendClient.dbMonthlyAll(month)     → GET /api/db/{month}/all（逐月串行）
 ```
 
-#### Path 参数
+---
 
-| 参数 | 类型 | 必填 | 说明 |
+
+## 4. Kubo IPFS HTTP API（`:5001/api/v0`）
+
+前端通过 `kubo-rpc-client`（`src/services/ipfsDB.js`）**从浏览器直连** Kubo，不经过 3456 后端。
+地址来自 `REACT_APP_IPFS_URL`（默认 `http://localhost:5001/api/v0`）。
+Kubo HTTP RPC 的调用方式为 `POST {base}/<method>?arg=...`（`kubo-rpc-client` 内部即使用 POST）。
+
+| 前端方法（`ipfsClient`） | Kubo 端点 | 说明 |
+|--------------------------|-----------|------|
+| `connect()` | `POST /api/v0/id` | 连接探测，取节点信息 |
+| `upload(data)` | `POST /api/v0/add?pin=true&cid-version=1` | 上传内容；固定数据、输出 CIDv1；返回 `{ cid, size }` |
+| `read(cid)` | `POST /api/v0/cat?arg={cid}` | 读取并拼成字符串（文档 JSON） |
+| `readRaw(cid)` | `POST /api/v0/cat?arg={cid}` | 读取原始字节（图片等） |
+| `exists(cid)` | `POST /api/v0/block/stat?arg={cid}` | 能取到即 `true`，异常即 `false` |
+| `getStats()` | `POST /api/v0/repo/stat` | 返回 `{ repoSize, numObjects }`（`kubo-rpc-client` 中为 `BigInt`） |
+| `pubsubSubscribe(topic)` | `POST /api/v0/pubsub/sub?arg={topic}` | 流式订阅；前端写入内存队列 |
+| `pubsubPublish(topic, msg)` | `POST /api/v0/pubsub/pub?arg={topic}` | `msg` 为对象时先 `JSON.stringify` |
+
+> - PubSub 需要 Kubo 以 `--enable-pubsub-experiment` 启动（`npm run ipfs` 已带该参数），否则 `pubsub` 相关调用报错。
+> - 前端使用的主题：`test_up_cid_12345`（新文档 CID 通知，`{cid, title, timestamp}`）、
+>   `test_sum_cid_12345`（`pubsubAggregator` 的汇总/去重消息）。
+> - `pubsubPop(topic)` / `pubsubUnsubscribe(topic)` / `pubsubQueues()` 是**纯前端内存操作**，
+>   不产生 HTTP 请求。
+> - `upload` 与 `exists` 的请求示例：
+
+```bash
+# 上传（返回 NDJSON，每行 { Name, Hash, Size }）
+curl -X POST "http://localhost:5001/api/v0/add?pin=true&cid-version=1" -F file=@./example.txt
+
+# 读取
+curl -X POST "http://localhost:5001/api/v0/cat?arg=bafkrei..."
+
+# 发布 / 订阅 pubsub
+curl -X POST "http://localhost:5001/api/v0/pubsub/pub?arg=test_up_cid_12345" --data '{"cid":"bafkrei...","title":"标题","timestamp":0}'
+curl -X POST "http://localhost:5001/api/v0/pubsub/sub?arg=test_up_cid_12345"
+```
+
+> 部署时若使用反向代理（例如 `.env` 中 `REACT_APP_IPFS_URL=https://<domain>/api/v0`），
+> 需要把 `/api/v0/*` 转发到 Kubo 的 `127.0.0.1:5001`。
+
+## 5. 端点速查表
+
+| 服务 | 方法 | 路径 | 功能 |
 |------|------|------|------|
-| `id` | `number` | ✅ | 文章 ID |
-
-#### 示例
-
-```bash
-curl -X DELETE http://localhost:4000/api/blog/posts/1
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": {
-    "id": 1,
-    "title": "Hello World",
-    "cid": "bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f"
-  },
-  "message": "文章已删除"
-}
-```
-
----
-
-### 5.6 获取所有标签
-
-获取所有博客文章使用的标签及其文章数量统计。
-
-```
-GET /api/blog/tags
-```
-
-#### 示例
-
-```bash
-curl http://localhost:4000/api/blog/tags
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": [
-    { "name": "ipfs", "count": 5 },
-    { "name": "hello", "count": 3 },
-    { "name": "tutorial", "count": 2 }
-  ]
-}
-```
-
-> **说明**：标签按文章数量降序排列。
-
----
-
-### 5.7 获取标签文章列表
-
-获取包含特定标签的所有文章列表。
-
-```
-GET /api/blog/tags/:tag
-```
-
-#### Path 参数
-
-| 参数 | 类型 | 必填 | 说明 |
-|------|------|------|------|
-| `tag` | `string` | ✅ | 标签名称 |
-
-#### 示例
-
-```bash
-curl http://localhost:4000/api/blog/tags/ipfs
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": {
-    "tag": "ipfs",
-    "count": 5,
-    "posts": [
-      {
-        "id": 1,
-        "title": "Hello World",
-        "excerpt": "这是我的第一篇博客文章...",
-        "cid": "bafybeigdyrzt5mhldp4q3j4l5k6n7q8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f",
-        "tags": ["hello", "ipfs"],
-        "createdAt": "2026-05-04T02:00:00.000Z"
-      }
-    ]
-  }
-}
-```
-
----
-
-## 6. 标签管理 API (`/api/tags`)
-
-### 6.1 获取所有标签
-
-获取标签云中的所有标签（自动从文章中同步）。
-
-```
-GET /api/tags
-```
-
-#### 示例
-
-```bash
-curl http://localhost:4000/api/tags
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": [
-    { "name": "hello" },
-    { "name": "ipfs" },
-    { "name": "tutorial" }
-  ]
-}
-```
-
----
-
-### 6.2 获取标签云
-
-同 `/api/tags`，获取标签云。
-
-```
-GET /api/tags/cloud
-```
-
-#### 示例
-
-```bash
-curl http://localhost:4000/api/tags/cloud
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": [
-    { "name": "hello" },
-    { "name": "ipfs" }
-  ]
-}
-```
-
----
-
-### 6.3 创建标签
-
-创建一个新标签。
-
-```
-POST /api/tags
-```
-
-#### Request Body
-
-| 参数 | 类型 | 必填 | 说明 |
-|------|------|------|------|
-| `name` | `string` | ✅ | 标签名称 |
-
-#### 示例
-
-```bash
-curl -X POST http://localhost:4000/api/tags \
-  -H "Content-Type: application/json" \
-  -d '{"name": "web3"}'
-```
-
-#### Response `201`
-
-```json
-{
-  "success": true,
-  "data": { "name": "web3" },
-  "message": "标签创建成功"
-}
-```
-
-#### Response `400`（标签已存在）
-
-```json
-{
-  "success": false,
-  "error": {
-    "code": "TAG_EXISTS",
-    "message": "标签已存在"
-  }
-}
-```
-
----
-
-### 6.4 删除标签
-
-删除指定的标签（有关联文章时禁止删除）。
-
-```
-DELETE /api/tags/:tag
-```
-
-#### Path 参数
-
-| 参数 | 类型 | 必填 | 说明 |
-|------|------|------|------|
-| `tag` | `string` | ✅ | 标签名称 |
-
-#### 示例
-
-```bash
-curl -X DELETE http://localhost:4000/api/tags/web3
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": { "name": "web3" },
-  "message": "标签已删除"
-}
-```
-
-#### Response `400`（标签正在使用）
-
-```json
-{
-  "success": false,
-  "error": {
-    "code": "TAG_IN_USE",
-    "message": "有文章正在使用此标签"
-  }
-}
-```
-
----
-
-### 6.5 获取标签文章列表
-
-获取特定标签下的所有文章。
-
-```
-GET /api/tags/:tag/posts
-```
-
-#### Path 参数
-
-| 参数 | 类型 | 必填 | 说明 |
-|------|------|------|------|
-| `tag` | `string` | ✅ | 标签名称 |
-
-#### 示例
-
-```bash
-curl http://localhost:4000/api/tags/ipfs/posts
-```
-
-#### Response `200`
-
-```json
-{
-  "success": true,
-  "data": {
-    "tag": "ipfs",
-    "count": 5,
-    "posts": [
-      {
-        "id": 1,
-        "title": "Hello World",
-        "excerpt": "这是我的第一篇博客文章...",
-        "tags": ["hello", "ipfs"],
-        "createdAt": "2026-05-04T02:00:00.000Z"
-      }
-    ]
-  }
-}
-```
-
----
-
-## 7. 错误码说明
-
-### 错误码列表
-
-| HTTP 状态码 | 错误码 | 说明 |
-|------------|--------|------|
-| `400` | `VALIDATION_ERROR` | 请求参数验证失败 |
-| `400` | `TAG_EXISTS` | 标签已存在 |
-| `400` | `TAG_IN_USE` | 标签正在被文章使用，无法删除 |
-| `401` | `MISSING_API_KEY` | 缺少 API Key |
-| `401` | `INVALID_API_KEY` | API Key 无效 |
-| `404` | `CID_NOT_FOUND` | IPFS 上未找到指定 CID |
-| `404` | `POST_NOT_FOUND` | 文章不存在 |
-| `404` | `TAG_NOT_FOUND` | 标签不存在 |
-| `429` | `RATE_LIMIT_EXCEEDED` | 请求频率超过限制 |
-| `500` | `INTERNAL_ERROR` | 服务器内部错误 |
-
----
-
-## API 端点速查表
-
-| 方法 | 路径 | 功能 |
-|------|------|------|
-| `GET` | `/health` | 健康检查 |
-| `POST` | `/api/upload` | 上传数据到 IPFS |
-| `GET` | `/api/read/:cid` | 读取 IPFS 数据 |
-| `GET` | `/api/check/:cid` | 检查 CID 是否存在 |
-| `GET` | `/api/stats` | 节点统计 |
-| `POST` | `/api/ipns/publish` | 发布 IPNS 名称 |
-| `POST` | `/api/ipns/resolve` | 解析 IPNS 名称 |
-| `GET` | `/api/ipns/:name` | 快速解析 IPNS |
-| `GET` | `/api/ipns/pubsub/state` | Pubsub 状态 |
-| `GET` | `/api/ipns/pubsub/subs` | 订阅列表 |
-| `POST` | `/api/ipns/pubsub/cancel` | 取消订阅 |
-| `GET` | `/api/ipns/keys` | 密钥列表 |
-| `POST` | `/api/ipns/keys` | 生成密钥 |
-| `GET` | `/api/blog/posts` | 文章列表（分页） |
-| `GET` | `/api/blog/posts/:id` | 文章详情 |
-| `POST` | `/api/blog/posts` | 创建文章 |
-| `PUT` | `/api/blog/posts/:id` | 更新文章 |
-| `DELETE` | `/api/blog/posts/:id` | 删除文章 |
-| `GET` | `/api/blog/tags` | 博客标签统计 |
-| `GET` | `/api/blog/tags/:tag` | 标签文章列表 |
-| `GET` | `/api/tags` | 所有标签 |
-| `GET` | `/api/tags/cloud` | 标签云 |
-| `POST` | `/api/tags` | 创建标签 |
-| `DELETE` | `/api/tags/:tag` | 删除标签 |
-| `GET` | `/api/tags/:tag/posts` | 标签文章列表 |
+| Go | `GET` | `/api/ping` | 健康检查 |
+| Go | `GET` | `/api/p2p/status` | 节点状态 |
+| Go | `GET` | `/api/p2p/peers` | 对等节点列表 |
+| Go | `GET` | `/api/dbs` | 已打开的数据库名列表 |
+| Go | `POST` | `/api/db/{name}/put` | 写入文档 |
+| Go | `GET` | `/api/db/{name}/get/{id}` | 按 `_id` 读取文档 |
+| Go | `GET` | `/api/db/{name}/all` | 读取全部文档 |
+| Kubo | `POST` | `/api/v0/id` | 连接探测 |
+| Kubo | `POST` | `/api/v0/add` | 上传内容（`pin=true&cid-version=1`） |
+| Kubo | `POST` | `/api/v0/cat` | 读取内容 |
+| Kubo | `POST` | `/api/v0/block/stat` | 判断 CID 是否存在 |
+| Kubo | `POST` | `/api/v0/repo/stat` | 仓库统计 |
+| Kubo | `POST` | `/api/v0/pubsub/pub` | 发布 PubSub 消息 |
+| Kubo | `POST` | `/api/v0/pubsub/sub` | 订阅 PubSub 消息 |
+
+## 6. 排查要点
+
+| 现象 | 可能原因 / 处理 |
+|------|-----------------|
+| `curl /api/ping` 连不上 | Go 后端未启动或端口不是 3456：先启动 ipfs，再运行 backend |
+| `404 {"error":"unknown database: xxx"}` | 库名不在 `orbit-server/orbit-config.json` 的 `dbs` 中；新增按月库需改配置并重启 |
+| `400 {"error":"missing db name and action"}` | 误用了 legacy `/api/db/put`；当前 Go 多库配置不注册该路由，改用 `/api/db/{name}/put` |
+| `dbNamedGet` 返回 `null` | 文档 `_id` 不存在或写入时未带 `_id` |
+| `/api/pubsub/*` 通过 3456 端口访问失败 | PubSub 应由前端直连 Kubo 的 `/api/v0/pubsub/*`，不经过 Go 后端 |
